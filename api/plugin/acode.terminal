@@ -20,5 +20,6 @@
   "author_verified": 1,
   "min_version_code": 290,
   "package_updated_at": "2026-11-08 07:41:55",
-  "owned": true
+  "owned": true,
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.terminal"
 }

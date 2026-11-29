@@ -20,5 +20,6 @@
   "author_verified": 1,
   "min_version_code": 967,
   "package_updated_at": "2026-09-04 05:18:42",
-  "owned": true
+  "owned": true,
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/x.better.filebroswer"
 }

@@ -20,5 +20,6 @@
   "author_verified": 1,
   "min_version_code": 290,
   "package_updated_at": null,
-  "owned": true
+  "owned": true,
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.sql.client"
 }

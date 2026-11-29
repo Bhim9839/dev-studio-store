@@ -20,5 +20,6 @@
   "author_verified": 1,
   "min_version_code": 965,
   "package_updated_at": "2026-04-23 19:31:04",
-  "owned": true
+  "owned": true,
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/x.profile"
 }

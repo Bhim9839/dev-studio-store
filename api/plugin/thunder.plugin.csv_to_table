@@ -22,5 +22,6 @@
   "package_updated_at": "2025-08-17 08:49:41",
   "currency": "AED",
   "currencySymbol": "د.إ",
-  "owned": false
+  "owned": false,
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/thunder.plugin.csv_to_table"
 }

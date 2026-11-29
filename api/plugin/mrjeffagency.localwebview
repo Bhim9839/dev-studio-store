@@ -20,5 +20,6 @@
   "author_verified": 0,
   "min_version_code": 290,
   "package_updated_at": "2026-11-10 00:14:59",
-  "owned": true
+  "owned": true,
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/mrjeffagency.localwebview"
 }

@@ -22,5 +22,6 @@
   "package_updated_at": "2026-05-24 06:49:43",
   "currency": "AED",
   "currencySymbol": "د.إ",
-  "owned": false
+  "owned": false,
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.tab_pro"
 }

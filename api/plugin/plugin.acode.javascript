@@ -22,5 +22,6 @@
   "package_updated_at": "2026-11-02 00:14:56",
   "currency": "AED",
   "currencySymbol": "د.إ",
-  "owned": false
+  "owned": false,
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/plugin.acode.javascript"
 }

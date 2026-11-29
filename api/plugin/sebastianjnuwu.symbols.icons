@@ -22,5 +22,6 @@
   "package_updated_at": "2026-10-04 11:31:56",
   "currency": "AED",
   "currencySymbol": "د.إ",
-  "owned": false
+  "owned": false,
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/sebastianjnuwu.symbols.icons"
 }

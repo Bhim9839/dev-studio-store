@@ -20,5 +20,6 @@
   "author_verified": 1,
   "min_version_code": 292,
   "package_updated_at": "2026-09-01 14:06:01",
-  "owned": true
+  "owned": true,
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.smali"
 }

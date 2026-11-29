@@ -20,5 +20,6 @@
   "author_verified": 0,
   "min_version_code": 320,
   "package_updated_at": "2026-04-12 17:09:30",
-  "owned": true
+  "owned": true,
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/twistedfish.emoji_picker"
 }

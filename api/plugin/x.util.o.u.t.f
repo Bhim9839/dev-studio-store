@@ -20,5 +20,6 @@
   "author_verified": 1,
   "min_version_code": 900,
   "package_updated_at": "2026-10-11 16:34:23",
-  "owned": true
+  "owned": true,
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/x.util.o.u.t.f"
 }

@@ -20,5 +20,6 @@
   "author_verified": 0,
   "min_version_code": 292,
   "package_updated_at": "2026-11-14 07:51:59",
-  "owned": true
+  "owned": true,
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.techsetuapps.instantweb.livepreviewer"
 }

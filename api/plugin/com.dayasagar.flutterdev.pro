@@ -22,5 +22,6 @@
   "package_updated_at": "2026-11-21 04:28:44",
   "currency": "AED",
   "currencySymbol": "د.إ",
-  "owned": false
+  "owned": false,
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.dayasagar.flutterdev.pro"
 }

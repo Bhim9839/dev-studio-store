@@ -21,7 +21,8 @@
     "author_verified": 1,
     "min_version_code": 1002,
     "package_updated_at": "2026-11-27 19:46:49",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.ai.agent"
   },
   {
     "id": "dev.pixforge",
@@ -47,7 +48,8 @@
     "package_updated_at": null,
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/dev.pixforge"
   },
   {
     "id": "bajrangcoder.acodex",
@@ -71,7 +73,8 @@
     "author_verified": 1,
     "min_version_code": -1,
     "package_updated_at": "2026-08-30 15:03:36",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/bajrangcoder.acodex"
   },
   {
     "id": "whodaff.acodethebox.theme",
@@ -95,7 +98,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-11-07 18:56:33",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/whodaff.acodethebox.theme"
   },
   {
     "id": "acode.plugin.github",
@@ -119,7 +123,8 @@
     "author_verified": 1,
     "min_version_code": -1,
     "package_updated_at": "2026-09-22 10:32:35",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.github"
   },
   {
     "id": "plugin.acode.stickybread",
@@ -145,7 +150,8 @@
     "package_updated_at": "2026-11-06 02:16:24",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/plugin.acode.stickybread"
   },
   {
     "id": "acode.plugin.prettier",
@@ -169,7 +175,8 @@
     "author_verified": 1,
     "min_version_code": -1,
     "package_updated_at": "2026-11-28 23:44:51",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.prettier"
   },
   {
     "id": "acode.plugin.python",
@@ -193,7 +200,8 @@
     "author_verified": 1,
     "min_version_code": -1,
     "package_updated_at": "2026-10-05 11:13:31",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.python"
   },
   {
     "id": "acode.plugin.androidbuilder",
@@ -219,7 +227,8 @@
     "package_updated_at": "2026-11-08 11:41:31",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.androidbuilder"
   },
   {
     "id": "cosmo.aicode.gpt",
@@ -245,7 +254,8 @@
     "package_updated_at": "2026-10-29 06:46:39",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/cosmo.aicode.gpt"
   },
   {
     "id": "plugin.acode.corcpptools",
@@ -271,7 +281,8 @@
     "package_updated_at": "2026-11-28 16:31:45",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/plugin.acode.corcpptools"
   },
   {
     "id": "bajrangcoder.path.intellize",
@@ -295,7 +306,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": "2026-08-13 21:41:29",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/bajrangcoder.path.intellize"
   },
   {
     "id": "acode.plugin.snippets",
@@ -319,7 +331,8 @@
     "author_verified": 1,
     "min_version_code": -1,
     "package_updated_at": "2026-09-01 10:41:39",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.snippets"
   },
   {
     "id": "acode.plugin.version.control.gitpro",
@@ -343,7 +356,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": "2026-10-28 04:45:42",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.version.control.gitpro"
   },
   {
     "id": "io.foxbiz.acode_academy",
@@ -367,7 +381,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": "2026-11-28 09:42:25",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/io.foxbiz.acode_academy"
   },
   {
     "id": "acode.plugin.workspace",
@@ -391,7 +406,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": "2026-11-07 06:02:12",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.workspace"
   },
   {
     "id": "acode.additional.langmodes",
@@ -415,7 +431,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": "2026-11-06 15:38:09",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.additional.langmodes"
   },
   {
     "id": "acode.terminal.pro",
@@ -441,7 +458,8 @@
     "package_updated_at": null,
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.terminal.pro"
   },
   {
     "id": "liveserver",
@@ -465,7 +483,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-11-06 12:14:22",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/liveserver"
   },
   {
     "id": "sebastianjnuwu.material.icons",
@@ -489,7 +508,8 @@
     "author_verified": 1,
     "min_version_code": 289,
     "package_updated_at": "2026-10-04 10:16:42",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/sebastianjnuwu.material.icons"
   },
   {
     "id": "dev.rugved.githubmanager",
@@ -513,7 +533,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-09-12 11:33:00",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/dev.rugved.githubmanager"
   },
   {
     "id": "com.victozee.opencode",
@@ -537,7 +558,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-10-13 13:15:18",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.victozee.opencode"
   },
   {
     "id": "responsive.tester.fast.preview",
@@ -563,7 +585,8 @@
     "package_updated_at": null,
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/responsive.tester.fast.preview"
   },
   {
     "id": "acode.coderunner.plugin",
@@ -587,7 +610,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": "2026-11-07 06:00:56",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.coderunner.plugin"
   },
   {
     "id": "plugin.acode.javascript",
@@ -613,7 +637,8 @@
     "package_updated_at": "2026-11-02 00:14:56",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/plugin.acode.javascript"
   },
   {
     "id": "bajrangcoder.sweet",
@@ -637,7 +662,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": "2026-04-08 17:09:50",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/bajrangcoder.sweet"
   },
   {
     "id": "acode.plugin.smali",
@@ -661,7 +687,8 @@
     "author_verified": 1,
     "min_version_code": 292,
     "package_updated_at": "2026-09-01 14:06:01",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.smali"
   },
   {
     "id": "acode.icons",
@@ -687,7 +714,8 @@
     "package_updated_at": null,
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.icons"
   },
   {
     "id": "acode.plugin.phpworkstation",
@@ -713,7 +741,8 @@
     "package_updated_at": "2026-09-24 14:29:34",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.phpworkstation"
   },
   {
     "id": "acode.devx.env",
@@ -737,7 +766,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-10-31 10:15:47",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.devx.env"
   },
   {
     "id": "com.acode.community",
@@ -761,7 +791,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-11-13 21:33:23",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.acode.community"
   },
   {
     "id": "acode.devtool.suger",
@@ -787,7 +818,8 @@
     "package_updated_at": "2026-03-14 15:02:50",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.devtool.suger"
   },
   {
     "id": "com.bluebarry.jawascript",
@@ -811,7 +843,8 @@
     "author_verified": 0,
     "min_version_code": 316,
     "package_updated_at": "2026-09-22 14:51:30",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.bluebarry.jawascript"
   },
   {
     "id": "sebastianjnuwu.theme.vscode",
@@ -835,7 +868,8 @@
     "author_verified": 1,
     "min_version_code": 289,
     "package_updated_at": "2026-10-04 12:29:09",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/sebastianjnuwu.theme.vscode"
   },
   {
     "id": "sebastianjnuwu.acode.eruda",
@@ -859,7 +893,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": "2026-10-04 12:29:30",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/sebastianjnuwu.acode.eruda"
   },
   {
     "id": "acode.dart.client",
@@ -883,7 +918,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": "2026-06-28 18:32:06",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.dart.client"
   },
   {
     "id": "acode.distro.manager",
@@ -907,7 +943,8 @@
     "author_verified": 1,
     "min_version_code": 963,
     "package_updated_at": "2026-06-13 05:35:52",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.distro.manager"
   },
   {
     "id": "acode.terminal",
@@ -931,7 +968,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": "2026-11-08 07:41:55",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.terminal"
   },
   {
     "id": "acode.plugin.pinchtozoom",
@@ -955,7 +993,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": "2026-02-21 13:54:58",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.pinchtozoom"
   },
   {
     "id": "plugin.acodecm6.minimap",
@@ -981,7 +1020,8 @@
     "package_updated_at": "2026-10-30 12:21:00",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/plugin.acodecm6.minimap"
   },
   {
     "id": "acode.ssh.client",
@@ -1007,7 +1047,8 @@
     "package_updated_at": "2026-11-07 06:01:47",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.ssh.client"
   },
   {
     "id": "acode.plugin.sugerserver",
@@ -1033,7 +1074,8 @@
     "package_updated_at": "2026-11-19 06:26:01",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.sugerserver"
   },
   {
     "id": "plugin.acode.pythontools",
@@ -1059,7 +1101,8 @@
     "package_updated_at": "2026-11-03 10:22:05",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/plugin.acode.pythontools"
   },
   {
     "id": "coswat.code.commenter",
@@ -1083,7 +1126,8 @@
     "author_verified": 0,
     "min_version_code": 292,
     "package_updated_at": "2026-10-15 09:25:10",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/coswat.code.commenter"
   },
   {
     "id": "lumen.breadcrumbs",
@@ -1107,7 +1151,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-07-05 16:51:51",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/lumen.breadcrumbs"
   },
   {
     "id": "acode.plugin.colorpalette",
@@ -1131,7 +1176,8 @@
     "author_verified": 1,
     "min_version_code": -1,
     "package_updated_at": "2026-03-12 09:50:48",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.colorpalette"
   },
   {
     "id": "acode.prisma.highlight",
@@ -1155,7 +1201,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-11-01 11:58:49",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.prisma.highlight"
   },
   {
     "id": "com.techsetuapps.instantweb.livepreviewer",
@@ -1179,7 +1226,8 @@
     "author_verified": 0,
     "min_version_code": 292,
     "package_updated_at": "2026-11-14 07:51:59",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.techsetuapps.instantweb.livepreviewer"
   },
   {
     "id": "acode.path.linker",
@@ -1203,7 +1251,8 @@
     "author_verified": 1,
     "min_version_code": -1,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.path.linker"
   },
   {
     "id": "com.relay.apiclient",
@@ -1227,7 +1276,8 @@
     "author_verified": 0,
     "min_version_code": 972,
     "package_updated_at": "2026-11-01 12:00:32",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.relay.apiclient"
   },
   {
     "id": "bajrangcoder.git.dust",
@@ -1251,7 +1301,8 @@
     "author_verified": 1,
     "min_version_code": -1,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/bajrangcoder.git.dust"
   },
   {
     "id": "bajrangcoder.acode.ayumirage",
@@ -1275,7 +1326,8 @@
     "author_verified": 1,
     "min_version_code": -1,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/bajrangcoder.acode.ayumirage"
   },
   {
     "id": "react.emmet.enter",
@@ -1299,7 +1351,8 @@
     "author_verified": 0,
     "min_version_code": 960,
     "package_updated_at": "2026-11-24 09:42:50",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/react.emmet.enter"
   },
   {
     "id": "dev.zylle.pythonbreadcrumbs",
@@ -1325,7 +1378,8 @@
     "package_updated_at": "2026-11-16 12:48:35",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/dev.zylle.pythonbreadcrumbs"
   },
   {
     "id": "dev.rugved.ubuntu",
@@ -1351,7 +1405,8 @@
     "package_updated_at": "2026-10-30 12:25:32",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/dev.rugved.ubuntu"
   },
   {
     "id": "dev.zylle.codemap",
@@ -1377,7 +1432,8 @@
     "package_updated_at": "2026-11-15 16:53:44",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/dev.zylle.codemap"
   },
   {
     "id": "com.zylle.importlens",
@@ -1403,7 +1459,8 @@
     "package_updated_at": "2026-11-19 18:09:59",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.zylle.importlens"
   },
   {
     "id": "acode.cpp.client",
@@ -1427,7 +1484,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": "2026-06-28 18:32:30",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.cpp.client"
   },
   {
     "id": "acode.plugin.package.adder",
@@ -1451,7 +1509,8 @@
     "author_verified": 1,
     "min_version_code": -1,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.package.adder"
   },
   {
     "id": "bajrangcoder.react.snippets",
@@ -1475,7 +1534,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": "2026-03-12 15:52:12",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/bajrangcoder.react.snippets"
   },
   {
     "id": "acode.fonticons",
@@ -1499,7 +1559,8 @@
     "author_verified": 1,
     "min_version_code": -1,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.fonticons"
   },
   {
     "id": "acode.sdk.plugin",
@@ -1523,7 +1584,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.sdk.plugin"
   },
   {
     "id": "x.better.ui",
@@ -1547,7 +1609,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": "2026-03-16 22:32:07",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/x.better.ui"
   },
   {
     "id": "acode.plugin.restapi",
@@ -1571,7 +1634,8 @@
     "author_verified": 1,
     "min_version_code": -1,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.restapi"
   },
   {
     "id": "acode.plugin.lesscompiler",
@@ -1595,7 +1659,8 @@
     "author_verified": 1,
     "min_version_code": -1,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.lesscompiler"
   },
   {
     "id": "acode.plugin.volumncursor",
@@ -1619,7 +1684,8 @@
     "author_verified": 1,
     "min_version_code": -1,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.volumncursor"
   },
   {
     "id": "bajrangcoder.mint",
@@ -1643,7 +1709,8 @@
     "author_verified": 1,
     "min_version_code": -1,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/bajrangcoder.mint"
   },
   {
     "id": "x.util.o.u.t.f",
@@ -1667,7 +1734,8 @@
     "author_verified": 1,
     "min_version_code": 900,
     "package_updated_at": "2026-10-11 16:34:23",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/x.util.o.u.t.f"
   },
   {
     "id": "x.wakatime",
@@ -1691,7 +1759,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": "2026-03-13 14:13:44",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/x.wakatime"
   },
   {
     "id": "x.better.filebroswer",
@@ -1715,7 +1784,8 @@
     "author_verified": 1,
     "min_version_code": 967,
     "package_updated_at": "2026-09-04 05:18:42",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/x.better.filebroswer"
   },
   {
     "id": "ug.pierre.icons",
@@ -1739,7 +1809,8 @@
     "author_verified": 1,
     "min_version_code": 289,
     "package_updated_at": "2026-06-08 16:25:22",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/ug.pierre.icons"
   },
   {
     "id": "acode.plugin.fstreepro",
@@ -1765,7 +1836,8 @@
     "package_updated_at": "2026-08-30 08:56:56",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.fstreepro"
   },
   {
     "id": "plugin.acode.scopilot",
@@ -1791,7 +1863,8 @@
     "package_updated_at": "2026-07-13 12:10:37",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/plugin.acode.scopilot"
   },
   {
     "id": "sebastianjnuwu.symbols.icons",
@@ -1817,7 +1890,8 @@
     "package_updated_at": "2026-10-04 11:31:56",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/sebastianjnuwu.symbols.icons"
   },
   {
     "id": "simple.python.runner",
@@ -1841,7 +1915,8 @@
     "author_verified": 0,
     "min_version_code": 1,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/simple.python.runner"
   },
   {
     "id": "blackbox.ai",
@@ -1865,7 +1940,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-05-18 12:14:21",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/blackbox.ai"
   },
   {
     "id": "acode.plugin.acopilot",
@@ -1889,7 +1965,8 @@
     "author_verified": 0,
     "min_version_code": 281,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.acopilot"
   },
   {
     "id": "com.heyitsaadin.ai_agent",
@@ -1913,7 +1990,8 @@
     "author_verified": 0,
     "min_version_code": 950,
     "package_updated_at": "2026-07-11 06:50:19",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.heyitsaadin.ai_agent"
   },
   {
     "id": "hallofcodes.rutex.coding_agent",
@@ -1937,7 +2015,8 @@
     "author_verified": 0,
     "min_version_code": 958,
     "package_updated_at": "2026-10-16 10:13:56",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/hallofcodes.rutex.coding_agent"
   },
   {
     "id": "acode.code.runner",
@@ -1961,7 +2040,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-08-16 01:32:29",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.code.runner"
   },
   {
     "id": "coswat.theme.breeze",
@@ -1985,7 +2065,8 @@
     "author_verified": 0,
     "min_version_code": 289,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/coswat.theme.breeze"
   },
   {
     "id": "jobians.lsp.client",
@@ -2009,7 +2090,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-06-29 17:40:14",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/jobians.lsp.client"
   },
   {
     "id": "acode.plugin.phpspa",
@@ -2033,7 +2115,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-07-02 03:59:05",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.phpspa"
   },
   {
     "id": "code.metrics",
@@ -2057,7 +2140,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-06-05 23:22:26",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/code.metrics"
   },
   {
     "id": "codewithchai.theme.draculax",
@@ -2081,7 +2165,8 @@
     "author_verified": 0,
     "min_version_code": 967,
     "package_updated_at": "2026-04-12 17:12:39",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/codewithchai.theme.draculax"
   },
   {
     "id": "ajr.minecraft_lang.mode",
@@ -2105,7 +2190,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-09-09 18:41:17",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/ajr.minecraft_lang.mode"
   },
   {
     "id": "acode.godot.codemirror.simple",
@@ -2129,7 +2215,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-08-19 14:49:08",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.godot.codemirror.simple"
   },
   {
     "id": "acode.plugin.webpreviewpip",
@@ -2153,7 +2240,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-10-06 22:49:13",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.webpreviewpip"
   },
   {
     "id": "dev.pro.autocomplete_x",
@@ -2177,7 +2265,8 @@
     "author_verified": 0,
     "min_version_code": -1,
     "package_updated_at": "2026-10-28 13:37:33",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/dev.pro.autocomplete_x"
   },
   {
     "id": "com.deltalabs.dxagent",
@@ -2201,7 +2290,8 @@
     "author_verified": 0,
     "min_version_code": 1001,
     "package_updated_at": "2026-08-26 10:21:20",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.deltalabs.dxagent"
   },
   {
     "id": "acode.plugin.selectcdn",
@@ -2225,7 +2315,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-08-23 13:19:27",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.selectcdn"
   },
   {
     "id": "dev.rugved.draganddrop",
@@ -2249,7 +2340,8 @@
     "author_verified": 0,
     "min_version_code": 973,
     "package_updated_at": "2026-10-23 05:36:07",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/dev.rugved.draganddrop"
   },
   {
     "id": "dev.rugved.rosepine.theme",
@@ -2273,7 +2365,8 @@
     "author_verified": 0,
     "min_version_code": 963,
     "package_updated_at": "2026-10-01 13:53:03",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/dev.rugved.rosepine.theme"
   },
   {
     "id": "com.degrace.rose.v2",
@@ -2297,7 +2390,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-08-05 16:45:25",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.degrace.rose.v2"
   },
   {
     "id": "com.degrace.musicplay",
@@ -2323,7 +2417,8 @@
     "package_updated_at": "2026-08-30 00:28:32",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.degrace.musicplay"
   },
   {
     "id": "dev.rugved.remoteworkplace",
@@ -2349,7 +2444,8 @@
     "package_updated_at": "2026-09-17 16:14:47",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/dev.rugved.remoteworkplace"
   },
   {
     "id": "com.heyitsaadin.custom_background",
@@ -2375,7 +2471,8 @@
     "package_updated_at": "2026-10-13 03:04:10",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.heyitsaadin.custom_background"
   },
   {
     "id": "bajrangcoder.phpprettifier",
@@ -2399,7 +2496,8 @@
     "author_verified": 1,
     "min_version_code": 292,
     "package_updated_at": "2026-02-21 14:16:37",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/bajrangcoder.phpprettifier"
   },
   {
     "id": "acode.plugin.loremipsum",
@@ -2423,7 +2521,8 @@
     "author_verified": 1,
     "min_version_code": -1,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.loremipsum"
   },
   {
     "id": "acode.plugin.gradient",
@@ -2447,7 +2546,8 @@
     "author_verified": 1,
     "min_version_code": -1,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.gradient"
   },
   {
     "id": "acode.plugin.material_icons",
@@ -2471,7 +2571,8 @@
     "author_verified": 1,
     "min_version_code": -1,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.material_icons"
   },
   {
     "id": "bajrangcoder.bs.intellisense",
@@ -2495,7 +2596,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": "2026-02-25 11:05:30",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/bajrangcoder.bs.intellisense"
   },
   {
     "id": "acode.runner.plugin",
@@ -2519,7 +2621,8 @@
     "author_verified": 1,
     "min_version_code": 963,
     "package_updated_at": "2026-01-30 06:13:13",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.runner.plugin"
   },
   {
     "id": "acode.cli.plugin",
@@ -2543,7 +2646,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.cli.plugin"
   },
   {
     "id": "acode.plugin.anote",
@@ -2567,7 +2671,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.anote"
   },
   {
     "id": "x.friend",
@@ -2591,7 +2696,8 @@
     "author_verified": 1,
     "min_version_code": 900,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/x.friend"
   },
   {
     "id": "me.bajrangcoder.sql",
@@ -2617,7 +2723,8 @@
     "package_updated_at": null,
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/me.bajrangcoder.sql"
   },
   {
     "id": "bajrangcoder.templat",
@@ -2643,7 +2750,8 @@
     "package_updated_at": null,
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/bajrangcoder.templat"
   },
   {
     "id": "plugin.acode.markdownexecutor",
@@ -2669,7 +2777,8 @@
     "package_updated_at": "2026-04-18 03:45:11",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/plugin.acode.markdownexecutor"
   },
   {
     "id": "my.icons",
@@ -2693,7 +2802,8 @@
     "author_verified": 0,
     "min_version_code": 289,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/my.icons"
   },
   {
     "id": "acode.plugin.acelivepreview",
@@ -2717,7 +2827,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2025-08-29 12:54:07",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.acelivepreview"
   },
   {
     "id": "bajrangcoder.markdown",
@@ -2741,7 +2852,8 @@
     "author_verified": 1,
     "min_version_code": -1,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/bajrangcoder.markdown"
   },
   {
     "id": "github.next.monaspace",
@@ -2765,7 +2877,8 @@
     "author_verified": 1,
     "min_version_code": 260,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/github.next.monaspace"
   },
   {
     "id": "acode.plugin.ptmono",
@@ -2789,7 +2902,8 @@
     "author_verified": 1,
     "min_version_code": 250,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.ptmono"
   },
   {
     "id": "x.better.appslauncher",
@@ -2813,7 +2927,8 @@
     "author_verified": 1,
     "min_version_code": 965,
     "package_updated_at": "2026-02-23 18:34:12",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/x.better.appslauncher"
   },
   {
     "id": "x.profile",
@@ -2837,7 +2952,8 @@
     "author_verified": 1,
     "min_version_code": 965,
     "package_updated_at": "2026-04-23 19:31:04",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/x.profile"
   },
   {
     "id": "bajrangcoder.one.dark",
@@ -2863,7 +2979,8 @@
     "package_updated_at": null,
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/bajrangcoder.one.dark"
   },
   {
     "id": "acode.plugin.restapi.pro",
@@ -2889,7 +3006,8 @@
     "package_updated_at": null,
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.restapi.pro"
   },
   {
     "id": "acode.ai.coder",
@@ -2915,7 +3033,8 @@
     "package_updated_at": "2026-01-03 16:35:57",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.ai.coder"
   },
   {
     "id": "cubarabara.responsive",
@@ -2939,7 +3058,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/cubarabara.responsive"
   },
   {
     "id": "acode.iconpack",
@@ -2963,7 +3083,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.iconpack"
   },
   {
     "id": "aocde.clone.repo",
@@ -2987,7 +3108,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/aocde.clone.repo"
   },
   {
     "id": "thunder.plugin.terminal.quick_button",
@@ -3011,7 +3133,8 @@
     "author_verified": 0,
     "min_version_code": 964,
     "package_updated_at": "2025-09-28 11:37:54",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/thunder.plugin.terminal.quick_button"
   },
   {
     "id": "plugin.codicon.font",
@@ -3035,7 +3158,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/plugin.codicon.font"
   },
   {
     "id": "acode.material.icons.advanced",
@@ -3059,7 +3183,8 @@
     "author_verified": 0,
     "min_version_code": 289,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.material.icons.advanced"
   },
   {
     "id": "com.alpha10.quickjsrunner",
@@ -3083,7 +3208,8 @@
     "author_verified": 0,
     "min_version_code": 212,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.alpha10.quickjsrunner"
   },
   {
     "id": "su_hat_sudo_font",
@@ -3107,7 +3233,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/su_hat_sudo_font"
   },
   {
     "id": "plugin.overpass.mono",
@@ -3131,7 +3258,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/plugin.overpass.mono"
   },
   {
     "id": "acode.plugin.react.snippet",
@@ -3155,7 +3283,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-04-05 14:50:40",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.react.snippet"
   },
   {
     "id": "com.arfoxcode.runner_python_node",
@@ -3179,7 +3308,8 @@
     "author_verified": 0,
     "min_version_code": 316,
     "package_updated_at": "2026-05-27 03:31:28",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.arfoxcode.runner_python_node"
   },
   {
     "id": "almukaafih.zipfs",
@@ -3203,7 +3333,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/almukaafih.zipfs"
   },
   {
     "id": "chat",
@@ -3227,7 +3358,8 @@
     "author_verified": 0,
     "min_version_code": 1,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/chat"
   },
   {
     "id": "com.alis219.sqlite.viewer",
@@ -3251,7 +3383,8 @@
     "author_verified": 0,
     "min_version_code": 200,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.alis219.sqlite.viewer"
   },
   {
     "id": "thunder.plugin.csv_to_table.free",
@@ -3275,7 +3408,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2025-08-17 08:56:44",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/thunder.plugin.csv_to_table.free"
   },
   {
     "id": "acode.api.client",
@@ -3299,7 +3433,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-05-21 02:09:57",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.api.client"
   },
   {
     "id": "live_auto_pre",
@@ -3323,7 +3458,8 @@
     "author_verified": 0,
     "min_version_code": 160,
     "package_updated_at": "2025-08-12 16:02:01",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/live_auto_pre"
   },
   {
     "id": "documentsviewer",
@@ -3347,7 +3483,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/documentsviewer"
   },
   {
     "id": "dconco.google_sans_code_fonts",
@@ -3371,7 +3508,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/dconco.google_sans_code_fonts"
   },
   {
     "id": "acode.db.visualizer",
@@ -3395,7 +3533,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.db.visualizer"
   },
   {
     "id": "acode.rakha.gradient.generator",
@@ -3419,7 +3558,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2025-11-28 04:25:16",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.rakha.gradient.generator"
   },
   {
     "id": "thunder.starter.bolt",
@@ -3443,7 +3583,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2025-08-10 12:55:44",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/thunder.starter.bolt"
   },
   {
     "id": "twistedfish.emoji_picker",
@@ -3467,7 +3608,8 @@
     "author_verified": 0,
     "min_version_code": 320,
     "package_updated_at": "2026-04-12 17:09:30",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/twistedfish.emoji_picker"
   },
   {
     "id": "acode.plugin.repechul.godot.gdscript.support.dx",
@@ -3491,7 +3633,8 @@
     "author_verified": 0,
     "min_version_code": -1,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.repechul.godot.gdscript.support.dx"
   },
   {
     "id": "fanorisky.pawn.kit",
@@ -3515,7 +3658,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-03-14 10:52:31",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/fanorisky.pawn.kit"
   },
   {
     "id": "com.delfinibnkadafi.localhost",
@@ -3539,7 +3683,8 @@
     "author_verified": 0,
     "min_version_code": 900,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.delfinibnkadafi.localhost"
   },
   {
     "id": "acode.font.viewer",
@@ -3563,7 +3708,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.font.viewer"
   },
   {
     "id": "com.degrace.apitester",
@@ -3587,7 +3733,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.degrace.apitester"
   },
   {
     "id": "acode.plugin.oceandark",
@@ -3611,7 +3758,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.oceandark"
   },
   {
     "id": "acode.plugin.kimbie",
@@ -3635,7 +3783,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.kimbie"
   },
   {
     "id": "com.degrace.loop",
@@ -3659,7 +3808,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.degrace.loop"
   },
   {
     "id": "acode.plugin.oceanligh",
@@ -3683,7 +3833,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.oceanligh"
   },
   {
     "id": "com.ayush.iconpicker",
@@ -3707,7 +3858,8 @@
     "author_verified": 0,
     "min_version_code": 292,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.ayush.iconpicker"
   },
   {
     "id": "com.alpha10.iconnest",
@@ -3731,7 +3883,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.alpha10.iconnest"
   },
   {
     "id": "com.zylle.routelens",
@@ -3755,7 +3908,8 @@
     "author_verified": 0,
     "min_version_code": -1,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.zylle.routelens"
   },
   {
     "id": "dev.zylle.flasksnippets",
@@ -3779,7 +3933,8 @@
     "author_verified": 0,
     "min_version_code": -1,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/dev.zylle.flasksnippets"
   },
   {
     "id": "plugin.ts.compiler",
@@ -3805,7 +3960,8 @@
     "package_updated_at": null,
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/plugin.ts.compiler"
   },
   {
     "id": "matrix.api.lab",
@@ -3831,7 +3987,8 @@
     "package_updated_at": null,
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/matrix.api.lab"
   },
   {
     "id": "com.heyitsaadin.codex_ai",
@@ -3857,7 +4014,8 @@
     "package_updated_at": null,
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.heyitsaadin.codex_ai"
   },
   {
     "id": "dev.rugved.sqlitestudio",
@@ -3883,7 +4041,8 @@
     "package_updated_at": null,
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/dev.rugved.sqlitestudio"
   },
   {
     "id": "dev.rugved.hexeditor",
@@ -3909,7 +4068,8 @@
     "package_updated_at": null,
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/dev.rugved.hexeditor"
   },
   {
     "id": "com.heyitsaadin.pika_ai",
@@ -3935,7 +4095,8 @@
     "package_updated_at": null,
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.heyitsaadin.pika_ai"
   },
   {
     "id": "acode.java.client",
@@ -3959,7 +4120,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": "2026-06-28 18:33:29",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.java.client"
   },
   {
     "id": "icons.vscode",
@@ -3983,7 +4145,8 @@
     "author_verified": 0,
     "min_version_code": 972,
     "package_updated_at": "2026-11-01 12:02:40",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/icons.vscode"
   },
   {
     "id": "acode.php.client",
@@ -4007,7 +4170,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": "2026-06-28 18:34:22",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.php.client"
   },
   {
     "id": "acode.devx.prismax",
@@ -4031,7 +4195,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-11-01 11:58:50",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.devx.prismax"
   },
   {
     "id": "acode.plugin.json_visualizer",
@@ -4055,7 +4220,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-11-27 17:01:25",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.json_visualizer"
   },
   {
     "id": "acode.python.client",
@@ -4079,7 +4245,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": "2026-06-28 18:35:43",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.python.client"
   },
   {
     "id": "pink.boo.theme",
@@ -4103,7 +4270,8 @@
     "author_verified": 0,
     "min_version_code": 972,
     "package_updated_at": "2026-11-03 11:06:48",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/pink.boo.theme"
   },
   {
     "id": "acode.typescript.client",
@@ -4127,7 +4295,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": "2026-06-28 18:36:02",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.typescript.client"
   },
   {
     "id": "acode.lua.client",
@@ -4151,7 +4320,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": "2026-06-28 18:35:24",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.lua.client"
   },
   {
     "id": "com.arman260802.javascript.snippets",
@@ -4175,7 +4345,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.arman260802.javascript.snippets"
   },
   {
     "id": "env.mode",
@@ -4199,7 +4370,8 @@
     "author_verified": 0,
     "min_version_code": 1001,
     "package_updated_at": "2026-06-28 06:13:11",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/env.mode"
   },
   {
     "id": "com.acode.sqliteviewer",
@@ -4223,7 +4395,8 @@
     "author_verified": 0,
     "min_version_code": 972,
     "package_updated_at": "2026-10-15 04:25:07",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.acode.sqliteviewer"
   },
   {
     "id": "acode.rust.client",
@@ -4247,7 +4420,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": "2026-06-28 18:36:26",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.rust.client"
   },
   {
     "id": "acode.go.client",
@@ -4271,7 +4445,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": "2026-06-28 18:36:47",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.go.client"
   },
   {
     "id": "com.cr4sh3ur.claude",
@@ -4295,7 +4470,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-08-22 21:47:54",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.cr4sh3ur.claude"
   },
   {
     "id": "acode.icon.react",
@@ -4319,7 +4495,8 @@
     "author_verified": 0,
     "min_version_code": 292,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.icon.react"
   },
   {
     "id": "acode.python.fmt",
@@ -4343,7 +4520,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": "2026-02-21 13:58:47",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.python.fmt"
   },
   {
     "id": "acode.vue.client",
@@ -4367,7 +4545,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": "2026-06-28 18:37:03",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.vue.client"
   },
   {
     "id": "com.kaka.cssvarautocomplete",
@@ -4391,7 +4570,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-06-21 18:27:41",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.kaka.cssvarautocomplete"
   },
   {
     "id": "acode.plugin.localhostpreview",
@@ -4415,7 +4595,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.localhostpreview"
   },
   {
     "id": "com.rightfix.acodeopencode",
@@ -4439,7 +4620,8 @@
     "author_verified": 0,
     "min_version_code": -1,
     "package_updated_at": "2026-09-21 15:41:30",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.rightfix.acodeopencode"
   },
   {
     "id": "com.mesanjeet.acode.chaitheme",
@@ -4463,7 +4645,8 @@
     "author_verified": 0,
     "min_version_code": 967,
     "package_updated_at": "2026-04-10 17:31:05",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.mesanjeet.acode.chaitheme"
   },
   {
     "id": "com.mesanjeet.acode.deepoceanglass",
@@ -4487,7 +4670,8 @@
     "author_verified": 0,
     "min_version_code": 967,
     "package_updated_at": "2026-04-10 17:31:06",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.mesanjeet.acode.deepoceanglass"
   },
   {
     "id": "com.mesanjeet.acode.midnightmatcha",
@@ -4511,7 +4695,8 @@
     "author_verified": 0,
     "min_version_code": 967,
     "package_updated_at": "2026-04-10 17:31:06",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.mesanjeet.acode.midnightmatcha"
   },
   {
     "id": "app.acode.csv",
@@ -4535,7 +4720,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": "2026-06-22 14:42:42",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/app.acode.csv"
   },
   {
     "id": "dev.kurodaki.ton618",
@@ -4559,7 +4745,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-11-15 12:50:50",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/dev.kurodaki.ton618"
   },
   {
     "id": "com.acode.gradientplayground",
@@ -4583,7 +4770,8 @@
     "author_verified": 0,
     "min_version_code": 292,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.acode.gradientplayground"
   },
   {
     "id": "customcss",
@@ -4607,7 +4795,8 @@
     "author_verified": 0,
     "min_version_code": 292,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/customcss"
   },
   {
     "id": "com.ashwin.jssnippets",
@@ -4631,7 +4820,8 @@
     "author_verified": 0,
     "min_version_code": 291,
     "package_updated_at": "2026-08-11 14:48:01",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.ashwin.jssnippets"
   },
   {
     "id": "oapi.viewer",
@@ -4655,7 +4845,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-11-26 17:23:26",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/oapi.viewer"
   },
   {
     "id": "acode.svelte.client",
@@ -4679,7 +4870,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": "2026-06-28 18:37:44",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.svelte.client"
   },
   {
     "id": "acode.prisma.support",
@@ -4703,7 +4895,8 @@
     "author_verified": 0,
     "min_version_code": 972,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.prisma.support"
   },
   {
     "id": "com.androidbuilder.plug",
@@ -4727,7 +4920,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-11-15 02:39:14",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.androidbuilder.plug"
   },
   {
     "id": "mayank.plugin.vs_theme",
@@ -4751,7 +4945,8 @@
     "author_verified": 0,
     "min_version_code": 967,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/mayank.plugin.vs_theme"
   },
   {
     "id": "com.livehtml.preview",
@@ -4775,7 +4970,8 @@
     "author_verified": 0,
     "min_version_code": 900,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.livehtml.preview"
   },
   {
     "id": "com.terminal.snippets",
@@ -4799,7 +4995,8 @@
     "author_verified": 0,
     "min_version_code": -1,
     "package_updated_at": "2026-11-11 03:08:06",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.terminal.snippets"
   },
   {
     "id": "com.a3.antigravity",
@@ -4823,7 +5020,8 @@
     "author_verified": 0,
     "min_version_code": 292,
     "package_updated_at": "2026-10-04 05:33:18",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.a3.antigravity"
   },
   {
     "id": "acode.plugin",
@@ -4847,7 +5045,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2025-09-08 09:33:05",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin"
   },
   {
     "id": "acode.plugin.tab",
@@ -4871,7 +5070,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-05-24 06:44:53",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.tab"
   },
   {
     "id": "dikidjatar.plugin.github",
@@ -4895,7 +5095,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/dikidjatar.plugin.github"
   },
   {
     "id": "com.kaka.responsiveliveserver",
@@ -4919,7 +5120,8 @@
     "author_verified": 0,
     "min_version_code": 1001,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.kaka.responsiveliveserver"
   },
   {
     "id": "ych.json2code",
@@ -4943,7 +5145,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/ych.json2code"
   },
   {
     "id": "com.rightfix.jupyter",
@@ -4967,7 +5170,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-11-04 09:14:24",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.rightfix.jupyter"
   },
   {
     "id": "com.rightfix.ngrok",
@@ -4991,7 +5195,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-09-21 16:01:01",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.rightfix.ngrok"
   },
   {
     "id": "acode.plugin.lovelauncher",
@@ -5015,7 +5220,8 @@
     "author_verified": 0,
     "min_version_code": 967,
     "package_updated_at": "2026-11-24 16:53:43",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.lovelauncher"
   },
   {
     "id": "com.rightfix.acodetmux",
@@ -5039,7 +5245,8 @@
     "author_verified": 0,
     "min_version_code": -1,
     "package_updated_at": "2026-06-21 14:07:27",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.rightfix.acodetmux"
   },
   {
     "id": "com.ytgandroid.smali.runner",
@@ -5063,7 +5270,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.ytgandroid.smali.runner"
   },
   {
     "id": "x.always.welcome.page",
@@ -5087,7 +5295,8 @@
     "author_verified": 1,
     "min_version_code": 965,
     "package_updated_at": "2026-06-09 18:14:10",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/x.always.welcome.page"
   },
   {
     "id": "acode.tailwind.languageservice",
@@ -5111,7 +5320,8 @@
     "author_verified": 1,
     "min_version_code": 1002,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.tailwind.languageservice"
   },
   {
     "id": "acode.plugin.ai.sidebar",
@@ -5135,7 +5345,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2025-11-26 13:58:11",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.ai.sidebar"
   },
   {
     "id": "com.ssh.manager",
@@ -5159,7 +5370,8 @@
     "author_verified": 0,
     "min_version_code": -1,
     "package_updated_at": "2026-11-19 05:24:13",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.ssh.manager"
   },
   {
     "id": "acode.plugin.repechul.godot.colors.editor.theme",
@@ -5183,7 +5395,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-08-11 22:24:38",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.repechul.godot.colors.editor.theme"
   },
   {
     "id": "customjs",
@@ -5207,7 +5420,8 @@
     "author_verified": 0,
     "min_version_code": 292,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/customjs"
   },
   {
     "id": "com.rsj_ronilson.bluloco.theme",
@@ -5231,7 +5445,8 @@
     "author_verified": 1,
     "min_version_code": 1002,
     "package_updated_at": "2026-11-20 15:15:15",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.rsj_ronilson.bluloco.theme"
   },
   {
     "id": "acode.csharp.client",
@@ -5255,7 +5470,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.csharp.client"
   },
   {
     "id": "acode.plugin.rest.client",
@@ -5279,7 +5495,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": "2026-07-03 06:00:06",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.rest.client"
   },
   {
     "id": "community.chat",
@@ -5303,7 +5520,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-11-25 22:20:54",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/community.chat"
   },
   {
     "id": "projects.x2.com",
@@ -5327,7 +5545,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/projects.x2.com"
   },
   {
     "id": "com.kaka.hsl_snippet",
@@ -5351,7 +5570,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-06-30 17:16:38",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.kaka.hsl_snippet"
   },
   {
     "id": "acode.sql.client",
@@ -5375,7 +5595,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.sql.client"
   },
   {
     "id": "acode.api_tester.ghostman",
@@ -5399,7 +5620,8 @@
     "author_verified": 0,
     "min_version_code": 331,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.api_tester.ghostman"
   },
   {
     "id": "kc.aadin.smoothcursor",
@@ -5423,7 +5645,8 @@
     "author_verified": 0,
     "min_version_code": 954,
     "package_updated_at": "2026-08-13 16:00:58",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/kc.aadin.smoothcursor"
   },
   {
     "id": "lumen.github_monaspace_fonts",
@@ -5447,7 +5670,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-06-27 07:16:59",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/lumen.github_monaspace_fonts"
   },
   {
     "id": "mrjeffagency.localai",
@@ -5471,7 +5695,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-11-25 15:13:03",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/mrjeffagency.localai"
   },
   {
     "id": "ych.csv2json",
@@ -5495,7 +5720,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/ych.csv2json"
   },
   {
     "id": "acaw.my.id",
@@ -5519,7 +5745,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acaw.my.id"
   },
   {
     "id": "mrjeffagency.localwebview",
@@ -5543,7 +5770,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-11-10 00:14:59",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/mrjeffagency.localwebview"
   },
   {
     "id": "acode.plugin.repechul.multilang.togglecomments",
@@ -5567,7 +5795,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-07-16 16:31:35",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.repechul.multilang.togglecomments"
   },
   {
     "id": "xiex.my.id_api_ai",
@@ -5591,7 +5820,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/xiex.my.id_api_ai"
   },
   {
     "id": "neonheart711.theme",
@@ -5615,7 +5845,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-05-04 07:48:02",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/neonheart711.theme"
   },
   {
     "id": "acode.plugin.floatingsearch",
@@ -5639,7 +5870,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-11-28 19:29:40",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.floatingsearch"
   },
   {
     "id": "com.wnsanchez.ipynb_viewer",
@@ -5663,7 +5895,8 @@
     "author_verified": 0,
     "min_version_code": 1011,
     "package_updated_at": "2026-11-20 17:18:11",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.wnsanchez.ipynb_viewer"
   },
   {
     "id": "neonheart711.theme.v2",
@@ -5687,7 +5920,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/neonheart711.theme.v2"
   },
   {
     "id": "fulminyx.plugin.userdb",
@@ -5711,7 +5945,8 @@
     "author_verified": 0,
     "min_version_code": 900,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/fulminyx.plugin.userdb"
   },
   {
     "id": "kuro.sidebutton.fix",
@@ -5735,7 +5970,8 @@
     "author_verified": 0,
     "min_version_code": 1000,
     "package_updated_at": "2026-08-07 20:40:17",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/kuro.sidebutton.fix"
   },
   {
     "id": "com.acode.postgresql",
@@ -5759,7 +5995,8 @@
     "author_verified": 0,
     "min_version_code": 972,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.acode.postgresql"
   },
   {
     "id": "x.treesitter",
@@ -5783,7 +6020,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/x.treesitter"
   },
   {
     "id": "telegram.bot.manager",
@@ -5807,7 +6045,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-11-09 07:00:52",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/telegram.bot.manager"
   },
   {
     "id": "com.ayush.quicksnippet",
@@ -5831,7 +6070,8 @@
     "author_verified": 0,
     "min_version_code": 292,
     "package_updated_at": "2026-10-06 17:22:32",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.ayush.quicksnippet"
   },
   {
     "id": "null.plugin.iframe",
@@ -5855,7 +6095,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-10-03 13:07:30",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/null.plugin.iframe"
   },
   {
     "id": "kuro.filenameonly",
@@ -5879,7 +6120,8 @@
     "author_verified": 0,
     "min_version_code": 1000,
     "package_updated_at": "2026-07-06 02:49:23",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/kuro.filenameonly"
   },
   {
     "id": "com.neonheart711.candyneon",
@@ -5903,7 +6145,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.neonheart711.candyneon"
   },
   {
     "id": "com.asyncpranav.acodepets",
@@ -5927,7 +6170,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.asyncpranav.acodepets"
   },
   {
     "id": "github",
@@ -5951,7 +6195,8 @@
     "author_verified": 0,
     "min_version_code": -1,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/github"
   },
   {
     "id": "kurodaki.startup.loader.demo.theme",
@@ -5975,7 +6220,8 @@
     "author_verified": 0,
     "min_version_code": 292,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/kurodaki.startup.loader.demo.theme"
   },
   {
     "id": "com.fikriwardana.aichat",
@@ -5999,7 +6245,8 @@
     "author_verified": 0,
     "min_version_code": 954,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.fikriwardana.aichat"
   },
   {
     "id": "webfonts",
@@ -6023,7 +6270,8 @@
     "author_verified": 0,
     "min_version_code": 292,
     "package_updated_at": "2026-04-14 02:12:26",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/webfonts"
   },
   {
     "id": "sync",
@@ -6047,7 +6295,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/sync"
   },
   {
     "id": "acode.dockerfile.client",
@@ -6071,7 +6320,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.dockerfile.client"
   },
   {
     "id": "com.ayush.cardstudio",
@@ -6095,7 +6345,8 @@
     "author_verified": 0,
     "min_version_code": 292,
     "package_updated_at": "2026-10-07 11:26:09",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.ayush.cardstudio"
   },
   {
     "id": "iconbrowser",
@@ -6119,7 +6370,8 @@
     "author_verified": 0,
     "min_version_code": 292,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/iconbrowser"
   },
   {
     "id": "com.delfin.splitpanel",
@@ -6143,7 +6395,8 @@
     "author_verified": 0,
     "min_version_code": 958,
     "package_updated_at": "2026-09-20 00:01:58",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.delfin.splitpanel"
   },
   {
     "id": "mermaid_preview",
@@ -6167,7 +6420,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/mermaid_preview"
   },
   {
     "id": "acode.plugin.anycdn",
@@ -6191,7 +6445,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.anycdn"
   },
   {
     "id": "com.rsj.ronilson.csspeek",
@@ -6215,7 +6470,8 @@
     "author_verified": 1,
     "min_version_code": 1002,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.rsj.ronilson.csspeek"
   },
   {
     "id": "com.asyncpranav.bettercomments",
@@ -6239,7 +6495,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.asyncpranav.bettercomments"
   },
   {
     "id": "acode.yaml.client",
@@ -6263,7 +6520,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.yaml.client"
   },
   {
     "id": "com.rjcamandona123.php_predict",
@@ -6287,7 +6545,8 @@
     "author_verified": 0,
     "min_version_code": 292,
     "package_updated_at": "2026-11-05 17:03:28",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.rjcamandona123.php_predict"
   },
   {
     "id": "acode.console.cleaner",
@@ -6311,7 +6570,8 @@
     "author_verified": 0,
     "min_version_code": 292,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.console.cleaner"
   },
   {
     "id": "acode.plugin.pixel_icons",
@@ -6335,7 +6595,8 @@
     "author_verified": 0,
     "min_version_code": 289,
     "package_updated_at": "2026-02-15 20:52:41",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.pixel_icons"
   },
   {
     "id": "com.mrjeffagency.musicplayer",
@@ -6359,7 +6620,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-11-21 18:47:24",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.mrjeffagency.musicplayer"
   },
   {
     "id": "mihirnull.org_node",
@@ -6383,7 +6645,8 @@
     "author_verified": 0,
     "min_version_code": 1002,
     "package_updated_at": "2026-10-30 06:14:57",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/mihirnull.org_node"
   },
   {
     "id": "acode.ruby.client",
@@ -6407,7 +6670,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.ruby.client"
   },
   {
     "id": "com.acode.svelteformatter",
@@ -6431,7 +6695,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-03-31 10:00:09",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.acode.svelteformatter"
   },
   {
     "id": "acode.theme.verdant",
@@ -6455,7 +6720,8 @@
     "author_verified": 0,
     "min_version_code": 972,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.theme.verdant"
   },
   {
     "id": "acode.devx.theme.rosepine",
@@ -6479,7 +6745,8 @@
     "author_verified": 0,
     "min_version_code": 972,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.devx.theme.rosepine"
   },
   {
     "id": "ajr.datapack_icons.acode",
@@ -6503,7 +6770,8 @@
     "author_verified": 0,
     "min_version_code": 1012,
     "package_updated_at": "2026-10-08 18:16:51",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/ajr.datapack_icons.acode"
   },
   {
     "id": "com.custom.bundleworkspace",
@@ -6527,7 +6795,8 @@
     "author_verified": 0,
     "min_version_code": 958,
     "package_updated_at": "2026-10-25 05:37:55",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.custom.bundleworkspace"
   },
   {
     "id": "acode.plugin.packagemanager",
@@ -6551,7 +6820,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.packagemanager"
   },
   {
     "id": "rk.adoc",
@@ -6575,7 +6845,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/rk.adoc"
   },
   {
     "id": "com.repechul.acode.keyboard.disabler.plugin",
@@ -6599,7 +6870,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.repechul.acode.keyboard.disabler.plugin"
   },
   {
     "id": "acode.todo.highlighter",
@@ -6623,7 +6895,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.todo.highlighter"
   },
   {
     "id": "acode.plugin.cdn.manager",
@@ -6647,7 +6920,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.cdn.manager"
   },
   {
     "id": "blade.formatter.zafar",
@@ -6671,7 +6945,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/blade.formatter.zafar"
   },
   {
     "id": "com.kaka.hsl_snippet_lgc",
@@ -6695,7 +6970,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.kaka.hsl_snippet_lgc"
   },
   {
     "id": "ssh.remote.fs",
@@ -6719,7 +6995,8 @@
     "author_verified": 0,
     "min_version_code": 970,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/ssh.remote.fs"
   },
   {
     "id": "acode.plugin.clickrun",
@@ -6743,7 +7020,8 @@
     "author_verified": 0,
     "min_version_code": 967,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.clickrun"
   },
   {
     "id": "axpo.dev",
@@ -6767,7 +7045,8 @@
     "author_verified": 0,
     "min_version_code": 958,
     "package_updated_at": "2026-03-16 08:45:24",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/axpo.dev"
   },
   {
     "id": "acode.plugin.repechul.godot.editortheme",
@@ -6791,7 +7070,8 @@
     "author_verified": 0,
     "min_version_code": 292,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.repechul.godot.editortheme"
   },
   {
     "id": "acode.faah",
@@ -6815,7 +7095,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.faah"
   },
   {
     "id": "acode.plugin.smartprojectgenerator",
@@ -6839,7 +7120,8 @@
     "author_verified": 0,
     "min_version_code": -1,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.smartprojectgenerator"
   },
   {
     "id": "acode.terraform.client",
@@ -6863,7 +7145,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.terraform.client"
   },
   {
     "id": "acode.haskell.client",
@@ -6887,7 +7170,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.haskell.client"
   },
   {
     "id": "com.mohamed.scientificcalculator",
@@ -6911,7 +7195,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-11-20 13:37:57",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.mohamed.scientificcalculator"
   },
   {
     "id": "acode.plugin.typst",
@@ -6935,7 +7220,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.typst"
   },
   {
     "id": "acode.plugin.urus.foundation",
@@ -6959,7 +7245,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.urus.foundation"
   },
   {
     "id": "terser",
@@ -6983,7 +7270,8 @@
     "author_verified": 0,
     "min_version_code": 292,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/terser"
   },
   {
     "id": "acode.theme.aurora",
@@ -7007,7 +7295,8 @@
     "author_verified": 0,
     "min_version_code": 972,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.theme.aurora"
   },
   {
     "id": "acode.plugin.mini_leet",
@@ -7031,7 +7320,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.mini_leet"
   },
   {
     "id": "com.ashwinmathew.cppalpinekit",
@@ -7055,7 +7345,8 @@
     "author_verified": 0,
     "min_version_code": 291,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.ashwinmathew.cppalpinekit"
   },
   {
     "id": "acode.theme.glacier",
@@ -7079,7 +7370,8 @@
     "author_verified": 0,
     "min_version_code": 972,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.theme.glacier"
   },
   {
     "id": "acode.elm.client",
@@ -7103,7 +7395,8 @@
     "author_verified": 1,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.elm.client"
   },
   {
     "id": "com.ayush.devtoolkit",
@@ -7127,7 +7420,8 @@
     "author_verified": 0,
     "min_version_code": 292,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.ayush.devtoolkit"
   },
   {
     "id": "acode.plugin.vitest_snippets",
@@ -7151,7 +7445,8 @@
     "author_verified": 0,
     "min_version_code": 1000,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.vitest_snippets"
   },
   {
     "id": "love2d",
@@ -7177,7 +7472,8 @@
     "package_updated_at": "2026-06-17 03:55:39",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/love2d"
   },
   {
     "id": "com.ayush.guidesstudio",
@@ -7201,7 +7497,8 @@
     "author_verified": 0,
     "min_version_code": 292,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.ayush.guidesstudio"
   },
   {
     "id": "com.ayush.templatestudio",
@@ -7225,7 +7522,8 @@
     "author_verified": 0,
     "min_version_code": 292,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.ayush.templatestudio"
   },
   {
     "id": "mrjeffagency.templates",
@@ -7249,7 +7547,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/mrjeffagency.templates"
   },
   {
     "id": "com.rsj_ronilson.acode.log.ninja",
@@ -7273,7 +7572,8 @@
     "author_verified": 1,
     "min_version_code": 850,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.rsj_ronilson.acode.log.ninja"
   },
   {
     "id": "mrjeffagency.sshsftp",
@@ -7297,7 +7597,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/mrjeffagency.sshsftp"
   },
   {
     "id": "com.byteforge88.cherryblossom.theme",
@@ -7321,7 +7622,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.byteforge88.cherryblossom.theme"
   },
   {
     "id": "rsjronilson.task.manager2",
@@ -7345,7 +7647,8 @@
     "author_verified": 1,
     "min_version_code": 292,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/rsjronilson.task.manager2"
   },
   {
     "id": "mrjeffagency2.opencode",
@@ -7369,7 +7672,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/mrjeffagency2.opencode"
   },
   {
     "id": "com.krishna8564.acode.projectdoctor",
@@ -7393,7 +7697,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.krishna8564.acode.projectdoctor"
   },
   {
     "id": "acode.backdrop",
@@ -7417,7 +7722,8 @@
     "author_verified": 0,
     "min_version_code": 972,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.backdrop"
   },
   {
     "id": "com.ayze.acode_terminal_studio",
@@ -7441,7 +7747,8 @@
     "author_verified": 0,
     "min_version_code": 963,
     "package_updated_at": "2026-11-28 13:15:45",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.ayze.acode_terminal_studio"
   },
   {
     "id": "surf",
@@ -7467,7 +7774,8 @@
     "package_updated_at": "2026-06-17 03:49:33",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/surf"
   },
   {
     "id": "mrjeffagency.phpworkstation",
@@ -7491,7 +7799,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/mrjeffagency.phpworkstation"
   },
   {
     "id": "aiagent.a3.free",
@@ -7515,7 +7824,8 @@
     "author_verified": 0,
     "min_version_code": 292,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/aiagent.a3.free"
   },
   {
     "id": "soteenstudio.plugin.lightvm",
@@ -7539,7 +7849,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/soteenstudio.plugin.lightvm"
   },
   {
     "id": "com.ayush.saffronnight",
@@ -7563,7 +7874,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.ayush.saffronnight"
   },
   {
     "id": "mrjeffagency.sideterminal",
@@ -7587,7 +7899,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/mrjeffagency.sideterminal"
   },
   {
     "id": "com.witai.coder",
@@ -7611,7 +7924,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.witai.coder"
   },
   {
     "id": "com.acode.shimeji_ee",
@@ -7635,7 +7949,8 @@
     "author_verified": 0,
     "min_version_code": 292,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.acode.shimeji_ee"
   },
   {
     "id": "cm.rsj_ronillson.cssintellisense",
@@ -7659,7 +7974,8 @@
     "author_verified": 1,
     "min_version_code": 950,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/cm.rsj_ronillson.cssintellisense"
   },
   {
     "id": "acode.theme.cinder",
@@ -7683,7 +7999,8 @@
     "author_verified": 0,
     "min_version_code": 972,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.theme.cinder"
   },
   {
     "id": "com.custom.arepomixgui",
@@ -7707,7 +8024,8 @@
     "author_verified": 0,
     "min_version_code": 958,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.custom.arepomixgui"
   },
   {
     "id": "mrjeffagency.notes",
@@ -7731,7 +8049,8 @@
     "author_verified": 0,
     "min_version_code": -1,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/mrjeffagency.notes"
   },
   {
     "id": "com.rsj_codesnap.acode.ts",
@@ -7755,7 +8074,8 @@
     "author_verified": 1,
     "min_version_code": 1000,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.rsj_codesnap.acode.ts"
   },
   {
     "id": "myzert.acode.discord.rpc",
@@ -7779,7 +8099,8 @@
     "author_verified": 0,
     "min_version_code": -1,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/myzert.acode.discord.rpc"
   },
   {
     "id": "dev.heyitsaadin.messages",
@@ -7803,7 +8124,8 @@
     "author_verified": 0,
     "min_version_code": 1,
     "package_updated_at": "2026-11-28 18:38:18",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/dev.heyitsaadin.messages"
   },
   {
     "id": "zafar.pawno.compiler",
@@ -7827,7 +8149,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/zafar.pawno.compiler"
   },
   {
     "id": "com.arpan.quickview",
@@ -7851,7 +8174,8 @@
     "author_verified": 0,
     "min_version_code": 967,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.arpan.quickview"
   },
   {
     "id": "com.rextonite.hexcode",
@@ -7875,7 +8199,8 @@
     "author_verified": 0,
     "min_version_code": 1010,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.rextonite.hexcode"
   },
   {
     "id": "mrcoding2012.fileviewerpro",
@@ -7899,7 +8224,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/mrcoding2012.fileviewerpro"
   },
   {
     "id": "pro.flutter.lsp",
@@ -7925,7 +8251,8 @@
     "package_updated_at": "2026-06-26 17:07:15",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/pro.flutter.lsp"
   },
   {
     "id": "acode.env.prisma.highlight",
@@ -7951,7 +8278,8 @@
     "package_updated_at": "2026-10-31 10:15:47",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.env.prisma.highlight"
   },
   {
     "id": "dev.klax.math",
@@ -7975,7 +8303,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/dev.klax.math"
   },
   {
     "id": "com.dayasagar.devforge.appbuilder",
@@ -8001,7 +8330,8 @@
     "package_updated_at": "2026-11-18 03:09:36",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.dayasagar.devforge.appbuilder"
   },
   {
     "id": "com.relay.apiclient.pro",
@@ -8027,7 +8357,8 @@
     "package_updated_at": "2026-11-15 03:43:15",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.relay.apiclient.pro"
   },
   {
     "id": "com.atom.onethemes",
@@ -8051,7 +8382,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.atom.onethemes"
   },
   {
     "id": "mrcoding2012.regexpro",
@@ -8075,7 +8407,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/mrcoding2012.regexpro"
   },
   {
     "id": "dayasagar.completest",
@@ -8101,7 +8434,8 @@
     "package_updated_at": "2026-11-22 16:17:46",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/dayasagar.completest"
   },
   {
     "id": "thunder.plugin.csv_to_table",
@@ -8127,7 +8461,8 @@
     "package_updated_at": "2025-08-17 08:49:41",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/thunder.plugin.csv_to_table"
   },
   {
     "id": "pdfviewer.pinchzoom",
@@ -8151,7 +8486,8 @@
     "author_verified": 0,
     "min_version_code": 950,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/pdfviewer.pinchzoom"
   },
   {
     "id": "acode.plugin.shadcn_ui_snippets",
@@ -8175,7 +8511,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": "2026-11-28 13:02:18",
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.shadcn_ui_snippets"
   },
   {
     "id": "mrjeffagency.aiagentpro",
@@ -8199,7 +8536,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/mrjeffagency.aiagentpro"
   },
   {
     "id": "acode.plugin.tab_pro",
@@ -8225,7 +8563,8 @@
     "package_updated_at": "2026-05-24 06:49:43",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.tab_pro"
   },
   {
     "id": "acode.markdown.allinone",
@@ -8249,7 +8588,8 @@
     "author_verified": 0,
     "min_version_code": 1008,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.markdown.allinone"
   },
   {
     "id": "com.degrace.geminiai",
@@ -8275,7 +8615,8 @@
     "package_updated_at": null,
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.degrace.geminiai"
   },
   {
     "id": "mrcoding2012.devtoolboxlite",
@@ -8299,7 +8640,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/mrcoding2012.devtoolboxlite"
   },
   {
     "id": "com.dayasagar.flutterdev.pro",
@@ -8325,7 +8667,8 @@
     "package_updated_at": "2026-11-21 04:28:44",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.dayasagar.flutterdev.pro"
   },
   {
     "id": "dev.figsh.fscss",
@@ -8349,7 +8692,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/dev.figsh.fscss"
   },
   {
     "id": "acode.plugin.javatools",
@@ -8375,7 +8719,8 @@
     "package_updated_at": null,
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.javatools"
   },
   {
     "id": "acode.devicons",
@@ -8401,7 +8746,8 @@
     "package_updated_at": "2026-10-17 18:49:32",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.devicons"
   },
   {
     "id": "mrcoding2012.devtoolboxpro",
@@ -8425,7 +8771,8 @@
     "author_verified": 0,
     "min_version_code": 290,
     "package_updated_at": null,
-    "owned": true
+    "owned": true,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/mrcoding2012.devtoolboxpro"
   },
   {
     "id": "codewithai.agent.pro",
@@ -8451,7 +8798,8 @@
     "package_updated_at": "2026-11-21 08:41:44",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/codewithai.agent.pro"
   },
   {
     "id": "acode.omni.ai.agent.lite",
@@ -8477,7 +8825,8 @@
     "package_updated_at": "2026-11-20 07:58:33",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.omni.ai.agent.lite"
   },
   {
     "id": "com.degrace.template",
@@ -8503,7 +8852,8 @@
     "package_updated_at": null,
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.degrace.template"
   },
   {
     "id": "com.foxdebug.github_folder_pusher",
@@ -8529,7 +8879,8 @@
     "package_updated_at": "2026-11-22 19:00:49",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.foxdebug.github_folder_pusher"
   },
   {
     "id": "kurodaki.startup.loader.theme",
@@ -8555,7 +8906,8 @@
     "package_updated_at": "2026-11-16 20:07:15",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/kurodaki.startup.loader.theme"
   },
   {
     "id": "acode.plugin.tab_xp",
@@ -8581,7 +8933,8 @@
     "package_updated_at": "2026-05-24 06:52:52",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.tab_xp"
   },
   {
     "id": "com.dartpilot.lsp",
@@ -8607,7 +8960,8 @@
     "package_updated_at": "2026-09-25 06:30:42",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.dartpilot.lsp"
   },
   {
     "id": "acode.expo.theme",
@@ -8633,7 +8987,8 @@
     "package_updated_at": null,
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.expo.theme"
   },
   {
     "id": "plugin.acode.corcpptools.advanced",
@@ -8659,7 +9014,8 @@
     "package_updated_at": "2026-11-21 11:09:17",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/plugin.acode.corcpptools.advanced"
   },
   {
     "id": "com.acodebar.touchbar",
@@ -8685,7 +9041,8 @@
     "package_updated_at": "2026-11-05 14:23:11",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.acodebar.touchbar"
   },
   {
     "id": "acode.powermode",
@@ -8711,7 +9068,8 @@
     "package_updated_at": null,
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.powermode"
   },
   {
     "id": "com.aman.jellyfishtheme.cm",
@@ -8737,7 +9095,8 @@
     "package_updated_at": null,
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.aman.jellyfishtheme.cm"
   },
   {
     "id": "com.dayasagar.json_to_model",
@@ -8763,7 +9122,8 @@
     "package_updated_at": null,
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.dayasagar.json_to_model"
   },
   {
     "id": "plugin.acode.nodevisualdebugger",
@@ -8789,7 +9149,8 @@
     "package_updated_at": null,
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/plugin.acode.nodevisualdebugger"
   },
   {
     "id": "com.terminalcommandhelper.plugin",
@@ -8815,7 +9176,8 @@
     "package_updated_at": null,
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.terminalcommandhelper.plugin"
   },
   {
     "id": "aiagent.a3.pro",
@@ -8841,7 +9203,8 @@
     "package_updated_at": null,
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/aiagent.a3.pro"
   },
   {
     "id": "dev.pythondevpro.studio",
@@ -8867,7 +9230,8 @@
     "package_updated_at": null,
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/dev.pythondevpro.studio"
   },
   {
     "id": "com.dayasagar.webview.appbuilder",
@@ -8893,7 +9257,8 @@
     "package_updated_at": null,
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.dayasagar.webview.appbuilder"
   },
   {
     "id": "plugin.acode.projectrefactor",
@@ -8919,7 +9284,8 @@
     "package_updated_at": null,
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/plugin.acode.projectrefactor"
   },
   {
     "id": "com.degrace.apitesterpremium",
@@ -8945,7 +9311,8 @@
     "package_updated_at": null,
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.degrace.apitesterpremium"
   },
   {
     "id": "com.degrace.halloweens",
@@ -8971,7 +9338,8 @@
     "package_updated_at": null,
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.degrace.halloweens"
   },
   {
     "id": "com.copilot",
@@ -8997,6 +9365,7 @@
     "package_updated_at": "2026-11-13 17:12:42",
     "currency": "AED",
     "currencySymbol": "د.إ",
-    "owned": false
+    "owned": false,
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.copilot"
   }
 ]

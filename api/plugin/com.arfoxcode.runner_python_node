@@ -20,5 +20,6 @@
   "author_verified": 0,
   "min_version_code": 316,
   "package_updated_at": "2026-05-27 03:31:28",
-  "owned": true
+  "owned": true,
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.arfoxcode.runner_python_node"
 }
