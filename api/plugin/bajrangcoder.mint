@@ -2,7 +2,7 @@
   "id": "bajrangcoder.mint",
   "sku": "plugin_1291197570n",
   "icon": "https://acode.app/plugin-icon/bajrangcoder.mint",
-  "name": "AcodeMint",
+  "name": "IntellixMint",
   "price": 0,
   "author": "Raunak Raj",
   "user_id": 2,

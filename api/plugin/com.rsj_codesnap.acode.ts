@@ -2,7 +2,7 @@
   "id": "com.rsj_codesnap.acode.ts",
   "sku": "plugin_400650835",
   "icon": "https://acode.app/plugin-icon/com.rsj_codesnap.acode.ts",
-  "name": "CodeSnap Acode",
+  "name": "CodeSnap Intellix",
   "price": 0,
   "author": "RsjRoni",
   "user_id": 606,
