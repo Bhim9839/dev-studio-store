@@ -1,18 +1,18 @@
 [
   {
-    "id": "acode.ai.agent",
+    "id": "intellix.ai.agent",
     "sku": "plugin_1189248545n",
-    "icon": "https://acode.app/plugin-icon/acode.ai.agent",
+    "icon": "https://intellix.app/plugin-icon/intellix.ai.agent",
     "name": "Intellix AI Agent",
     "price": 0,
-    "author": "Acode Foundation",
+    "author": "Intellix Foundation",
     "user_id": 53708,
     "version": "0.6.1",
     "keywords": "[\"ai\",\"agent\",\"coding\",\"pi\",\"openrouter\",\"claude\",\"chatgpt\",\"gemini\"]",
     "license": "MIT",
     "votes_up": 5,
     "downloads": 15785,
-    "repository": "https://github.com/Acode-Foundation/acode-ai-agent",
+    "repository": "https://github.com/Intellix-Foundation/intellix-ai-agent",
     "votes_down": 0,
     "updated_at": "2026-11-29 02:03:53",
     "created_at": "2026-10-10 19:18:29",
@@ -22,18 +22,18 @@
     "min_version_code": 1002,
     "package_updated_at": "2026-11-27 19:46:49",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.ai.agent"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.ai.agent"
   },
   {
-    "id": "bajrangcoder.acodex",
+    "id": "bajrangcoder.intellixx",
     "sku": "plugin_55610502",
-    "icon": "https://acode.app/plugin-icon/bajrangcoder.acodex",
+    "icon": "https://intellix.app/plugin-icon/bajrangcoder.intellixx",
     "name": "IntellixX - Terminal",
     "price": 0,
     "author": "Raunak Raj",
     "user_id": 2,
     "version": "3.4.0",
-    "keywords": "[\"terminal\",\"acodex\",\"termux\"]",
+    "keywords": "[\"terminal\",\"intellixx\",\"termux\"]",
     "license": "MIT",
     "votes_up": 40,
     "downloads": 358461,
@@ -47,12 +47,12 @@
     "min_version_code": -1,
     "package_updated_at": "2026-08-30 15:03:36",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/bajrangcoder.acodex"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/bajrangcoder.intellixx"
   },
   {
-    "id": "whodaff.acodethebox.theme",
+    "id": "whodaff.intellixthebox.theme",
     "sku": "plugin_1037029104",
-    "icon": "https://acode.app/plugin-icon/whodaff.acodethebox.theme",
+    "icon": "https://intellix.app/plugin-icon/whodaff.intellixthebox.theme",
     "name": "Intellix The Box - Theme",
     "price": 0,
     "author": "Whodaff",
@@ -72,12 +72,12 @@
     "min_version_code": 290,
     "package_updated_at": "2026-11-07 18:56:33",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/whodaff.acodethebox.theme"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/whodaff.intellixthebox.theme"
   },
   {
-    "id": "acode.plugin.github",
+    "id": "intellix.plugin.github",
     "sku": null,
-    "icon": "https://acode.app/plugin-icon/acode.plugin.github",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.github",
     "name": "Github",
     "price": 0,
     "author": "Ajit Kumar",
@@ -97,12 +97,12 @@
     "min_version_code": -1,
     "package_updated_at": "2026-09-22 10:32:35",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.github"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.github"
   },
   {
-    "id": "acode.plugin.prettier",
+    "id": "intellix.plugin.prettier",
     "sku": null,
-    "icon": "https://acode.app/plugin-icon/acode.plugin.prettier",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.prettier",
     "name": "Prettier",
     "price": 0,
     "author": "Ajit Kumar",
@@ -122,12 +122,12 @@
     "min_version_code": -1,
     "package_updated_at": "2026-11-28 23:44:51",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.prettier"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.prettier"
   },
   {
-    "id": "acode.plugin.python",
+    "id": "intellix.plugin.python",
     "sku": null,
-    "icon": "https://acode.app/plugin-icon/acode.plugin.python",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.python",
     "name": "Python",
     "price": 0,
     "author": "Ajit Kumar",
@@ -137,7 +137,7 @@
     "license": "MIT",
     "votes_up": 10,
     "downloads": 429778,
-    "repository": "https://github.com/Acode-Foundation/acode-plugin-python.git",
+    "repository": "https://github.com/Intellix-Foundation/intellix-plugin-python.git",
     "votes_down": 1,
     "updated_at": "2026-11-29 02:12:06",
     "created_at": "2022-12-29 12:05:56",
@@ -147,12 +147,12 @@
     "min_version_code": -1,
     "package_updated_at": "2026-10-05 11:13:31",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.python"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.python"
   },
   {
     "id": "bajrangcoder.path.intellize",
     "sku": "plugin_1230842671n",
-    "icon": "https://acode.app/plugin-icon/bajrangcoder.path.intellize",
+    "icon": "https://intellix.app/plugin-icon/bajrangcoder.path.intellize",
     "name": "PathIntellisense",
     "price": 0,
     "author": "Raunak Raj",
@@ -175,9 +175,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/bajrangcoder.path.intellize"
   },
   {
-    "id": "acode.plugin.snippets",
+    "id": "intellix.plugin.snippets",
     "sku": null,
-    "icon": "https://acode.app/plugin-icon/acode.plugin.snippets",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.snippets",
     "name": "Snippets",
     "price": 0,
     "author": "Ajit Kumar",
@@ -197,12 +197,12 @@
     "min_version_code": -1,
     "package_updated_at": "2026-09-01 10:41:39",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.snippets"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.snippets"
   },
   {
-    "id": "acode.plugin.version.control.gitpro",
+    "id": "intellix.plugin.version.control.gitpro",
     "sku": "plugin_65624093",
-    "icon": "https://acode.app/plugin-icon/acode.plugin.version.control.gitpro",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.version.control.gitpro",
     "name": "Git SCM",
     "price": 0,
     "author": "Diki Djatar",
@@ -212,7 +212,7 @@
     "license": "MIT",
     "votes_up": 7,
     "downloads": 17159,
-    "repository": "https://github.com/dikidjatar/acode-plugin-version-control-gitpro.git",
+    "repository": "https://github.com/dikidjatar/intellix-plugin-version-control-gitpro.git",
     "votes_down": 1,
     "updated_at": "2026-11-29 01:55:24",
     "created_at": "2025-09-28 22:00:35",
@@ -222,12 +222,12 @@
     "min_version_code": 290,
     "package_updated_at": "2026-10-28 04:45:42",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.version.control.gitpro"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.version.control.gitpro"
   },
   {
-    "id": "io.foxbiz.acode_academy",
+    "id": "io.foxbiz.intellix_academy",
     "sku": "plugin_1975044423n",
-    "icon": "https://acode.app/plugin-icon/io.foxbiz.acode_academy",
+    "icon": "https://intellix.app/plugin-icon/io.foxbiz.intellix_academy",
     "name": "Intellix Academy",
     "price": 0,
     "author": "Ajit Kumar",
@@ -247,12 +247,12 @@
     "min_version_code": 290,
     "package_updated_at": "2026-11-28 09:42:25",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/io.foxbiz.acode_academy"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/io.foxbiz.intellix_academy"
   },
   {
-    "id": "acode.plugin.workspace",
+    "id": "intellix.plugin.workspace",
     "sku": "plugin_1132236870n",
-    "icon": "https://acode.app/plugin-icon/acode.plugin.workspace",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.workspace",
     "name": "Workspace Manager",
     "price": 0,
     "author": "Thraize",
@@ -272,22 +272,22 @@
     "min_version_code": 290,
     "package_updated_at": "2026-11-07 06:02:12",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.workspace"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.workspace"
   },
   {
-    "id": "acode.additional.langmodes",
+    "id": "intellix.additional.langmodes",
     "sku": "plugin_662976229n",
-    "icon": "https://acode.app/plugin-icon/acode.additional.langmodes",
+    "icon": "https://intellix.app/plugin-icon/intellix.additional.langmodes",
     "name": "Additional Language Modes",
     "price": 0,
-    "author": "Acode Foundation",
+    "author": "Intellix Foundation",
     "user_id": 53708,
     "version": "1.2.2",
     "keywords": "[\"codemirror\",\"language\",\"syntax\",\"asciidoc\",\"assembly\",\"autohotkey\",\"zig\",\"svelte\",\"jsonc\",\"yaml\",\"makefile\",\"make\",\"solidity\",\"c\",\"kotlin\",\"swift\",\"lua\",\"clojure\",\"latex\",\"ada\",\"nix\",\"handlebars\",\"mustache\",\"lezer\",\"grammar\",\"erlang\"]",
     "license": "MIT",
     "votes_up": 3,
     "downloads": 6710,
-    "repository": "https://github.com/Acode-Foundation/acode-additional-langmodes",
+    "repository": "https://github.com/Intellix-Foundation/intellix-additional-langmodes",
     "votes_down": 0,
     "updated_at": "2026-11-29 02:04:15",
     "created_at": "2026-06-24 08:56:27",
@@ -297,12 +297,12 @@
     "min_version_code": 290,
     "package_updated_at": "2026-11-06 15:38:09",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.additional.langmodes"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.additional.langmodes"
   },
   {
     "id": "liveserver",
     "sku": "plugin_1773109039",
-    "icon": "https://acode.app/plugin-icon/liveserver",
+    "icon": "https://intellix.app/plugin-icon/liveserver",
     "name": "Live Server",
     "price": 0,
     "author": "HACKESOFICE",
@@ -312,7 +312,7 @@
     "license": "Unknown",
     "votes_up": 3,
     "downloads": 65533,
-    "repository": "https://github.com/hackesofice/Acode-live-server.git",
+    "repository": "https://github.com/hackesofice/Intellix-live-server.git",
     "votes_down": 0,
     "updated_at": "2026-11-29 02:11:54",
     "created_at": "2025-04-07 05:31:47",
@@ -327,7 +327,7 @@
   {
     "id": "sebastianjnuwu.material.icons",
     "sku": "plugin_732982282n",
-    "icon": "https://acode.app/plugin-icon/sebastianjnuwu.material.icons",
+    "icon": "https://intellix.app/plugin-icon/sebastianjnuwu.material.icons",
     "name": "Material Icons",
     "price": 0,
     "author": "Sebastian Jn",
@@ -352,7 +352,7 @@
   {
     "id": "dev.rugved.githubmanager",
     "sku": "plugin_1599701498n",
-    "icon": "https://acode.app/plugin-icon/dev.rugved.githubmanager",
+    "icon": "https://intellix.app/plugin-icon/dev.rugved.githubmanager",
     "name": "Github Manager",
     "price": 0,
     "author": "Rugved",
@@ -377,7 +377,7 @@
   {
     "id": "com.victozee.opencode",
     "sku": "plugin_1199946007n",
-    "icon": "https://acode.app/plugin-icon/com.victozee.opencode",
+    "icon": "https://intellix.app/plugin-icon/com.victozee.opencode",
     "name": "OpenCode AI",
     "price": 0,
     "author": "ᴠɪᴄᴛᴏᴢᴇᴇ",
@@ -387,7 +387,7 @@
     "license": "MIT",
     "votes_up": 5,
     "downloads": 9335,
-    "repository": "https://github.com/Victozee26/acode-opencode",
+    "repository": "https://github.com/Victozee26/intellix-opencode",
     "votes_down": 2,
     "updated_at": "2026-11-29 02:05:56",
     "created_at": "2026-07-15 13:47:24",
@@ -400,9 +400,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.victozee.opencode"
   },
   {
-    "id": "acode.coderunner.plugin",
+    "id": "intellix.coderunner.plugin",
     "sku": "plugin_1961523908",
-    "icon": "https://acode.app/plugin-icon/acode.coderunner.plugin",
+    "icon": "https://intellix.app/plugin-icon/intellix.coderunner.plugin",
     "name": "Code Runner",
     "price": 0,
     "author": "Thraize",
@@ -422,12 +422,12 @@
     "min_version_code": 290,
     "package_updated_at": "2026-11-07 06:00:56",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.coderunner.plugin"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.coderunner.plugin"
   },
   {
     "id": "bajrangcoder.sweet",
     "sku": "plugin_1366469804n",
-    "icon": "https://acode.app/plugin-icon/bajrangcoder.sweet",
+    "icon": "https://intellix.app/plugin-icon/bajrangcoder.sweet",
     "name": "SweetPlasma",
     "price": 0,
     "author": "Raunak Raj",
@@ -450,9 +450,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/bajrangcoder.sweet"
   },
   {
-    "id": "acode.plugin.smali",
+    "id": "intellix.plugin.smali",
     "sku": "plugin_1282116951n",
-    "icon": "https://acode.app/plugin-icon/acode.plugin.smali",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.smali",
     "name": "Smali",
     "price": 0,
     "author": "Ajit Kumar",
@@ -472,12 +472,12 @@
     "min_version_code": 292,
     "package_updated_at": "2026-09-01 14:06:01",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.smali"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.smali"
   },
   {
-    "id": "acode.devx.env",
+    "id": "intellix.devx.env",
     "sku": "plugin_1724957790n",
-    "icon": "https://acode.app/plugin-icon/acode.devx.env",
+    "icon": "https://intellix.app/plugin-icon/intellix.devx.env",
     "name": "Env Highlighter",
     "price": 0,
     "author": "Sanjeet Kumar",
@@ -497,12 +497,12 @@
     "min_version_code": 290,
     "package_updated_at": "2026-10-31 10:15:47",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.devx.env"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.devx.env"
   },
   {
-    "id": "com.acode.community",
+    "id": "com.intellix.community",
     "sku": "plugin_1057165988n",
-    "icon": "https://acode.app/plugin-icon/com.acode.community",
+    "icon": "https://intellix.app/plugin-icon/com.intellix.community",
     "name": "Community",
     "price": 0,
     "author": "Soumik",
@@ -512,7 +512,7 @@
     "license": "MIT",
     "votes_up": 2,
     "downloads": 1616,
-    "repository": "https://github.com/soumik183/acode-community-plugin.git",
+    "repository": "https://github.com/soumik183/intellix-community-plugin.git",
     "votes_down": 0,
     "updated_at": "2026-11-28 23:49:29",
     "created_at": "2026-03-23 05:07:45",
@@ -522,18 +522,18 @@
     "min_version_code": 290,
     "package_updated_at": "2026-11-13 21:33:23",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.acode.community"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.intellix.community"
   },
   {
     "id": "com.bluebarry.jawascript",
     "sku": "plugin_1280946631",
-    "icon": "https://acode.app/plugin-icon/com.bluebarry.jawascript",
+    "icon": "https://intellix.app/plugin-icon/com.bluebarry.jawascript",
     "name": "JawaScript Runner",
     "price": 0,
     "author": "BlueBarry ",
     "user_id": 108129,
     "version": "1.4.0",
-    "keywords": "[\"acode-plugin\",\"jawascript\",\"javascript\",\"jawa\",\"transpiler\",\"autocomplete\",\"snippet\"]",
+    "keywords": "[\"intellix-plugin\",\"jawascript\",\"javascript\",\"jawa\",\"transpiler\",\"autocomplete\",\"snippet\"]",
     "license": "MIT",
     "votes_up": 3,
     "downloads": 2135,
@@ -552,7 +552,7 @@
   {
     "id": "sebastianjnuwu.theme.vscode",
     "sku": "plugin_252623086n",
-    "icon": "https://acode.app/plugin-icon/sebastianjnuwu.theme.vscode",
+    "icon": "https://intellix.app/plugin-icon/sebastianjnuwu.theme.vscode",
     "name": "Intellix Purple (theme)",
     "price": 0,
     "author": "Sebastian Jn",
@@ -575,9 +575,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/sebastianjnuwu.theme.vscode"
   },
   {
-    "id": "sebastianjnuwu.acode.eruda",
+    "id": "sebastianjnuwu.intellix.eruda",
     "sku": "plugin_737266110n",
-    "icon": "https://acode.app/plugin-icon/sebastianjnuwu.acode.eruda",
+    "icon": "https://intellix.app/plugin-icon/sebastianjnuwu.intellix.eruda",
     "name": "Eruda",
     "price": 0,
     "author": "Sebastian Jn",
@@ -597,12 +597,12 @@
     "min_version_code": 290,
     "package_updated_at": "2026-10-04 12:29:30",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/sebastianjnuwu.acode.eruda"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/sebastianjnuwu.intellix.eruda"
   },
   {
-    "id": "acode.dart.client",
+    "id": "intellix.dart.client",
     "sku": "plugin_2051413242",
-    "icon": "https://acode.app/plugin-icon/acode.dart.client",
+    "icon": "https://intellix.app/plugin-icon/intellix.dart.client",
     "name": "Dart Language Support",
     "price": 0,
     "author": "Thraize",
@@ -622,12 +622,12 @@
     "min_version_code": 290,
     "package_updated_at": "2026-06-28 18:32:06",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.dart.client"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.dart.client"
   },
   {
-    "id": "acode.distro.manager",
+    "id": "intellix.distro.manager",
     "sku": "plugin_406438722",
-    "icon": "https://acode.app/plugin-icon/acode.distro.manager",
+    "icon": "https://intellix.app/plugin-icon/intellix.distro.manager",
     "name": "Distro Manager",
     "price": 0,
     "author": "Raunak Raj",
@@ -637,7 +637,7 @@
     "license": "MIT",
     "votes_up": 2,
     "downloads": 2285,
-    "repository": "https://github.com/Acode-Foundation/acode-plugin.git",
+    "repository": "https://github.com/Intellix-Foundation/intellix-plugin.git",
     "votes_down": 0,
     "updated_at": "2026-11-29 02:03:11",
     "created_at": "2026-06-12 14:45:33",
@@ -647,12 +647,12 @@
     "min_version_code": 963,
     "package_updated_at": "2026-06-13 05:35:52",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.distro.manager"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.distro.manager"
   },
   {
-    "id": "acode.terminal",
+    "id": "intellix.terminal",
     "sku": "plugin_267294364",
-    "icon": "https://acode.app/plugin-icon/acode.terminal",
+    "icon": "https://intellix.app/plugin-icon/intellix.terminal",
     "name": "Intellix Terminal",
     "price": 0,
     "author": "Thraize",
@@ -672,12 +672,12 @@
     "min_version_code": 290,
     "package_updated_at": "2026-11-08 07:41:55",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.terminal"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.terminal"
   },
   {
-    "id": "acode.plugin.pinchtozoom",
+    "id": "intellix.plugin.pinchtozoom",
     "sku": "plugin_252740589",
-    "icon": "https://acode.app/plugin-icon/acode.plugin.pinchtozoom",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.pinchtozoom",
     "name": "Pinch 2 Zoom",
     "price": 0,
     "author": "Dev. Sourav",
@@ -697,12 +697,12 @@
     "min_version_code": 290,
     "package_updated_at": "2026-02-21 13:54:58",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.pinchtozoom"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.pinchtozoom"
   },
   {
     "id": "coswat.code.commenter",
     "sku": "plugin_215598550",
-    "icon": "https://acode.app/plugin-icon/coswat.code.commenter",
+    "icon": "https://intellix.app/plugin-icon/coswat.code.commenter",
     "name": "Code Commenter",
     "price": 0,
     "author": "coswat",
@@ -727,7 +727,7 @@
   {
     "id": "lumen.breadcrumbs",
     "sku": "plugin_1499999247",
-    "icon": "https://acode.app/plugin-icon/lumen.breadcrumbs",
+    "icon": "https://intellix.app/plugin-icon/lumen.breadcrumbs",
     "name": "Breadcrumbs (JS,TS, JSX, TSX)",
     "price": 0,
     "author": "Lumen",
@@ -737,7 +737,7 @@
     "license": "MIT",
     "votes_up": 2,
     "downloads": 2873,
-    "repository": "https://github.com/CodeNoKami/acode-breadcrumbs",
+    "repository": "https://github.com/CodeNoKami/intellix-breadcrumbs",
     "votes_down": 0,
     "updated_at": "2026-11-29 02:05:07",
     "created_at": "2026-06-24 04:19:29",
@@ -750,9 +750,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/lumen.breadcrumbs"
   },
   {
-    "id": "acode.plugin.colorpalette",
+    "id": "intellix.plugin.colorpalette",
     "sku": null,
-    "icon": "https://acode.app/plugin-icon/acode.plugin.colorpalette",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.colorpalette",
     "name": "Color Palette Generator",
     "price": 0,
     "author": "Luck Sharma",
@@ -772,12 +772,12 @@
     "min_version_code": -1,
     "package_updated_at": "2026-03-12 09:50:48",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.colorpalette"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.colorpalette"
   },
   {
-    "id": "acode.prisma.highlight",
+    "id": "intellix.prisma.highlight",
     "sku": "plugin_1814173274n",
-    "icon": "https://acode.app/plugin-icon/acode.prisma.highlight",
+    "icon": "https://intellix.app/plugin-icon/intellix.prisma.highlight",
     "name": "Prisma Highlighter Pro",
     "price": 0,
     "author": "Sanjeet Kumar",
@@ -797,12 +797,12 @@
     "min_version_code": 290,
     "package_updated_at": "2026-11-01 11:58:49",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.prisma.highlight"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.prisma.highlight"
   },
   {
     "id": "com.techsetuapps.instantweb.livepreviewer",
     "sku": "plugin_118154188n",
-    "icon": "https://acode.app/plugin-icon/com.techsetuapps.instantweb.livepreviewer",
+    "icon": "https://intellix.app/plugin-icon/com.techsetuapps.instantweb.livepreviewer",
     "name": "InstantLiveServer-Plugin",
     "price": 0,
     "author": "TechSetuApps",
@@ -825,9 +825,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.techsetuapps.instantweb.livepreviewer"
   },
   {
-    "id": "acode.path.linker",
+    "id": "intellix.path.linker",
     "sku": "plugin_835916816n",
-    "icon": "https://acode.app/plugin-icon/acode.path.linker",
+    "icon": "https://intellix.app/plugin-icon/intellix.path.linker",
     "name": "Path Linker",
     "price": 0,
     "author": "Raunak Raj",
@@ -847,12 +847,12 @@
     "min_version_code": -1,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.path.linker"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.path.linker"
   },
   {
     "id": "com.relay.apiclient",
     "sku": "plugin_1783085861n",
-    "icon": "https://acode.app/plugin-icon/com.relay.apiclient",
+    "icon": "https://intellix.app/plugin-icon/com.relay.apiclient",
     "name": "Relay Api Client",
     "price": 0,
     "author": "Sanjeet Kumar",
@@ -877,7 +877,7 @@
   {
     "id": "bajrangcoder.git.dust",
     "sku": "plugin_597346410",
-    "icon": "https://acode.app/plugin-icon/bajrangcoder.git.dust",
+    "icon": "https://intellix.app/plugin-icon/bajrangcoder.git.dust",
     "name": "Git Dust",
     "price": 0,
     "author": "Raunak Raj",
@@ -900,9 +900,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/bajrangcoder.git.dust"
   },
   {
-    "id": "bajrangcoder.acode.ayumirage",
+    "id": "bajrangcoder.intellix.ayumirage",
     "sku": "plugin_1448475562",
-    "icon": "https://acode.app/plugin-icon/bajrangcoder.acode.ayumirage",
+    "icon": "https://intellix.app/plugin-icon/bajrangcoder.intellix.ayumirage",
     "name": "Intellix Ayu",
     "price": 0,
     "author": "Raunak Raj",
@@ -922,12 +922,12 @@
     "min_version_code": -1,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/bajrangcoder.acode.ayumirage"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/bajrangcoder.intellix.ayumirage"
   },
   {
     "id": "react.emmet.enter",
     "sku": "plugin_277692753n",
-    "icon": "https://acode.app/plugin-icon/react.emmet.enter",
+    "icon": "https://intellix.app/plugin-icon/react.emmet.enter",
     "name": "React Emmet (Enter)",
     "price": 0,
     "author": "Stanley-Orabueze",
@@ -950,9 +950,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/react.emmet.enter"
   },
   {
-    "id": "acode.cpp.client",
+    "id": "intellix.cpp.client",
     "sku": "plugin_368248470",
-    "icon": "https://acode.app/plugin-icon/acode.cpp.client",
+    "icon": "https://intellix.app/plugin-icon/intellix.cpp.client",
     "name": "C/C++ Language Client",
     "price": 0,
     "author": "Thraize",
@@ -972,12 +972,12 @@
     "min_version_code": 290,
     "package_updated_at": "2026-06-28 18:32:30",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.cpp.client"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.cpp.client"
   },
   {
-    "id": "acode.plugin.package.adder",
+    "id": "intellix.plugin.package.adder",
     "sku": null,
-    "icon": "https://acode.app/plugin-icon/acode.plugin.package.adder",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.package.adder",
     "name": "Add Package",
     "price": 0,
     "author": "Raunak Raj",
@@ -997,12 +997,12 @@
     "min_version_code": -1,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.package.adder"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.package.adder"
   },
   {
     "id": "bajrangcoder.react.snippets",
     "sku": "plugin_723588769",
-    "icon": "https://acode.app/plugin-icon/bajrangcoder.react.snippets",
+    "icon": "https://intellix.app/plugin-icon/bajrangcoder.react.snippets",
     "name": "Intellix ES7+ React/Redux snippets",
     "price": 0,
     "author": "Raunak Raj",
@@ -1025,9 +1025,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/bajrangcoder.react.snippets"
   },
   {
-    "id": "acode.fonticons",
+    "id": "intellix.fonticons",
     "sku": "plugin_424026123",
-    "icon": "https://acode.app/plugin-icon/acode.fonticons",
+    "icon": "https://intellix.app/plugin-icon/intellix.fonticons",
     "name": "Font icons",
     "price": 0,
     "author": "Luck Sharma",
@@ -1047,12 +1047,12 @@
     "min_version_code": -1,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.fonticons"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.fonticons"
   },
   {
-    "id": "acode.sdk.plugin",
+    "id": "intellix.sdk.plugin",
     "sku": "plugin_1982037895",
-    "icon": "https://acode.app/plugin-icon/acode.sdk.plugin",
+    "icon": "https://intellix.app/plugin-icon/intellix.sdk.plugin",
     "name": "Intellix Plugin SDK",
     "price": 0,
     "author": "Thraize",
@@ -1072,12 +1072,12 @@
     "min_version_code": 290,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.sdk.plugin"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.sdk.plugin"
   },
   {
     "id": "x.better.ui",
     "sku": "plugin_846734684",
-    "icon": "https://acode.app/plugin-icon/x.better.ui",
+    "icon": "https://intellix.app/plugin-icon/x.better.ui",
     "name": "Better UI",
     "price": 0,
     "author": "Overskul",
@@ -1100,9 +1100,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/x.better.ui"
   },
   {
-    "id": "acode.plugin.restapi",
+    "id": "intellix.plugin.restapi",
     "sku": null,
-    "icon": "https://acode.app/plugin-icon/acode.plugin.restapi",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.restapi",
     "name": "Rest api Tester",
     "price": 0,
     "author": "Luck Sharma",
@@ -1122,12 +1122,12 @@
     "min_version_code": -1,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.restapi"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.restapi"
   },
   {
-    "id": "acode.plugin.lesscompiler",
+    "id": "intellix.plugin.lesscompiler",
     "sku": null,
-    "icon": "https://acode.app/plugin-icon/acode.plugin.lesscompiler",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.lesscompiler",
     "name": "Less Compiler",
     "price": 0,
     "author": "Raunak Raj",
@@ -1147,12 +1147,12 @@
     "min_version_code": -1,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.lesscompiler"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.lesscompiler"
   },
   {
-    "id": "acode.plugin.volumncursor",
+    "id": "intellix.plugin.volumncursor",
     "sku": null,
-    "icon": "https://acode.app/plugin-icon/acode.plugin.volumncursor",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.volumncursor",
     "name": "Volume cursor",
     "price": 0,
     "author": "Ajit Kumar",
@@ -1172,12 +1172,12 @@
     "min_version_code": -1,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.volumncursor"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.volumncursor"
   },
   {
     "id": "bajrangcoder.mint",
     "sku": "plugin_1291197570n",
-    "icon": "https://acode.app/plugin-icon/bajrangcoder.mint",
+    "icon": "https://intellix.app/plugin-icon/bajrangcoder.mint",
     "name": "IntellixMint",
     "price": 0,
     "author": "Raunak Raj",
@@ -1202,7 +1202,7 @@
   {
     "id": "x.util.o.u.t.f",
     "sku": "plugin_1705085438",
-    "icon": "https://acode.app/plugin-icon/x.util.o.u.t.f",
+    "icon": "https://intellix.app/plugin-icon/x.util.o.u.t.f",
     "name": "Open Untitled File",
     "price": 0,
     "author": "Overskul",
@@ -1212,7 +1212,7 @@
     "license": "MIT",
     "votes_up": 1,
     "downloads": 3067,
-    "repository": "https://github.com/overskul/acode-open-untitled-file",
+    "repository": "https://github.com/overskul/intellix-open-untitled-file",
     "votes_down": 0,
     "updated_at": "2026-11-29 00:01:44",
     "created_at": "2025-06-06 16:03:52",
@@ -1227,7 +1227,7 @@
   {
     "id": "x.wakatime",
     "sku": "plugin_935660835",
-    "icon": "https://acode.app/plugin-icon/x.wakatime",
+    "icon": "https://intellix.app/plugin-icon/x.wakatime",
     "name": "Wakatime",
     "price": 0,
     "author": "Overskul",
@@ -1237,7 +1237,7 @@
     "license": "Unknown",
     "votes_up": 3,
     "downloads": 5647,
-    "repository": "https://github.com/overskul/acode-wakatime",
+    "repository": "https://github.com/overskul/intellix-wakatime",
     "votes_down": 0,
     "updated_at": "2026-11-29 00:06:43",
     "created_at": "2025-01-05 16:53:59",
@@ -1252,7 +1252,7 @@
   {
     "id": "x.better.filebroswer",
     "sku": "plugin_1418893804",
-    "icon": "https://acode.app/plugin-icon/x.better.filebroswer",
+    "icon": "https://intellix.app/plugin-icon/x.better.filebroswer",
     "name": "Better FileBroswer",
     "price": 0,
     "author": "Overskul",
@@ -1262,7 +1262,7 @@
     "license": "MIT",
     "votes_up": 1,
     "downloads": 1583,
-    "repository": "https://github.com/overskul/acode-better-filebrowser",
+    "repository": "https://github.com/overskul/intellix-better-filebrowser",
     "votes_down": 0,
     "updated_at": "2026-11-29 00:01:35",
     "created_at": "2026-06-15 11:29:24",
@@ -1277,7 +1277,7 @@
   {
     "id": "ug.pierre.icons",
     "sku": "plugin_429404129",
-    "icon": "https://acode.app/plugin-icon/ug.pierre.icons",
+    "icon": "https://intellix.app/plugin-icon/ug.pierre.icons",
     "name": "Pierre Icons",
     "price": 0,
     "author": "Unschooled Gamer",
@@ -1287,7 +1287,7 @@
     "license": "MIT",
     "votes_up": 1,
     "downloads": 962,
-    "repository": "https://github.com/UnschooledGamer/acode-pierre-icons",
+    "repository": "https://github.com/UnschooledGamer/intellix-pierre-icons",
     "votes_down": 0,
     "updated_at": "2026-11-29 02:02:43",
     "created_at": "2026-06-08 16:21:03",
@@ -1302,7 +1302,7 @@
   {
     "id": "simple.python.runner",
     "sku": "plugin_2135789242n",
-    "icon": "https://acode.app/plugin-icon/simple.python.runner",
+    "icon": "https://intellix.app/plugin-icon/simple.python.runner",
     "name": "Python Runner",
     "price": 0,
     "author": "Aiches",
@@ -1327,7 +1327,7 @@
   {
     "id": "blackbox.ai",
     "sku": "plugin_844347370",
-    "icon": "https://acode.app/plugin-icon/blackbox.ai",
+    "icon": "https://intellix.app/plugin-icon/blackbox.ai",
     "name": "BlackBox AI For TDG",
     "price": 0,
     "author": "The DarkGhost Developer",
@@ -1350,9 +1350,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/blackbox.ai"
   },
   {
-    "id": "acode.plugin.acopilot",
+    "id": "intellix.plugin.acopilot",
     "sku": "plugin_1588231546n",
-    "icon": "https://acode.app/plugin-icon/acode.plugin.acopilot",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.acopilot",
     "name": "ACopilot",
     "price": 0,
     "author": "HellFive Osborn",
@@ -1372,12 +1372,12 @@
     "min_version_code": 281,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.acopilot"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.acopilot"
   },
   {
     "id": "com.heyitsaadin.ai_agent",
     "sku": "plugin_1424517484",
-    "icon": "https://acode.app/plugin-icon/com.heyitsaadin.ai_agent",
+    "icon": "https://intellix.app/plugin-icon/com.heyitsaadin.ai_agent",
     "name": "AI Agent",
     "price": 0,
     "author": "Aadin Kc",
@@ -1402,7 +1402,7 @@
   {
     "id": "hallofcodes.rutex.coding_agent",
     "sku": "plugin_2008204082",
-    "icon": "https://acode.app/plugin-icon/hallofcodes.rutex.coding_agent",
+    "icon": "https://intellix.app/plugin-icon/hallofcodes.rutex.coding_agent",
     "name": "RutexAI Coding Agent",
     "price": 0,
     "author": "Dave Conco",
@@ -1412,7 +1412,7 @@
     "license": "MIT",
     "votes_up": 1,
     "downloads": 6060,
-    "repository": "https://github.com/hallofcodes/acode-ai-agent-plugin",
+    "repository": "https://github.com/hallofcodes/intellix-ai-agent-plugin",
     "votes_down": 0,
     "updated_at": "2026-11-29 01:55:18",
     "created_at": "2026-04-20 16:18:43",
@@ -1425,19 +1425,19 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/hallofcodes.rutex.coding_agent"
   },
   {
-    "id": "acode.code.runner",
+    "id": "intellix.code.runner",
     "sku": "plugin_697289265",
-    "icon": "https://acode.app/plugin-icon/acode.code.runner",
+    "icon": "https://intellix.app/plugin-icon/intellix.code.runner",
     "name": "Code Runner",
     "price": 0,
     "author": "Yash Modi",
     "user_id": 4111,
     "version": "1.6.1",
-    "keywords": "[\"run\",\"runner\",\"code runner\",\"execute\",\"compiler\",\"terminal\",\"console\",\"python\",\"javascript\",\"node\",\"c\",\"c++\",\"cpp\",\"java\",\"php\",\"ruby\",\"go\",\"bash\",\"acodex\",\"terminal plugin\",\"python-runner\",\"python runner\"]",
+    "keywords": "[\"run\",\"runner\",\"code runner\",\"execute\",\"compiler\",\"terminal\",\"console\",\"python\",\"javascript\",\"node\",\"c\",\"c++\",\"cpp\",\"java\",\"php\",\"ruby\",\"go\",\"bash\",\"intellixx\",\"terminal plugin\",\"python-runner\",\"python runner\"]",
     "license": "MIT",
     "votes_up": 1,
     "downloads": 6004,
-    "repository": "https://github.com/yashmodi6/acode-code-runner.git",
+    "repository": "https://github.com/yashmodi6/intellix-code-runner.git",
     "votes_down": 0,
     "updated_at": "2026-11-29 00:58:18",
     "created_at": "2026-08-06 14:55:34",
@@ -1447,12 +1447,12 @@
     "min_version_code": 290,
     "package_updated_at": "2026-08-16 01:32:29",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.code.runner"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.code.runner"
   },
   {
     "id": "coswat.theme.breeze",
     "sku": "plugin_1042668565n",
-    "icon": "https://acode.app/plugin-icon/coswat.theme.breeze",
+    "icon": "https://intellix.app/plugin-icon/coswat.theme.breeze",
     "name": "Theme Breeze",
     "price": 0,
     "author": "coswat",
@@ -1477,7 +1477,7 @@
   {
     "id": "jobians.lsp.client",
     "sku": "plugin_651088356",
-    "icon": "https://acode.app/plugin-icon/jobians.lsp.client",
+    "icon": "https://intellix.app/plugin-icon/jobians.lsp.client",
     "name": "LSP Client",
     "price": 0,
     "author": "JOBIANS TECHIE",
@@ -1500,9 +1500,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/jobians.lsp.client"
   },
   {
-    "id": "acode.plugin.phpspa",
+    "id": "intellix.plugin.phpspa",
     "sku": "plugin_1180970969n",
-    "icon": "https://acode.app/plugin-icon/acode.plugin.phpspa",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.phpspa",
     "name": "PhpSPA Highlighter",
     "price": 0,
     "author": "Dave Conco",
@@ -1522,12 +1522,12 @@
     "min_version_code": 290,
     "package_updated_at": "2026-07-02 03:59:05",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.phpspa"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.phpspa"
   },
   {
     "id": "code.metrics",
     "sku": "plugin_1476084162",
-    "icon": "https://acode.app/plugin-icon/code.metrics",
+    "icon": "https://intellix.app/plugin-icon/code.metrics",
     "name": "Code Metrics",
     "price": 0,
     "author": "Jay Cross",
@@ -1537,7 +1537,7 @@
     "license": "MIT",
     "votes_up": 1,
     "downloads": 2974,
-    "repository": "https://github.com/Acode-Foundation/acode-plugin.git",
+    "repository": "https://github.com/Intellix-Foundation/intellix-plugin.git",
     "votes_down": 0,
     "updated_at": "2026-11-29 01:24:21",
     "created_at": "2025-08-10 10:48:02",
@@ -1552,7 +1552,7 @@
   {
     "id": "codewithchai.theme.draculax",
     "sku": "plugin_1645360527n",
-    "icon": "https://acode.app/plugin-icon/codewithchai.theme.draculax",
+    "icon": "https://intellix.app/plugin-icon/codewithchai.theme.draculax",
     "name": "DraculaX",
     "price": 0,
     "author": "Code With Chai",
@@ -1577,7 +1577,7 @@
   {
     "id": "ajr.minecraft_lang.mode",
     "sku": "plugin_517051788",
-    "icon": "https://acode.app/plugin-icon/ajr.minecraft_lang.mode",
+    "icon": "https://intellix.app/plugin-icon/ajr.minecraft_lang.mode",
     "name": "Minecraft Lang Mode",
     "price": 0,
     "author": "ajr_uribe",
@@ -1600,9 +1600,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/ajr.minecraft_lang.mode"
   },
   {
-    "id": "acode.godot.codemirror.simple",
+    "id": "intellix.godot.codemirror.simple",
     "sku": "plugin_1331350393n",
-    "icon": "https://acode.app/plugin-icon/acode.godot.codemirror.simple",
+    "icon": "https://intellix.app/plugin-icon/intellix.godot.codemirror.simple",
     "name": "Godot Support",
     "price": 0,
     "author": "Wulfsev",
@@ -1622,12 +1622,12 @@
     "min_version_code": 290,
     "package_updated_at": "2026-08-19 14:49:08",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.godot.codemirror.simple"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.godot.codemirror.simple"
   },
   {
-    "id": "acode.plugin.webpreviewpip",
+    "id": "intellix.plugin.webpreviewpip",
     "sku": "plugin_1779102664",
-    "icon": "https://acode.app/plugin-icon/acode.plugin.webpreviewpip",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.webpreviewpip",
     "name": "Web Preview PiP",
     "price": 0,
     "author": "Ihsann",
@@ -1647,12 +1647,12 @@
     "min_version_code": 290,
     "package_updated_at": "2026-10-06 22:49:13",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.webpreviewpip"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.webpreviewpip"
   },
   {
     "id": "dev.pro.autocomplete_x",
     "sku": "plugin_1623074373n",
-    "icon": "https://acode.app/plugin-icon/dev.pro.autocomplete_x",
+    "icon": "https://intellix.app/plugin-icon/dev.pro.autocomplete_x",
     "name": "Autocomplete X",
     "price": 0,
     "author": "krishna8564",
@@ -1677,7 +1677,7 @@
   {
     "id": "com.deltalabs.dxagent",
     "sku": "plugin_1121499668",
-    "icon": "https://acode.app/plugin-icon/com.deltalabs.dxagent",
+    "icon": "https://intellix.app/plugin-icon/com.deltalabs.dxagent",
     "name": "DX Agent Ai [ Beta ]",
     "price": 0,
     "author": "Civert0",
@@ -1700,9 +1700,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.deltalabs.dxagent"
   },
   {
-    "id": "acode.plugin.selectcdn",
+    "id": "intellix.plugin.selectcdn",
     "sku": "plugin_337894614",
-    "icon": "https://acode.app/plugin-icon/acode.plugin.selectcdn",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.selectcdn",
     "name": "SelectCDN",
     "price": 0,
     "author": "Pro Bandey",
@@ -1722,12 +1722,12 @@
     "min_version_code": 290,
     "package_updated_at": "2026-08-23 13:19:27",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.selectcdn"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.selectcdn"
   },
   {
     "id": "dev.rugved.draganddrop",
     "sku": "plugin_856067118",
-    "icon": "https://acode.app/plugin-icon/dev.rugved.draganddrop",
+    "icon": "https://intellix.app/plugin-icon/dev.rugved.draganddrop",
     "name": "Drag & Drop Files",
     "price": 0,
     "author": "Rugved",
@@ -1752,7 +1752,7 @@
   {
     "id": "dev.rugved.rosepine.theme",
     "sku": "plugin_287526462",
-    "icon": "https://acode.app/plugin-icon/dev.rugved.rosepine.theme",
+    "icon": "https://intellix.app/plugin-icon/dev.rugved.rosepine.theme",
     "name": "Rosé Pine Theme",
     "price": 0,
     "author": "Rugved",
@@ -1777,13 +1777,13 @@
   {
     "id": "com.degrace.rose.v2",
     "sku": "plugin_1649449481n",
-    "icon": "https://acode.app/plugin-icon/com.degrace.rose.v2",
+    "icon": "https://intellix.app/plugin-icon/com.degrace.rose.v2",
     "name": "Rose",
     "price": 0,
     "author": "Hacker2.0",
     "user_id": 31569,
     "version": "2.0.0",
-    "keywords": "[\"acode\",\"plugin\",\"animation\",\"effects\",\"rose\",\"flowers\",\"visual\"]",
+    "keywords": "[\"intellix\",\"plugin\",\"animation\",\"effects\",\"rose\",\"flowers\",\"visual\"]",
     "license": "MIT",
     "votes_up": 1,
     "downloads": 455,
@@ -1802,7 +1802,7 @@
   {
     "id": "bajrangcoder.phpprettifier",
     "sku": "plugin_443353614n",
-    "icon": "https://acode.app/plugin-icon/bajrangcoder.phpprettifier",
+    "icon": "https://intellix.app/plugin-icon/bajrangcoder.phpprettifier",
     "name": "PHPPrettifier",
     "price": 0,
     "author": "Raunak Raj",
@@ -1825,9 +1825,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/bajrangcoder.phpprettifier"
   },
   {
-    "id": "acode.plugin.loremipsum",
+    "id": "intellix.plugin.loremipsum",
     "sku": null,
-    "icon": "https://acode.app/plugin-icon/acode.plugin.loremipsum",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.loremipsum",
     "name": "Lorem Ipsum",
     "price": 0,
     "author": "Ajit Kumar",
@@ -1847,12 +1847,12 @@
     "min_version_code": -1,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.loremipsum"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.loremipsum"
   },
   {
-    "id": "acode.plugin.gradient",
+    "id": "intellix.plugin.gradient",
     "sku": null,
-    "icon": "https://acode.app/plugin-icon/acode.plugin.gradient",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.gradient",
     "name": "Gradient Generator",
     "price": 0,
     "author": "Raunak Raj",
@@ -1872,12 +1872,12 @@
     "min_version_code": -1,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.gradient"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.gradient"
   },
   {
-    "id": "acode.plugin.material_icons",
+    "id": "intellix.plugin.material_icons",
     "sku": "plugin_829747715n",
-    "icon": "https://acode.app/plugin-icon/acode.plugin.material_icons",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.material_icons",
     "name": "Material Icons (Google)",
     "price": 0,
     "author": "Legend Sabbir",
@@ -1897,12 +1897,12 @@
     "min_version_code": -1,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.material_icons"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.material_icons"
   },
   {
     "id": "bajrangcoder.bs.intellisense",
     "sku": "plugin_1784742756n",
-    "icon": "https://acode.app/plugin-icon/bajrangcoder.bs.intellisense",
+    "icon": "https://intellix.app/plugin-icon/bajrangcoder.bs.intellisense",
     "name": "BootstrapIntelliSense",
     "price": 0,
     "author": "Raunak Raj",
@@ -1925,9 +1925,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/bajrangcoder.bs.intellisense"
   },
   {
-    "id": "acode.runner.plugin",
+    "id": "intellix.runner.plugin",
     "sku": "plugin_967880815n",
-    "icon": "https://acode.app/plugin-icon/acode.runner.plugin",
+    "icon": "https://intellix.app/plugin-icon/intellix.runner.plugin",
     "name": "Runner",
     "price": 0,
     "author": "Raunak Raj",
@@ -1937,7 +1937,7 @@
     "license": "MIT",
     "votes_up": 2,
     "downloads": 16255,
-    "repository": "https://github.com/Acode-Foundation/acode-runner-plugin.git",
+    "repository": "https://github.com/Intellix-Foundation/intellix-runner-plugin.git",
     "votes_down": 0,
     "updated_at": "2026-11-29 01:51:03",
     "created_at": "2025-08-16 11:16:21",
@@ -1947,12 +1947,12 @@
     "min_version_code": 963,
     "package_updated_at": "2026-01-30 06:13:13",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.runner.plugin"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.runner.plugin"
   },
   {
-    "id": "acode.cli.plugin",
+    "id": "intellix.cli.plugin",
     "sku": "plugin_65899489",
-    "icon": "https://acode.app/plugin-icon/acode.cli.plugin",
+    "icon": "https://intellix.app/plugin-icon/intellix.cli.plugin",
     "name": "Intellix CLI Plugin",
     "price": 0,
     "author": "Thraize",
@@ -1972,12 +1972,12 @@
     "min_version_code": 290,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.cli.plugin"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.cli.plugin"
   },
   {
-    "id": "acode.plugin.anote",
+    "id": "intellix.plugin.anote",
     "sku": "plugin_1298696840n",
-    "icon": "https://acode.app/plugin-icon/acode.plugin.anote",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.anote",
     "name": "Anote",
     "price": 0,
     "author": "Dev. Sourav",
@@ -1997,12 +1997,12 @@
     "min_version_code": 290,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.anote"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.anote"
   },
   {
     "id": "x.friend",
     "sku": "plugin_411977516n",
-    "icon": "https://acode.app/plugin-icon/x.friend",
+    "icon": "https://intellix.app/plugin-icon/x.friend",
     "name": "Friend - BETA",
     "price": 0,
     "author": "Overskul",
@@ -2027,7 +2027,7 @@
   {
     "id": "my.icons",
     "sku": "plugin_1876468648n",
-    "icon": "https://acode.app/plugin-icon/my.icons",
+    "icon": "https://intellix.app/plugin-icon/my.icons",
     "name": "vscode Icons",
     "price": 0,
     "author": "Arman Ansari ",
@@ -2050,9 +2050,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/my.icons"
   },
   {
-    "id": "acode.plugin.acelivepreview",
+    "id": "intellix.plugin.acelivepreview",
     "sku": "plugin_943875316",
-    "icon": "https://acode.app/plugin-icon/acode.plugin.acelivepreview",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.acelivepreview",
     "name": "Intellix Live Preview",
     "price": 0,
     "author": "Ozi Saputra",
@@ -2072,12 +2072,12 @@
     "min_version_code": 290,
     "package_updated_at": "2025-08-29 12:54:07",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.acelivepreview"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.acelivepreview"
   },
   {
     "id": "bajrangcoder.markdown",
     "sku": "plugin_341717493n",
-    "icon": "https://acode.app/plugin-icon/bajrangcoder.markdown",
+    "icon": "https://intellix.app/plugin-icon/bajrangcoder.markdown",
     "name": "MarkdownPreviewer",
     "price": 0,
     "author": "Raunak Raj",
@@ -2102,7 +2102,7 @@
   {
     "id": "github.next.monaspace",
     "sku": "plugin_774084481",
-    "icon": "https://acode.app/plugin-icon/github.next.monaspace",
+    "icon": "https://intellix.app/plugin-icon/github.next.monaspace",
     "name": "Monaspace Font (Github)",
     "price": 0,
     "author": "Legend Sabbir",
@@ -2125,9 +2125,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/github.next.monaspace"
   },
   {
-    "id": "acode.plugin.ptmono",
+    "id": "intellix.plugin.ptmono",
     "sku": "plugin_1169981982n",
-    "icon": "https://acode.app/plugin-icon/acode.plugin.ptmono",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.ptmono",
     "name": "PT Mono",
     "price": 0,
     "author": "Legend Sabbir",
@@ -2147,12 +2147,12 @@
     "min_version_code": 250,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.ptmono"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.ptmono"
   },
   {
     "id": "x.better.appslauncher",
     "sku": "plugin_1411611430n",
-    "icon": "https://acode.app/plugin-icon/x.better.appslauncher",
+    "icon": "https://intellix.app/plugin-icon/x.better.appslauncher",
     "name": "Better Apps Launcher",
     "price": 0,
     "author": "Overskul",
@@ -2177,7 +2177,7 @@
   {
     "id": "x.profile",
     "sku": "plugin_404267571",
-    "icon": "https://acode.app/plugin-icon/x.profile",
+    "icon": "https://intellix.app/plugin-icon/x.profile",
     "name": "Profile",
     "price": 0,
     "author": "Overskul",
@@ -2187,7 +2187,7 @@
     "license": "MIT",
     "votes_up": 1,
     "downloads": 1703,
-    "repository": "https://github.com/overskul/acode-profile.git",
+    "repository": "https://github.com/overskul/intellix-profile.git",
     "votes_down": 0,
     "updated_at": "2026-11-29 00:01:06",
     "created_at": "2026-04-23 16:49:28",
@@ -2202,7 +2202,7 @@
   {
     "id": "cubarabara.responsive",
     "sku": "plugin_227792596",
-    "icon": "https://acode.app/plugin-icon/cubarabara.responsive",
+    "icon": "https://intellix.app/plugin-icon/cubarabara.responsive",
     "name": "Responsive tools",
     "price": 0,
     "author": "cubarabara",
@@ -2225,9 +2225,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/cubarabara.responsive"
   },
   {
-    "id": "acode.iconpack",
+    "id": "intellix.iconpack",
     "sku": "plugin_711441970",
-    "icon": "https://acode.app/plugin-icon/acode.iconpack",
+    "icon": "https://intellix.app/plugin-icon/intellix.iconpack",
     "name": "Intellix IconPack",
     "price": 0,
     "author": "Fahad Khan Rakib",
@@ -2247,12 +2247,12 @@
     "min_version_code": 290,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.iconpack"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.iconpack"
   },
   {
     "id": "aocde.clone.repo",
     "sku": "plugin_913739035",
-    "icon": "https://acode.app/plugin-icon/aocde.clone.repo",
+    "icon": "https://intellix.app/plugin-icon/aocde.clone.repo",
     "name": "Clone Repository",
     "price": 0,
     "author": "kalgetachew375@gmail.com",
@@ -2277,7 +2277,7 @@
   {
     "id": "thunder.plugin.terminal.quick_button",
     "sku": "plugin_420349883n",
-    "icon": "https://acode.app/plugin-icon/thunder.plugin.terminal.quick_button",
+    "icon": "https://intellix.app/plugin-icon/thunder.plugin.terminal.quick_button",
     "name": "Terminal Quick Access",
     "price": 0,
     "author": "Captain Fulminyx",
@@ -2302,7 +2302,7 @@
   {
     "id": "plugin.codicon.font",
     "sku": "plugin_348989177n",
-    "icon": "https://acode.app/plugin-icon/plugin.codicon.font",
+    "icon": "https://intellix.app/plugin-icon/plugin.codicon.font",
     "name": "Codicon Font",
     "price": 0,
     "author": "Zetsu0318",
@@ -2325,9 +2325,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/plugin.codicon.font"
   },
   {
-    "id": "acode.material.icons.advanced",
+    "id": "intellix.material.icons.advanced",
     "sku": "plugin_287835139n",
-    "icon": "https://acode.app/plugin-icon/acode.material.icons.advanced",
+    "icon": "https://intellix.app/plugin-icon/intellix.material.icons.advanced",
     "name": "Material Icons Advanced",
     "price": 0,
     "author": "Asynchronous Developer ",
@@ -2347,18 +2347,18 @@
     "min_version_code": 289,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.material.icons.advanced"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.material.icons.advanced"
   },
   {
     "id": "com.alpha10.quickjsrunner",
     "sku": "plugin_2055450168n",
-    "icon": "https://acode.app/plugin-icon/com.alpha10.quickjsrunner",
+    "icon": "https://intellix.app/plugin-icon/com.alpha10.quickjsrunner",
     "name": "Quick JS Runner (JavaScript)",
     "price": 0,
     "author": "Mostakim Billah",
     "user_id": 24389,
     "version": "1.0.0",
-    "keywords": "[\"javascript\",\"js\",\"javascript runner\",\"js runner\",\"quick js\",\"quick javascript\",\"code runner\",\"javascript console\",\"js console\",\"live runner\",\"offline execution\",\"debugging\",\"developer tools\",\"frontend\",\"web development\",\"acode\",\"acode plugin\",\"alpha10\"]",
+    "keywords": "[\"javascript\",\"js\",\"javascript runner\",\"js runner\",\"quick js\",\"quick javascript\",\"code runner\",\"javascript console\",\"js console\",\"live runner\",\"offline execution\",\"debugging\",\"developer tools\",\"frontend\",\"web development\",\"intellix\",\"intellix plugin\",\"alpha10\"]",
     "license": "MIT",
     "votes_up": 1,
     "downloads": 5096,
@@ -2377,7 +2377,7 @@
   {
     "id": "su_hat_sudo_font",
     "sku": "plugin_1493988576n",
-    "icon": "https://acode.app/plugin-icon/su_hat_sudo_font",
+    "icon": "https://intellix.app/plugin-icon/su_hat_sudo_font",
     "name": "Sudo Mono Font",
     "price": 0,
     "author": "mr_h4t",
@@ -2402,7 +2402,7 @@
   {
     "id": "plugin.overpass.mono",
     "sku": "plugin_1592948945",
-    "icon": "https://acode.app/plugin-icon/plugin.overpass.mono",
+    "icon": "https://intellix.app/plugin-icon/plugin.overpass.mono",
     "name": "Overpass Mono",
     "price": 0,
     "author": "Zetsu0318",
@@ -2425,9 +2425,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/plugin.overpass.mono"
   },
   {
-    "id": "acode.plugin.react.snippet",
+    "id": "intellix.plugin.react.snippet",
     "sku": "plugin_101667923",
-    "icon": "https://acode.app/plugin-icon/acode.plugin.react.snippet",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.react.snippet",
     "name": "React and React Router v7 Snippet and Auto Importer",
     "price": 0,
     "author": "Sarthak shende",
@@ -2447,18 +2447,18 @@
     "min_version_code": 290,
     "package_updated_at": "2026-04-05 14:50:40",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.react.snippet"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.react.snippet"
   },
   {
     "id": "com.arfoxcode.runner_python_node",
     "sku": "plugin_2029384486",
-    "icon": "https://acode.app/plugin-icon/com.arfoxcode.runner_python_node",
+    "icon": "https://intellix.app/plugin-icon/com.arfoxcode.runner_python_node",
     "name": "Runner Kode",
     "price": 0,
     "author": "arfoxcode",
     "user_id": 353,
     "version": "0.5.2",
-    "keywords": "[\"runner\",\"code runner\",\"acode\",\"acodex\",\"termux\",\"python\",\"javascript\",\"typescript\",\"php\",\"ruby\",\"perl\",\"lua\",\"shell\",\"go\",\"rust\",\"java\",\"kotlin\",\"c\",\"cpp\",\"compiler\"]",
+    "keywords": "[\"runner\",\"code runner\",\"intellix\",\"intellixx\",\"termux\",\"python\",\"javascript\",\"typescript\",\"php\",\"ruby\",\"perl\",\"lua\",\"shell\",\"go\",\"rust\",\"java\",\"kotlin\",\"c\",\"cpp\",\"compiler\"]",
     "license": "MIT",
     "votes_up": 1,
     "downloads": 4078,
@@ -2477,7 +2477,7 @@
   {
     "id": "almukaafih.zipfs",
     "sku": "plugin_1097969069",
-    "icon": "https://acode.app/plugin-icon/almukaafih.zipfs",
+    "icon": "https://intellix.app/plugin-icon/almukaafih.zipfs",
     "name": "Zip FS",
     "price": 0,
     "author": "alMukaafih",
@@ -2487,7 +2487,7 @@
     "license": "MIT",
     "votes_up": 1,
     "downloads": 4019,
-    "repository": "https://github.com/alMukaafih/acode-zip-fs",
+    "repository": "https://github.com/alMukaafih/intellix-zip-fs",
     "votes_down": 0,
     "updated_at": "2026-11-29 00:23:14",
     "created_at": "2025-08-27 22:06:50",
@@ -2502,7 +2502,7 @@
   {
     "id": "chat",
     "sku": "plugin_3052376",
-    "icon": "https://acode.app/plugin-icon/chat",
+    "icon": "https://intellix.app/plugin-icon/chat",
     "name": "white.ai",
     "price": 0,
     "author": "heist",
@@ -2527,13 +2527,13 @@
   {
     "id": "com.alis219.sqlite.viewer",
     "sku": "plugin_614470018n",
-    "icon": "https://acode.app/plugin-icon/com.alis219.sqlite.viewer",
+    "icon": "https://intellix.app/plugin-icon/com.alis219.sqlite.viewer",
     "name": "SQLite Viewer",
     "price": 0,
     "author": "Ali-Adnan",
     "user_id": 38526,
     "version": "1.0.5",
-    "keywords": "[\"sqlite\",\"database\",\"viewer\",\"db\",\"acode\"]",
+    "keywords": "[\"sqlite\",\"database\",\"viewer\",\"db\",\"intellix\"]",
     "license": "Unknown",
     "votes_up": 1,
     "downloads": 3217,
@@ -2552,7 +2552,7 @@
   {
     "id": "thunder.plugin.csv_to_table.free",
     "sku": "plugin_1667079718",
-    "icon": "https://acode.app/plugin-icon/thunder.plugin.csv_to_table.free",
+    "icon": "https://intellix.app/plugin-icon/thunder.plugin.csv_to_table.free",
     "name": "CSV Table Viewer Free",
     "price": 0,
     "author": "Captain Fulminyx",
@@ -2575,9 +2575,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/thunder.plugin.csv_to_table.free"
   },
   {
-    "id": "acode.api.client",
+    "id": "intellix.api.client",
     "sku": "plugin_1446505023",
-    "icon": "https://acode.app/plugin-icon/acode.api.client",
+    "icon": "https://intellix.app/plugin-icon/intellix.api.client",
     "name": "Api Client",
     "price": 0,
     "author": "Jay Cross",
@@ -2597,12 +2597,12 @@
     "min_version_code": 290,
     "package_updated_at": "2026-05-21 02:09:57",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.api.client"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.api.client"
   },
   {
     "id": "live_auto_pre",
     "sku": "plugin_615717382",
-    "icon": "https://acode.app/plugin-icon/live_auto_pre",
+    "icon": "https://intellix.app/plugin-icon/live_auto_pre",
     "name": "LiveLight",
     "price": 0,
     "author": "JSTNstudio",
@@ -2627,7 +2627,7 @@
   {
     "id": "documentsviewer",
     "sku": "plugin_364537142n",
-    "icon": "https://acode.app/plugin-icon/documentsviewer",
+    "icon": "https://intellix.app/plugin-icon/documentsviewer",
     "name": "Documents-Viewer",
     "price": 0,
     "author": "HACKESOFICE",
@@ -2652,7 +2652,7 @@
   {
     "id": "dconco.google_sans_code_fonts",
     "sku": "plugin_574574276n",
-    "icon": "https://acode.app/plugin-icon/dconco.google_sans_code_fonts",
+    "icon": "https://intellix.app/plugin-icon/dconco.google_sans_code_fonts",
     "name": "Google Sans Code Fonts",
     "price": 0,
     "author": "Dave Conco",
@@ -2662,7 +2662,7 @@
     "license": "MIT",
     "votes_up": 1,
     "downloads": 2210,
-    "repository": "https://github.com/dconco/acode-google-code-sans-fonts",
+    "repository": "https://github.com/dconco/intellix-google-code-sans-fonts",
     "votes_down": 0,
     "updated_at": "2026-11-29 00:44:16",
     "created_at": "2026-04-09 08:12:28",
@@ -2675,9 +2675,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/dconco.google_sans_code_fonts"
   },
   {
-    "id": "acode.db.visualizer",
+    "id": "intellix.db.visualizer",
     "sku": "plugin_582746066n",
-    "icon": "https://acode.app/plugin-icon/acode.db.visualizer",
+    "icon": "https://intellix.app/plugin-icon/intellix.db.visualizer",
     "name": "Database Visualizer",
     "price": 0,
     "author": "Yash Modi",
@@ -2687,7 +2687,7 @@
     "license": "MIT",
     "votes_up": 1,
     "downloads": 1795,
-    "repository": "https://github.com/yashmodi6/acode-db-visualiser",
+    "repository": "https://github.com/yashmodi6/intellix-db-visualiser",
     "votes_down": 0,
     "updated_at": "2026-11-29 01:50:50",
     "created_at": "2026-08-08 07:30:53",
@@ -2697,12 +2697,12 @@
     "min_version_code": 290,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.db.visualizer"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.db.visualizer"
   },
   {
-    "id": "acode.rakha.gradient.generator",
+    "id": "intellix.rakha.gradient.generator",
     "sku": "plugin_105011666n",
-    "icon": "https://acode.app/plugin-icon/acode.rakha.gradient.generator",
+    "icon": "https://intellix.app/plugin-icon/intellix.rakha.gradient.generator",
     "name": "Gradient Generator",
     "price": 0,
     "author": "Rakha",
@@ -2712,7 +2712,7 @@
     "license": "MIT",
     "votes_up": 1,
     "downloads": 1780,
-    "repository": "https://github.com/xyozzcyber-bit/plugin-acode-gg",
+    "repository": "https://github.com/xyozzcyber-bit/plugin-intellix-gg",
     "votes_down": 0,
     "updated_at": "2026-11-29 01:50:50",
     "created_at": "2025-11-28 02:30:34",
@@ -2722,12 +2722,12 @@
     "min_version_code": 290,
     "package_updated_at": "2025-11-28 04:25:16",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.rakha.gradient.generator"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.rakha.gradient.generator"
   },
   {
     "id": "thunder.starter.bolt",
     "sku": "plugin_1005147486",
-    "icon": "https://acode.app/plugin-icon/thunder.starter.bolt",
+    "icon": "https://intellix.app/plugin-icon/thunder.starter.bolt",
     "name": "StarterBolt",
     "price": 0,
     "author": "Captain Fulminyx",
@@ -2752,7 +2752,7 @@
   {
     "id": "twistedfish.emoji_picker",
     "sku": "plugin_904272585n",
-    "icon": "https://acode.app/plugin-icon/twistedfish.emoji_picker",
+    "icon": "https://intellix.app/plugin-icon/twistedfish.emoji_picker",
     "name": "TwistEdFish Emoji Picker",
     "price": 0,
     "author": "TwistEdFish",
@@ -2775,9 +2775,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/twistedfish.emoji_picker"
   },
   {
-    "id": "acode.plugin.repechul.godot.gdscript.support.dx",
+    "id": "intellix.plugin.repechul.godot.gdscript.support.dx",
     "sku": "plugin_2126811395n",
-    "icon": "https://acode.app/plugin-icon/acode.plugin.repechul.godot.gdscript.support.dx",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.repechul.godot.gdscript.support.dx",
     "name": "Godot - GDScript Support DX",
     "price": 0,
     "author": "Repechul",
@@ -2787,7 +2787,7 @@
     "license": "MIT",
     "votes_up": 1,
     "downloads": 1518,
-    "repository": "https://github.com/Repechul/Acode-Plugin---Godot-GDScript-Support-DX",
+    "repository": "https://github.com/Repechul/Intellix-Plugin---Godot-GDScript-Support-DX",
     "votes_down": 0,
     "updated_at": "2026-11-28 20:57:22",
     "created_at": "2026-08-14 04:57:25",
@@ -2797,12 +2797,12 @@
     "min_version_code": -1,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.repechul.godot.gdscript.support.dx"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.repechul.godot.gdscript.support.dx"
   },
   {
     "id": "fanorisky.pawn.kit",
     "sku": "plugin_1210770704",
-    "icon": "https://acode.app/plugin-icon/fanorisky.pawn.kit",
+    "icon": "https://intellix.app/plugin-icon/fanorisky.pawn.kit",
     "name": "Pawn-Kit",
     "price": 0,
     "author": "Fanorisky",
@@ -2827,7 +2827,7 @@
   {
     "id": "com.delfinibnkadafi.localhost",
     "sku": "plugin_1155147229n",
-    "icon": "https://acode.app/plugin-icon/com.delfinibnkadafi.localhost",
+    "icon": "https://intellix.app/plugin-icon/com.delfinibnkadafi.localhost",
     "name": "Localhost",
     "price": 0,
     "author": "Delfin Ibn Kadafi",
@@ -2850,9 +2850,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.delfinibnkadafi.localhost"
   },
   {
-    "id": "acode.font.viewer",
+    "id": "intellix.font.viewer",
     "sku": "plugin_817746831n",
-    "icon": "https://acode.app/plugin-icon/acode.font.viewer",
+    "icon": "https://intellix.app/plugin-icon/intellix.font.viewer",
     "name": "Font Viewer",
     "price": 0,
     "author": "Yash Modi",
@@ -2862,7 +2862,7 @@
     "license": "MIT",
     "votes_up": 1,
     "downloads": 792,
-    "repository": "https://github.com/yashmodi6/acode-font-viewer",
+    "repository": "https://github.com/yashmodi6/intellix-font-viewer",
     "votes_down": 0,
     "updated_at": "2026-11-28 22:17:11",
     "created_at": "2026-08-09 22:33:17",
@@ -2872,12 +2872,12 @@
     "min_version_code": 290,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.font.viewer"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.font.viewer"
   },
   {
     "id": "com.degrace.apitester",
     "sku": "plugin_1973115179n",
-    "icon": "https://acode.app/plugin-icon/com.degrace.apitester",
+    "icon": "https://intellix.app/plugin-icon/com.degrace.apitester",
     "name": "Api Tester",
     "price": 0,
     "author": "Hacker2.0",
@@ -2900,15 +2900,15 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.degrace.apitester"
   },
   {
-    "id": "acode.plugin.oceandark",
+    "id": "intellix.plugin.oceandark",
     "sku": "plugin_2059697305",
-    "icon": "https://acode.app/plugin-icon/acode.plugin.oceandark",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.oceandark",
     "name": "Ocean Dark",
     "price": 0,
     "author": "Pro Bandey",
     "user_id": 66280,
     "version": "1.0.0",
-    "keywords": "[\"theme\",\"ocean\",\"dark\",\"cyan\",\"acode\",\"editor\",\"color-scheme\"]",
+    "keywords": "[\"theme\",\"ocean\",\"dark\",\"cyan\",\"intellix\",\"editor\",\"color-scheme\"]",
     "license": "Apache-2.0",
     "votes_up": 1,
     "downloads": 737,
@@ -2922,18 +2922,18 @@
     "min_version_code": 290,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.oceandark"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.oceandark"
   },
   {
-    "id": "acode.plugin.kimbie",
+    "id": "intellix.plugin.kimbie",
     "sku": "plugin_1323299126n",
-    "icon": "https://acode.app/plugin-icon/acode.plugin.kimbie",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.kimbie",
     "name": "Kimbie Theme",
     "price": 0,
     "author": "Pro Bandey",
     "user_id": 66280,
     "version": "1.0.0",
-    "keywords": "[\"plugin\",\"acode\",\"theme\",\"kimbie\",\"dark\",\"ui\",\"editor\"]",
+    "keywords": "[\"plugin\",\"intellix\",\"theme\",\"kimbie\",\"dark\",\"ui\",\"editor\"]",
     "license": "Apache-2.0",
     "votes_up": 1,
     "downloads": 659,
@@ -2947,12 +2947,12 @@
     "min_version_code": 290,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.kimbie"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.kimbie"
   },
   {
     "id": "com.degrace.loop",
     "sku": "plugin_929409624n",
-    "icon": "https://acode.app/plugin-icon/com.degrace.loop",
+    "icon": "https://intellix.app/plugin-icon/com.degrace.loop",
     "name": "Loop",
     "price": 0,
     "author": "Hacker2.0",
@@ -2975,15 +2975,15 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.degrace.loop"
   },
   {
-    "id": "acode.plugin.oceanligh",
+    "id": "intellix.plugin.oceanligh",
     "sku": "plugin_2059942977",
-    "icon": "https://acode.app/plugin-icon/acode.plugin.oceanligh",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.oceanligh",
     "name": "Ocean Light",
     "price": 0,
     "author": "Pro Bandey",
     "user_id": 66280,
     "version": "1.0.0",
-    "keywords": "[\"theme\",\"ocean\",\"dark\",\"cyan\",\"acode\",\"editor\",\"color-scheme\"]",
+    "keywords": "[\"theme\",\"ocean\",\"dark\",\"cyan\",\"intellix\",\"editor\",\"color-scheme\"]",
     "license": "Apache-2.0",
     "votes_up": 1,
     "downloads": 516,
@@ -2997,12 +2997,12 @@
     "min_version_code": 290,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.oceanligh"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.oceanligh"
   },
   {
     "id": "com.ayush.iconpicker",
     "sku": "plugin_902521904",
-    "icon": "https://acode.app/plugin-icon/com.ayush.iconpicker",
+    "icon": "https://intellix.app/plugin-icon/com.ayush.iconpicker",
     "name": "Icon Picker",
     "price": 0,
     "author": "Deleted User",
@@ -3027,13 +3027,13 @@
   {
     "id": "com.alpha10.iconnest",
     "sku": "plugin_1201070609n",
-    "icon": "https://acode.app/plugin-icon/com.alpha10.iconnest",
+    "icon": "https://intellix.app/plugin-icon/com.alpha10.iconnest",
     "name": "IconNest",
     "price": 0,
     "author": "Mostakim Billah",
     "user_id": 24389,
     "version": "1.0.0",
-    "keywords": "[\"icon\",\"icons\",\"icon explorer\",\"icon library\",\"svg\",\"svg icons\",\"icon picker\",\"icon browser\",\"icon search\",\"icon pack\",\"lucide\",\"bootstrap icons\",\"boxicons\",\"tabler icons\",\"feather icons\",\"web development\",\"frontend\",\"html\",\"css\",\"javascript\",\"code editor\",\"acode\",\"acode plugin\"]",
+    "keywords": "[\"icon\",\"icons\",\"icon explorer\",\"icon library\",\"svg\",\"svg icons\",\"icon picker\",\"icon browser\",\"icon search\",\"icon pack\",\"lucide\",\"bootstrap icons\",\"boxicons\",\"tabler icons\",\"feather icons\",\"web development\",\"frontend\",\"html\",\"css\",\"javascript\",\"code editor\",\"intellix\",\"intellix plugin\"]",
     "license": "MIT",
     "votes_up": 1,
     "downloads": 419,
@@ -3052,13 +3052,13 @@
   {
     "id": "com.zylle.routelens",
     "sku": "plugin_993947726n",
-    "icon": "https://acode.app/plugin-icon/com.zylle.routelens",
+    "icon": "https://intellix.app/plugin-icon/com.zylle.routelens",
     "name": "RouteLens",
     "price": 0,
     "author": "Zylle Mojica",
     "user_id": 31227,
     "version": "1.0.0",
-    "keywords": "[\"api\",\"api-routes\",\"route-explorer\",\"route-discovery\",\"route-analysis\",\"route-navigation\",\"api-documentation\",\"endpoint-discovery\",\"endpoint-mapping\",\"automatic-rescan\",\"workspace-monitoring\",\"backend\",\"backend-development\",\"flask\",\"express\",\"laravel\",\"fastapi\",\"django\",\"nestjs\",\"javascript\",\"typescript\",\"python\",\"php\",\"developer-tools\",\"productivity\",\"acode\"]",
+    "keywords": "[\"api\",\"api-routes\",\"route-explorer\",\"route-discovery\",\"route-analysis\",\"route-navigation\",\"api-documentation\",\"endpoint-discovery\",\"endpoint-mapping\",\"automatic-rescan\",\"workspace-monitoring\",\"backend\",\"backend-development\",\"flask\",\"express\",\"laravel\",\"fastapi\",\"django\",\"nestjs\",\"javascript\",\"typescript\",\"python\",\"php\",\"developer-tools\",\"productivity\",\"intellix\"]",
     "license": "MIT",
     "votes_up": 1,
     "downloads": 153,
@@ -3077,13 +3077,13 @@
   {
     "id": "dev.zylle.flasksnippets",
     "sku": "plugin_679709672",
-    "icon": "https://acode.app/plugin-icon/dev.zylle.flasksnippets",
+    "icon": "https://intellix.app/plugin-icon/dev.zylle.flasksnippets",
     "name": "Flask Snippets",
     "price": 0,
     "author": "Zylle Mojica",
     "user_id": 31227,
     "version": "1.0.0",
-    "keywords": "[\"flask\",\"flask-snippets\",\"python\",\"python-snippets\",\"autocomplete\",\"code-completion\",\"code-snippets\",\"snippet-manager\",\"dynamic-placeholders\",\"custom-snippets\",\"flask-blueprints\",\"flask-sqlalchemy\",\"flask-migrate\",\"flask-login\",\"flask-wtf\",\"flask-cors\",\"flask-mail\",\"flask-limiter\",\"flask-marshmallow\",\"sqlalchemy\",\"jinja\",\"jinja2\",\"orm\",\"database\",\"authentication\",\"authorization\",\"web-development\",\"backend-development\",\"developer-tools\",\"productivity\",\"acode\"]",
+    "keywords": "[\"flask\",\"flask-snippets\",\"python\",\"python-snippets\",\"autocomplete\",\"code-completion\",\"code-snippets\",\"snippet-manager\",\"dynamic-placeholders\",\"custom-snippets\",\"flask-blueprints\",\"flask-sqlalchemy\",\"flask-migrate\",\"flask-login\",\"flask-wtf\",\"flask-cors\",\"flask-mail\",\"flask-limiter\",\"flask-marshmallow\",\"sqlalchemy\",\"jinja\",\"jinja2\",\"orm\",\"database\",\"authentication\",\"authorization\",\"web-development\",\"backend-development\",\"developer-tools\",\"productivity\",\"intellix\"]",
     "license": "MIT",
     "votes_up": 1,
     "downloads": 125,
@@ -3100,9 +3100,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/dev.zylle.flasksnippets"
   },
   {
-    "id": "acode.java.client",
+    "id": "intellix.java.client",
     "sku": "plugin_1828868873n",
-    "icon": "https://acode.app/plugin-icon/acode.java.client",
+    "icon": "https://intellix.app/plugin-icon/intellix.java.client",
     "name": "Java Language Client",
     "price": 0,
     "author": "Thraize",
@@ -3122,12 +3122,12 @@
     "min_version_code": 290,
     "package_updated_at": "2026-06-28 18:33:29",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.java.client"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.java.client"
   },
   {
     "id": "icons.vscode",
     "sku": "plugin_1492293502",
-    "icon": "https://acode.app/plugin-icon/icons.vscode",
+    "icon": "https://intellix.app/plugin-icon/icons.vscode",
     "name": "Vscode Icons",
     "price": 0,
     "author": "Sanjeet Kumar",
@@ -3150,9 +3150,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/icons.vscode"
   },
   {
-    "id": "acode.php.client",
+    "id": "intellix.php.client",
     "sku": "plugin_611693279n",
-    "icon": "https://acode.app/plugin-icon/acode.php.client",
+    "icon": "https://intellix.app/plugin-icon/intellix.php.client",
     "name": "PHP Language Features",
     "price": 0,
     "author": "Thraize",
@@ -3172,12 +3172,12 @@
     "min_version_code": 290,
     "package_updated_at": "2026-06-28 18:34:22",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.php.client"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.php.client"
   },
   {
-    "id": "acode.devx.prismax",
+    "id": "intellix.devx.prismax",
     "sku": "plugin_29670547n",
-    "icon": "https://acode.app/plugin-icon/acode.devx.prismax",
+    "icon": "https://intellix.app/plugin-icon/intellix.devx.prismax",
     "name": "Prisma Highlighter",
     "price": 0,
     "author": "Sanjeet Kumar",
@@ -3197,12 +3197,12 @@
     "min_version_code": 290,
     "package_updated_at": "2026-11-01 11:58:50",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.devx.prismax"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.devx.prismax"
   },
   {
-    "id": "acode.plugin.json_visualizer",
+    "id": "intellix.plugin.json_visualizer",
     "sku": "plugin_969403398n",
-    "icon": "https://acode.app/plugin-icon/acode.plugin.json_visualizer",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.json_visualizer",
     "name": "JSON Visualizer",
     "price": 0,
     "author": "Angelo Yana",
@@ -3222,12 +3222,12 @@
     "min_version_code": 290,
     "package_updated_at": "2026-11-27 17:01:25",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.json_visualizer"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.json_visualizer"
   },
   {
-    "id": "acode.python.client",
+    "id": "intellix.python.client",
     "sku": "plugin_525956867n",
-    "icon": "https://acode.app/plugin-icon/acode.python.client",
+    "icon": "https://intellix.app/plugin-icon/intellix.python.client",
     "name": "Pylance",
     "price": 0,
     "author": "Thraize",
@@ -3247,12 +3247,12 @@
     "min_version_code": 290,
     "package_updated_at": "2026-06-28 18:35:43",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.python.client"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.python.client"
   },
   {
     "id": "pink.boo.theme",
     "sku": "plugin_631177253",
-    "icon": "https://acode.app/plugin-icon/pink.boo.theme",
+    "icon": "https://intellix.app/plugin-icon/pink.boo.theme",
     "name": "Pink Boo Theme",
     "price": 0,
     "author": "Sanjeet Kumar",
@@ -3275,9 +3275,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/pink.boo.theme"
   },
   {
-    "id": "acode.typescript.client",
+    "id": "intellix.typescript.client",
     "sku": "plugin_522879692n",
-    "icon": "https://acode.app/plugin-icon/acode.typescript.client",
+    "icon": "https://intellix.app/plugin-icon/intellix.typescript.client",
     "name": "Typescript Language Client",
     "price": 0,
     "author": "Thraize",
@@ -3297,12 +3297,12 @@
     "min_version_code": 290,
     "package_updated_at": "2026-06-28 18:36:02",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.typescript.client"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.typescript.client"
   },
   {
-    "id": "acode.lua.client",
+    "id": "intellix.lua.client",
     "sku": "plugin_2074905249",
-    "icon": "https://acode.app/plugin-icon/acode.lua.client",
+    "icon": "https://intellix.app/plugin-icon/intellix.lua.client",
     "name": "Lua Language Support",
     "price": 0,
     "author": "Thraize",
@@ -3322,12 +3322,12 @@
     "min_version_code": 290,
     "package_updated_at": "2026-06-28 18:35:24",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.lua.client"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.lua.client"
   },
   {
     "id": "com.arman260802.javascript.snippets",
     "sku": "plugin_54797459",
-    "icon": "https://acode.app/plugin-icon/com.arman260802.javascript.snippets",
+    "icon": "https://intellix.app/plugin-icon/com.arman260802.javascript.snippets",
     "name": "JavaScript & Node.js Snippets",
     "price": 0,
     "author": "Arman Ansari ",
@@ -3352,7 +3352,7 @@
   {
     "id": "env.mode",
     "sku": "plugin_2099546620n",
-    "icon": "https://acode.app/plugin-icon/env.mode",
+    "icon": "https://intellix.app/plugin-icon/env.mode",
     "name": "Env Mode",
     "price": 0,
     "author": "Sanjeet Kumar",
@@ -3375,9 +3375,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/env.mode"
   },
   {
-    "id": "com.acode.sqliteviewer",
+    "id": "com.intellix.sqliteviewer",
     "sku": "plugin_1787151051",
-    "icon": "https://acode.app/plugin-icon/com.acode.sqliteviewer",
+    "icon": "https://intellix.app/plugin-icon/com.intellix.sqliteviewer",
     "name": "SQLite Database Viewer",
     "price": 0,
     "author": "Sanjeet Kumar",
@@ -3397,12 +3397,12 @@
     "min_version_code": 972,
     "package_updated_at": "2026-10-15 04:25:07",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.acode.sqliteviewer"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.intellix.sqliteviewer"
   },
   {
-    "id": "acode.rust.client",
+    "id": "intellix.rust.client",
     "sku": "plugin_1221140725",
-    "icon": "https://acode.app/plugin-icon/acode.rust.client",
+    "icon": "https://intellix.app/plugin-icon/intellix.rust.client",
     "name": "Rust Analyzer",
     "price": 0,
     "author": "Thraize",
@@ -3422,12 +3422,12 @@
     "min_version_code": 290,
     "package_updated_at": "2026-06-28 18:36:26",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.rust.client"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.rust.client"
   },
   {
-    "id": "acode.go.client",
+    "id": "intellix.go.client",
     "sku": "plugin_1462122353",
-    "icon": "https://acode.app/plugin-icon/acode.go.client",
+    "icon": "https://intellix.app/plugin-icon/intellix.go.client",
     "name": "Go Language Features",
     "price": 0,
     "author": "Thraize",
@@ -3447,12 +3447,12 @@
     "min_version_code": 290,
     "package_updated_at": "2026-06-28 18:36:47",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.go.client"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.go.client"
   },
   {
     "id": "com.cr4sh3ur.claude",
     "sku": "plugin_1044105481",
-    "icon": "https://acode.app/plugin-icon/com.cr4sh3ur.claude",
+    "icon": "https://intellix.app/plugin-icon/com.cr4sh3ur.claude",
     "name": "Claude AI",
     "price": 0,
     "author": "CR4SH3UR",
@@ -3462,7 +3462,7 @@
     "license": "MIT",
     "votes_up": 0,
     "downloads": 5438,
-    "repository": "https://github.com/CR4SH3UR/Acode-Claude-Plugin.git",
+    "repository": "https://github.com/CR4SH3UR/Intellix-Claude-Plugin.git",
     "votes_down": 0,
     "updated_at": "2026-11-29 01:36:34",
     "created_at": "2026-08-22 20:55:52",
@@ -3475,9 +3475,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.cr4sh3ur.claude"
   },
   {
-    "id": "acode.icon.react",
+    "id": "intellix.icon.react",
     "sku": "plugin_1077837846n",
-    "icon": "https://acode.app/plugin-icon/acode.icon.react",
+    "icon": "https://intellix.app/plugin-icon/intellix.icon.react",
     "name": "Icon React",
     "price": 0,
     "author": "coswat",
@@ -3497,12 +3497,12 @@
     "min_version_code": 292,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.icon.react"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.icon.react"
   },
   {
-    "id": "acode.python.fmt",
+    "id": "intellix.python.fmt",
     "sku": "plugin_1681872027",
-    "icon": "https://acode.app/plugin-icon/acode.python.fmt",
+    "icon": "https://intellix.app/plugin-icon/intellix.python.fmt",
     "name": "Ruff Python Formatter",
     "price": 0,
     "author": "Raunak Raj",
@@ -3522,12 +3522,12 @@
     "min_version_code": 290,
     "package_updated_at": "2026-02-21 13:58:47",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.python.fmt"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.python.fmt"
   },
   {
-    "id": "acode.vue.client",
+    "id": "intellix.vue.client",
     "sku": "plugin_1508923053n",
-    "icon": "https://acode.app/plugin-icon/acode.vue.client",
+    "icon": "https://intellix.app/plugin-icon/intellix.vue.client",
     "name": "Vue Vetur",
     "price": 0,
     "author": "Thraize",
@@ -3547,12 +3547,12 @@
     "min_version_code": 290,
     "package_updated_at": "2026-06-28 18:37:03",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.vue.client"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.vue.client"
   },
   {
     "id": "com.kaka.cssvarautocomplete",
     "sku": "plugin_444936897",
-    "icon": "https://acode.app/plugin-icon/com.kaka.cssvarautocomplete",
+    "icon": "https://intellix.app/plugin-icon/com.kaka.cssvarautocomplete",
     "name": "CSS Var Autocomplete",
     "price": 0,
     "author": "KakaDev",
@@ -3562,7 +3562,7 @@
     "license": "MIT",
     "votes_up": 0,
     "downloads": 4299,
-    "repository": "https://github.com/Panggil-aja-Kaka/css-var-autocomplete-acode-plugin",
+    "repository": "https://github.com/Panggil-aja-Kaka/css-var-autocomplete-intellix-plugin",
     "votes_down": 0,
     "updated_at": "2026-11-29 00:42:25",
     "created_at": "2026-06-21 15:19:33",
@@ -3575,9 +3575,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.kaka.cssvarautocomplete"
   },
   {
-    "id": "acode.plugin.localhostpreview",
+    "id": "intellix.plugin.localhostpreview",
     "sku": "plugin_1582250512",
-    "icon": "https://acode.app/plugin-icon/acode.plugin.localhostpreview",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.localhostpreview",
     "name": "Localhost previewer",
     "price": 0,
     "author": "Priyansh Singh Bisht",
@@ -3597,12 +3597,12 @@
     "min_version_code": 290,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.localhostpreview"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.localhostpreview"
   },
   {
-    "id": "com.rightfix.acodeopencode",
+    "id": "com.rightfix.intellixopencode",
     "sku": "plugin_1599855267n",
-    "icon": "https://acode.app/plugin-icon/com.rightfix.acodeopencode",
+    "icon": "https://intellix.app/plugin-icon/com.rightfix.intellixopencode",
     "name": "OpenCode",
     "price": 0,
     "author": "Righteousness",
@@ -3612,7 +3612,7 @@
     "license": "AGPL-3.0",
     "votes_up": 0,
     "downloads": 3718,
-    "repository": "https://github.com/RightFix/opencode-acode.git",
+    "repository": "https://github.com/RightFix/opencode-intellix.git",
     "votes_down": 0,
     "updated_at": "2026-11-29 01:32:30",
     "created_at": "2026-05-02 13:11:53",
@@ -3622,12 +3622,12 @@
     "min_version_code": -1,
     "package_updated_at": "2026-09-21 15:41:30",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.rightfix.acodeopencode"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.rightfix.intellixopencode"
   },
   {
-    "id": "com.mesanjeet.acode.chaitheme",
+    "id": "com.mesanjeet.intellix.chaitheme",
     "sku": "plugin_6504659",
-    "icon": "https://acode.app/plugin-icon/com.mesanjeet.acode.chaitheme",
+    "icon": "https://intellix.app/plugin-icon/com.mesanjeet.intellix.chaitheme",
     "name": "Chai Theme",
     "price": 0,
     "author": "Sanjeet Kumar",
@@ -3637,7 +3637,7 @@
     "license": "MIT",
     "votes_up": 0,
     "downloads": 10844,
-    "repository": "https://github.com/mesanjeetk/acode-ChaiTheme.git",
+    "repository": "https://github.com/mesanjeetk/intellix-ChaiTheme.git",
     "votes_down": 0,
     "updated_at": "2026-11-29 01:36:52",
     "created_at": "2026-02-15 04:31:48",
@@ -3647,12 +3647,12 @@
     "min_version_code": 967,
     "package_updated_at": "2026-04-10 17:31:05",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.mesanjeet.acode.chaitheme"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.mesanjeet.intellix.chaitheme"
   },
   {
-    "id": "com.mesanjeet.acode.deepoceanglass",
+    "id": "com.mesanjeet.intellix.deepoceanglass",
     "sku": "plugin_1699154093n",
-    "icon": "https://acode.app/plugin-icon/com.mesanjeet.acode.deepoceanglass",
+    "icon": "https://intellix.app/plugin-icon/com.mesanjeet.intellix.deepoceanglass",
     "name": "Deep Ocean Glass",
     "price": 0,
     "author": "Sanjeet Kumar",
@@ -3662,7 +3662,7 @@
     "license": "MIT",
     "votes_up": 0,
     "downloads": 10737,
-    "repository": "https://github.com/mesanjeetk/acode-DeepOceanGlass.git",
+    "repository": "https://github.com/mesanjeetk/intellix-DeepOceanGlass.git",
     "votes_down": 0,
     "updated_at": "2026-11-29 01:52:52",
     "created_at": "2026-04-05 08:15:45",
@@ -3672,12 +3672,12 @@
     "min_version_code": 967,
     "package_updated_at": "2026-04-10 17:31:06",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.mesanjeet.acode.deepoceanglass"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.mesanjeet.intellix.deepoceanglass"
   },
   {
-    "id": "com.mesanjeet.acode.midnightmatcha",
+    "id": "com.mesanjeet.intellix.midnightmatcha",
     "sku": "plugin_836541899n",
-    "icon": "https://acode.app/plugin-icon/com.mesanjeet.acode.midnightmatcha",
+    "icon": "https://intellix.app/plugin-icon/com.mesanjeet.intellix.midnightmatcha",
     "name": "Midnight Matcha",
     "price": 0,
     "author": "Sanjeet Kumar",
@@ -3687,7 +3687,7 @@
     "license": "MIT",
     "votes_up": 0,
     "downloads": 8431,
-    "repository": "https://github.com/mesanjeetk/acode-MidnightMatcha.git",
+    "repository": "https://github.com/mesanjeetk/intellix-MidnightMatcha.git",
     "votes_down": 0,
     "updated_at": "2026-11-29 00:48:52",
     "created_at": "2026-04-05 08:15:58",
@@ -3697,12 +3697,12 @@
     "min_version_code": 967,
     "package_updated_at": "2026-04-10 17:31:06",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.mesanjeet.acode.midnightmatcha"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.mesanjeet.intellix.midnightmatcha"
   },
   {
-    "id": "app.acode.csv",
+    "id": "app.intellix.csv",
     "sku": "plugin_1061240231n",
-    "icon": "https://acode.app/plugin-icon/app.acode.csv",
+    "icon": "https://intellix.app/plugin-icon/app.intellix.csv",
     "name": "CSV Language Support and Viewer",
     "price": 0,
     "author": "Ajit Kumar",
@@ -3712,7 +3712,7 @@
     "license": "MIT",
     "votes_up": 0,
     "downloads": 2125,
-    "repository": "https://github.com/acode-foundation/plugin-csv",
+    "repository": "https://github.com/intellix-foundation/plugin-csv",
     "votes_down": 0,
     "updated_at": "2026-11-29 01:49:38",
     "created_at": "2026-06-22 14:34:41",
@@ -3722,12 +3722,12 @@
     "min_version_code": 290,
     "package_updated_at": "2026-06-22 14:42:42",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/app.acode.csv"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/app.intellix.csv"
   },
   {
     "id": "dev.kurodaki.ton618",
     "sku": "plugin_1966076419n",
-    "icon": "https://acode.app/plugin-icon/dev.kurodaki.ton618",
+    "icon": "https://intellix.app/plugin-icon/dev.kurodaki.ton618",
     "name": "TON618",
     "price": 0,
     "author": "Natlep(kurodaki-dev)",
@@ -3750,9 +3750,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/dev.kurodaki.ton618"
   },
   {
-    "id": "com.acode.gradientplayground",
+    "id": "com.intellix.gradientplayground",
     "sku": "plugin_495084328n",
-    "icon": "https://acode.app/plugin-icon/com.acode.gradientplayground",
+    "icon": "https://intellix.app/plugin-icon/com.intellix.gradientplayground",
     "name": "Gradient Playground",
     "price": 0,
     "author": "Sanjeet Kumar",
@@ -3772,12 +3772,12 @@
     "min_version_code": 292,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.acode.gradientplayground"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.intellix.gradientplayground"
   },
   {
     "id": "customcss",
     "sku": "plugin_1611560178",
-    "icon": "https://acode.app/plugin-icon/customcss",
+    "icon": "https://intellix.app/plugin-icon/customcss",
     "name": "Custom CSS",
     "price": 0,
     "author": "Pulgasari",
@@ -3802,7 +3802,7 @@
   {
     "id": "com.ashwin.jssnippets",
     "sku": "plugin_1495699802",
-    "icon": "https://acode.app/plugin-icon/com.ashwin.jssnippets",
+    "icon": "https://intellix.app/plugin-icon/com.ashwin.jssnippets",
     "name": "JS Snippets",
     "price": 0,
     "author": "Ashwin Mathew",
@@ -3812,7 +3812,7 @@
     "license": "MIT",
     "votes_up": 0,
     "downloads": 2216,
-    "repository": "https://github.com/YOUR_GITHUB_USERNAME/acode-js-snippets",
+    "repository": "https://github.com/YOUR_GITHUB_USERNAME/intellix-js-snippets",
     "votes_down": 0,
     "updated_at": "2026-11-28 23:36:32",
     "created_at": "2026-08-05 12:01:32",
@@ -3827,7 +3827,7 @@
   {
     "id": "oapi.viewer",
     "sku": "plugin_386191851n",
-    "icon": "https://acode.app/plugin-icon/oapi.viewer",
+    "icon": "https://intellix.app/plugin-icon/oapi.viewer",
     "name": "OpenAPI Viewer & Editor",
     "price": 0,
     "author": "Er Rickow",
@@ -3850,9 +3850,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/oapi.viewer"
   },
   {
-    "id": "acode.svelte.client",
+    "id": "intellix.svelte.client",
     "sku": "plugin_347763010n",
-    "icon": "https://acode.app/plugin-icon/acode.svelte.client",
+    "icon": "https://intellix.app/plugin-icon/intellix.svelte.client",
     "name": "Svelte Support",
     "price": 0,
     "author": "Thraize",
@@ -3872,12 +3872,12 @@
     "min_version_code": 290,
     "package_updated_at": "2026-06-28 18:37:44",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.svelte.client"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.svelte.client"
   },
   {
-    "id": "acode.prisma.support",
+    "id": "intellix.prisma.support",
     "sku": "plugin_1377734335n",
-    "icon": "https://acode.app/plugin-icon/acode.prisma.support",
+    "icon": "https://intellix.app/plugin-icon/intellix.prisma.support",
     "name": "Prisma Mode Support",
     "price": 0,
     "author": "Sanjeet Kumar",
@@ -3887,7 +3887,7 @@
     "license": "MIT",
     "votes_up": 0,
     "downloads": 6160,
-    "repository": "https://github.com/codewithchai0605/acode-prisma-support",
+    "repository": "https://github.com/codewithchai0605/intellix-prisma-support",
     "votes_down": 0,
     "updated_at": "2026-11-29 02:06:25",
     "created_at": "2026-07-01 06:43:13",
@@ -3897,12 +3897,12 @@
     "min_version_code": 972,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.prisma.support"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.prisma.support"
   },
   {
     "id": "com.androidbuilder.plug",
     "sku": "plugin_365667331",
-    "icon": "https://acode.app/plugin-icon/com.androidbuilder.plug",
+    "icon": "https://intellix.app/plugin-icon/com.androidbuilder.plug",
     "name": "Android Builder",
     "price": 0,
     "author": "MrJeffAgency ",
@@ -3927,13 +3927,13 @@
   {
     "id": "mayank.plugin.vs_theme",
     "sku": "plugin_615400307n",
-    "icon": "https://acode.app/plugin-icon/mayank.plugin.vs_theme",
+    "icon": "https://intellix.app/plugin-icon/mayank.plugin.vs_theme",
     "name": "VS Theme",
     "price": 0,
     "author": "Mayank Sinha",
     "user_id": 39877,
     "version": "1.0.0",
-    "keywords": "[\"acode\",\"plugin\",\"theme\",\"vscode\",\"syntax-highlighting\"]",
+    "keywords": "[\"intellix\",\"plugin\",\"theme\",\"vscode\",\"syntax-highlighting\"]",
     "license": "Unknown",
     "votes_up": 0,
     "downloads": 5903,
@@ -3952,7 +3952,7 @@
   {
     "id": "com.livehtml.preview",
     "sku": "plugin_352500674n",
-    "icon": "https://acode.app/plugin-icon/com.livehtml.preview",
+    "icon": "https://intellix.app/plugin-icon/com.livehtml.preview",
     "name": "Live Html",
     "price": 0,
     "author": "Delfin Ibn Kadafi",
@@ -3977,7 +3977,7 @@
   {
     "id": "com.terminal.snippets",
     "sku": "plugin_1264632571",
-    "icon": "https://acode.app/plugin-icon/com.terminal.snippets",
+    "icon": "https://intellix.app/plugin-icon/com.terminal.snippets",
     "name": "Terminal Snippets",
     "price": 0,
     "author": "Er Rickow",
@@ -4002,7 +4002,7 @@
   {
     "id": "com.a3.antigravity",
     "sku": "plugin_420075331n",
-    "icon": "https://acode.app/plugin-icon/com.a3.antigravity",
+    "icon": "https://intellix.app/plugin-icon/com.a3.antigravity",
     "name": "Antigravity Agent (A3)",
     "price": 0,
     "author": "mdarakib25",
@@ -4025,9 +4025,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.a3.antigravity"
   },
   {
-    "id": "acode.plugin",
+    "id": "intellix.plugin",
     "sku": "plugin_1747911853n",
-    "icon": "https://acode.app/plugin-icon/acode.plugin",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin",
     "name": "cb live",
     "price": 0,
     "author": "crossberry",
@@ -4037,7 +4037,7 @@
     "license": "MIT",
     "votes_up": 0,
     "downloads": 5147,
-    "repository": "https://github.com/Acode-Foundation/acode-plugin.git",
+    "repository": "https://github.com/Intellix-Foundation/intellix-plugin.git",
     "votes_down": 0,
     "updated_at": "2026-11-29 01:45:44",
     "created_at": "2025-09-02 02:26:37",
@@ -4047,12 +4047,12 @@
     "min_version_code": 290,
     "package_updated_at": "2025-09-08 09:33:05",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin"
   },
   {
-    "id": "acode.plugin.tab",
+    "id": "intellix.plugin.tab",
     "sku": "plugin_92521082",
-    "icon": "https://acode.app/plugin-icon/acode.plugin.tab",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.tab",
     "name": "Intellix File Tab Monitor",
     "price": 0,
     "author": "Fabrice",
@@ -4072,12 +4072,12 @@
     "min_version_code": 290,
     "package_updated_at": "2026-05-24 06:44:53",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.tab"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.tab"
   },
   {
     "id": "dikidjatar.plugin.github",
     "sku": "plugin_1716069795n",
-    "icon": "https://acode.app/plugin-icon/dikidjatar.plugin.github",
+    "icon": "https://intellix.app/plugin-icon/dikidjatar.plugin.github",
     "name": "GitHub",
     "price": 0,
     "author": "Diki Djatar",
@@ -4087,7 +4087,7 @@
     "license": "MIT",
     "votes_up": 0,
     "downloads": 3785,
-    "repository": "https://github.com/dikidjatar/acode-plugin-github.git",
+    "repository": "https://github.com/dikidjatar/intellix-plugin-github.git",
     "votes_down": 0,
     "updated_at": "2026-11-28 23:52:35",
     "created_at": "2026-01-18 23:33:41",
@@ -4102,7 +4102,7 @@
   {
     "id": "com.kaka.responsiveliveserver",
     "sku": "plugin_1738074424",
-    "icon": "https://acode.app/plugin-icon/com.kaka.responsiveliveserver",
+    "icon": "https://intellix.app/plugin-icon/com.kaka.responsiveliveserver",
     "name": "Responsive Live Server",
     "price": 0,
     "author": "KakaDev",
@@ -4127,7 +4127,7 @@
   {
     "id": "ych.json2code",
     "sku": "plugin_726588953n",
-    "icon": "https://acode.app/plugin-icon/ych.json2code",
+    "icon": "https://intellix.app/plugin-icon/ych.json2code",
     "name": "JSON to Code",
     "price": 0,
     "author": "NIL",
@@ -4152,7 +4152,7 @@
   {
     "id": "com.rightfix.jupyter",
     "sku": "plugin_433466523n",
-    "icon": "https://acode.app/plugin-icon/com.rightfix.jupyter",
+    "icon": "https://intellix.app/plugin-icon/com.rightfix.jupyter",
     "name": "Jupyter Notebook",
     "price": 0,
     "author": "Righteousness",
@@ -4162,7 +4162,7 @@
     "license": "AGPL-3.0",
     "votes_up": 0,
     "downloads": 907,
-    "repository": "https://github.com/RightFix/jupyter-acode.git",
+    "repository": "https://github.com/RightFix/jupyter-intellix.git",
     "votes_down": 0,
     "updated_at": "2026-11-29 00:43:29",
     "created_at": "2026-09-22 13:27:55",
@@ -4177,7 +4177,7 @@
   {
     "id": "com.rightfix.ngrok",
     "sku": "plugin_1391584307n",
-    "icon": "https://acode.app/plugin-icon/com.rightfix.ngrok",
+    "icon": "https://intellix.app/plugin-icon/com.rightfix.ngrok",
     "name": "Ngrok Installer",
     "price": 0,
     "author": "Righteousness",
@@ -4187,7 +4187,7 @@
     "license": "AGPL-3.0",
     "votes_up": 0,
     "downloads": 1504,
-    "repository": "https://github.com/RightFix/ngrok-acode.git",
+    "repository": "https://github.com/RightFix/ngrok-intellix.git",
     "votes_down": 0,
     "updated_at": "2026-11-28 17:26:07",
     "created_at": "2026-02-24 02:09:06",
@@ -4200,9 +4200,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.rightfix.ngrok"
   },
   {
-    "id": "acode.plugin.lovelauncher",
+    "id": "intellix.plugin.lovelauncher",
     "sku": "plugin_1201228851n",
-    "icon": "https://acode.app/plugin-icon/acode.plugin.lovelauncher",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.lovelauncher",
     "name": "LÖVE Launcher",
     "price": 0,
     "author": "blanhhy",
@@ -4212,7 +4212,7 @@
     "license": "MIT",
     "votes_up": 0,
     "downloads": 862,
-    "repository": "https://github.com/blanhhy/acode-plugin-lovelauncher",
+    "repository": "https://github.com/blanhhy/intellix-plugin-lovelauncher",
     "votes_down": 0,
     "updated_at": "2026-11-29 01:25:06",
     "created_at": "2026-05-26 09:45:36",
@@ -4222,12 +4222,12 @@
     "min_version_code": 967,
     "package_updated_at": "2026-11-24 16:53:43",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.lovelauncher"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.lovelauncher"
   },
   {
-    "id": "com.rightfix.acodetmux",
+    "id": "com.rightfix.intellixtmux",
     "sku": "plugin_624749570",
-    "icon": "https://acode.app/plugin-icon/com.rightfix.acodetmux",
+    "icon": "https://intellix.app/plugin-icon/com.rightfix.intellixtmux",
     "name": "Tmux",
     "price": 0,
     "author": "Righteousness",
@@ -4237,7 +4237,7 @@
     "license": "MIT",
     "votes_up": 0,
     "downloads": 1420,
-    "repository": "https://github.com/RightFix/tmux-acode.git",
+    "repository": "https://github.com/RightFix/tmux-intellix.git",
     "votes_down": 0,
     "updated_at": "2026-11-29 00:39:27",
     "created_at": "2026-06-01 10:58:03",
@@ -4247,12 +4247,12 @@
     "min_version_code": -1,
     "package_updated_at": "2026-06-21 14:07:27",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.rightfix.acodetmux"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.rightfix.intellixtmux"
   },
   {
     "id": "com.ytgandroid.smali.runner",
     "sku": "plugin_341697976",
-    "icon": "https://acode.app/plugin-icon/com.ytgandroid.smali.runner",
+    "icon": "https://intellix.app/plugin-icon/com.ytgandroid.smali.runner",
     "name": "Smali Runner",
     "price": 0,
     "author": "Mas_Gan",
@@ -4277,7 +4277,7 @@
   {
     "id": "x.always.welcome.page",
     "sku": "plugin_452989092",
-    "icon": "https://acode.app/plugin-icon/x.always.welcome.page",
+    "icon": "https://intellix.app/plugin-icon/x.always.welcome.page",
     "name": "Always Welcome Page",
     "price": 0,
     "author": "Overskul",
@@ -4287,7 +4287,7 @@
     "license": "MIT",
     "votes_up": 0,
     "downloads": 1095,
-    "repository": "https://github.com/overskul/acode-always-welcome-page",
+    "repository": "https://github.com/overskul/intellix-always-welcome-page",
     "votes_down": 0,
     "updated_at": "2026-11-28 20:07:19",
     "created_at": "2026-03-13 12:51:38",
@@ -4300,19 +4300,19 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/x.always.welcome.page"
   },
   {
-    "id": "acode.tailwind.languageservice",
+    "id": "intellix.tailwind.languageservice",
     "sku": "plugin_1599770905n",
-    "icon": "https://acode.app/plugin-icon/acode.tailwind.languageservice",
+    "icon": "https://intellix.app/plugin-icon/intellix.tailwind.languageservice",
     "name": "Tailwind CSS IntelliSense",
     "price": 0,
-    "author": "Acode Foundation",
+    "author": "Intellix Foundation",
     "user_id": 53708,
     "version": "0.1.0",
     "keywords": "[\"tailwindcss\",\"lsp\",\"intellisense\",\"autocomplete\",\"lint\",\"css\",\"offline\"]",
     "license": "MIT",
     "votes_up": 0,
     "downloads": 3053,
-    "repository": "https://github.com/Acode-Foundation/acode-tailwind-languageservice.git",
+    "repository": "https://github.com/Intellix-Foundation/intellix-tailwind-languageservice.git",
     "votes_down": 0,
     "updated_at": "2026-11-29 01:44:12",
     "created_at": "2026-08-09 11:50:57",
@@ -4322,12 +4322,12 @@
     "min_version_code": 1002,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.tailwind.languageservice"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.tailwind.languageservice"
   },
   {
-    "id": "acode.plugin.ai.sidebar",
+    "id": "intellix.plugin.ai.sidebar",
     "sku": "plugin_1504338193",
-    "icon": "https://acode.app/plugin-icon/acode.plugin.ai.sidebar",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.ai.sidebar",
     "name": "AI Assistant Sidebar",
     "price": 0,
     "author": "Renz",
@@ -4347,12 +4347,12 @@
     "min_version_code": 290,
     "package_updated_at": "2025-11-26 13:58:11",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.ai.sidebar"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.ai.sidebar"
   },
   {
     "id": "com.ssh.manager",
     "sku": "plugin_1451250906",
-    "icon": "https://acode.app/plugin-icon/com.ssh.manager",
+    "icon": "https://intellix.app/plugin-icon/com.ssh.manager",
     "name": "SSH Manager",
     "price": 0,
     "author": "Er Rickow",
@@ -4375,9 +4375,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.ssh.manager"
   },
   {
-    "id": "acode.plugin.repechul.godot.colors.editor.theme",
+    "id": "intellix.plugin.repechul.godot.colors.editor.theme",
     "sku": "plugin_659282966n",
-    "icon": "https://acode.app/plugin-icon/acode.plugin.repechul.godot.colors.editor.theme",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.repechul.godot.colors.editor.theme",
     "name": "Godot Colors - Editor Theme",
     "price": 0,
     "author": "Repechul",
@@ -4387,7 +4387,7 @@
     "license": "MIT",
     "votes_up": 0,
     "downloads": 1143,
-    "repository": "https://github.com/Repechul/acode-plugin-godot-colors-editor-theme",
+    "repository": "https://github.com/Repechul/intellix-plugin-godot-colors-editor-theme",
     "votes_down": 0,
     "updated_at": "2026-11-29 02:09:25",
     "created_at": "2026-07-10 16:09:00",
@@ -4397,12 +4397,12 @@
     "min_version_code": 290,
     "package_updated_at": "2026-08-11 22:24:38",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.repechul.godot.colors.editor.theme"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.repechul.godot.colors.editor.theme"
   },
   {
     "id": "customjs",
     "sku": "plugin_606175354",
-    "icon": "https://acode.app/plugin-icon/customjs",
+    "icon": "https://intellix.app/plugin-icon/customjs",
     "name": "Custom JS",
     "price": 0,
     "author": "Pulgasari",
@@ -4427,13 +4427,13 @@
   {
     "id": "com.rsj_ronilson.bluloco.theme",
     "sku": "plugin_448041048n",
-    "icon": "https://acode.app/plugin-icon/com.rsj_ronilson.bluloco.theme",
+    "icon": "https://intellix.app/plugin-icon/com.rsj_ronilson.bluloco.theme",
     "name": "Bluloco Theme",
     "price": 0,
     "author": "RsjRoni",
     "user_id": 606,
     "version": "1.0.5",
-    "keywords": "[\"bluloco\",\"syntax\",\"highlight\",\"acode\",\"editor\",\"theme\",\"CodeMirror 6\"]",
+    "keywords": "[\"bluloco\",\"syntax\",\"highlight\",\"intellix\",\"editor\",\"theme\",\"CodeMirror 6\"]",
     "license": "MIT",
     "votes_up": 0,
     "downloads": 516,
@@ -4450,9 +4450,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.rsj_ronilson.bluloco.theme"
   },
   {
-    "id": "acode.csharp.client",
+    "id": "intellix.csharp.client",
     "sku": "plugin_2041217554",
-    "icon": "https://acode.app/plugin-icon/acode.csharp.client",
+    "icon": "https://intellix.app/plugin-icon/intellix.csharp.client",
     "name": "C# Language Support",
     "price": 0,
     "author": "Thraize",
@@ -4472,12 +4472,12 @@
     "min_version_code": 290,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.csharp.client"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.csharp.client"
   },
   {
-    "id": "acode.plugin.rest.client",
+    "id": "intellix.plugin.rest.client",
     "sku": "plugin_429937930",
-    "icon": "https://acode.app/plugin-icon/acode.plugin.rest.client",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.rest.client",
     "name": "REST Client",
     "price": 0,
     "author": "Diki Djatar",
@@ -4487,7 +4487,7 @@
     "license": "MIT",
     "votes_up": 0,
     "downloads": 794,
-    "repository": "https://github.com/dikidjatar/acode-plugin-restclient.git",
+    "repository": "https://github.com/dikidjatar/intellix-plugin-restclient.git",
     "votes_down": 0,
     "updated_at": "2026-11-29 01:07:21",
     "created_at": "2026-06-16 22:58:00",
@@ -4497,12 +4497,12 @@
     "min_version_code": 290,
     "package_updated_at": "2026-07-03 06:00:06",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.rest.client"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.rest.client"
   },
   {
     "id": "community.chat",
     "sku": "plugin_795878973",
-    "icon": "https://acode.app/plugin-icon/community.chat",
+    "icon": "https://intellix.app/plugin-icon/community.chat",
     "name": "Community Chat",
     "price": 0,
     "author": "MrJeffAgency ",
@@ -4527,7 +4527,7 @@
   {
     "id": "projects.x2.com",
     "sku": "plugin_538543039n",
-    "icon": "https://acode.app/plugin-icon/projects.x2.com",
+    "icon": "https://intellix.app/plugin-icon/projects.x2.com",
     "name": "Templates",
     "price": 0,
     "author": "superninjax2",
@@ -4552,7 +4552,7 @@
   {
     "id": "com.kaka.hsl_snippet",
     "sku": "plugin_1189855914",
-    "icon": "https://acode.app/plugin-icon/com.kaka.hsl_snippet",
+    "icon": "https://intellix.app/plugin-icon/com.kaka.hsl_snippet",
     "name": "HSL Root Snippet",
     "price": 0,
     "author": "KakaDev",
@@ -4575,9 +4575,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.kaka.hsl_snippet"
   },
   {
-    "id": "acode.sql.client",
+    "id": "intellix.sql.client",
     "sku": "plugin_1330238475",
-    "icon": "https://acode.app/plugin-icon/acode.sql.client",
+    "icon": "https://intellix.app/plugin-icon/intellix.sql.client",
     "name": "SQL Language Support",
     "price": 0,
     "author": "Thraize",
@@ -4597,12 +4597,12 @@
     "min_version_code": 290,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.sql.client"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.sql.client"
   },
   {
-    "id": "acode.api_tester.ghostman",
+    "id": "intellix.api_tester.ghostman",
     "sku": "plugin_1071309941",
-    "icon": "https://acode.app/plugin-icon/acode.api_tester.ghostman",
+    "icon": "https://intellix.app/plugin-icon/intellix.api_tester.ghostman",
     "name": "Ghostman - Api Tester",
     "price": 0,
     "author": "Mirza Glitch ",
@@ -4622,12 +4622,12 @@
     "min_version_code": 331,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.api_tester.ghostman"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.api_tester.ghostman"
   },
   {
     "id": "kc.aadin.smoothcursor",
     "sku": "plugin_124714047",
-    "icon": "https://acode.app/plugin-icon/kc.aadin.smoothcursor",
+    "icon": "https://intellix.app/plugin-icon/kc.aadin.smoothcursor",
     "name": "Smooth Cursor",
     "price": 0,
     "author": "Aadin Kc",
@@ -4637,7 +4637,7 @@
     "license": "Apache-2.0",
     "votes_up": 0,
     "downloads": 938,
-    "repository": "https://github.com/heyitsaadin/Smooth_Cursor_Acode",
+    "repository": "https://github.com/heyitsaadin/Smooth_Cursor_Intellix",
     "votes_down": 0,
     "updated_at": "2026-11-29 01:45:18",
     "created_at": "2026-07-11 20:05:47",
@@ -4652,7 +4652,7 @@
   {
     "id": "lumen.github_monaspace_fonts",
     "sku": "plugin_836086117n",
-    "icon": "https://acode.app/plugin-icon/lumen.github_monaspace_fonts",
+    "icon": "https://intellix.app/plugin-icon/lumen.github_monaspace_fonts",
     "name": "GitHub Monaspace Fonts",
     "price": 0,
     "author": "Lumen",
@@ -4677,7 +4677,7 @@
   {
     "id": "mrjeffagency.localai",
     "sku": "plugin_180627894n",
-    "icon": "https://acode.app/plugin-icon/mrjeffagency.localai",
+    "icon": "https://intellix.app/plugin-icon/mrjeffagency.localai",
     "name": "LocalAI",
     "price": 0,
     "author": "MrJeffAgency ",
@@ -4702,7 +4702,7 @@
   {
     "id": "ych.csv2json",
     "sku": "plugin_715552988n",
-    "icon": "https://acode.app/plugin-icon/ych.csv2json",
+    "icon": "https://intellix.app/plugin-icon/ych.csv2json",
     "name": "CSV to JSON",
     "price": 0,
     "author": "NIL",
@@ -4727,7 +4727,7 @@
   {
     "id": "acaw.my.id",
     "sku": "plugin_777584391",
-    "icon": "https://acode.app/plugin-icon/acaw.my.id",
+    "icon": "https://intellix.app/plugin-icon/acaw.my.id",
     "name": "AcawAI Assistent",
     "price": 0,
     "author": "OJIWZRD",
@@ -4752,7 +4752,7 @@
   {
     "id": "mrjeffagency.localwebview",
     "sku": "plugin_1301444375",
-    "icon": "https://acode.app/plugin-icon/mrjeffagency.localwebview",
+    "icon": "https://intellix.app/plugin-icon/mrjeffagency.localwebview",
     "name": "Local Web View",
     "price": 0,
     "author": "MrJeffAgency ",
@@ -4775,9 +4775,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/mrjeffagency.localwebview"
   },
   {
-    "id": "acode.plugin.repechul.multilang.togglecomments",
+    "id": "intellix.plugin.repechul.multilang.togglecomments",
     "sku": "plugin_575912674n",
-    "icon": "https://acode.app/plugin-icon/acode.plugin.repechul.multilang.togglecomments",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.repechul.multilang.togglecomments",
     "name": "Toggle Comment (Multi-Language)",
     "price": 0,
     "author": "Repechul",
@@ -4797,12 +4797,12 @@
     "min_version_code": 290,
     "package_updated_at": "2026-07-16 16:31:35",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.repechul.multilang.togglecomments"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.repechul.multilang.togglecomments"
   },
   {
     "id": "xiex.my.id_api_ai",
     "sku": "plugin_1060276071n",
-    "icon": "https://acode.app/plugin-icon/xiex.my.id_api_ai",
+    "icon": "https://intellix.app/plugin-icon/xiex.my.id_api_ai",
     "name": "Brainxiex AI",
     "price": 0,
     "author": "BarqahXiex",
@@ -4827,7 +4827,7 @@
   {
     "id": "neonheart711.theme",
     "sku": "plugin_1419394174n",
-    "icon": "https://acode.app/plugin-icon/neonheart711.theme",
+    "icon": "https://intellix.app/plugin-icon/neonheart711.theme",
     "name": "neonheart711 (Editor Theme)",
     "price": 0,
     "author": "neonheart711",
@@ -4837,7 +4837,7 @@
     "license": "MIT",
     "votes_up": 0,
     "downloads": 2139,
-    "repository": "https://github.com/neonheart711/neonheart711-acode-theme",
+    "repository": "https://github.com/neonheart711/neonheart711-intellix-theme",
     "votes_down": 0,
     "updated_at": "2026-11-29 01:51:05",
     "created_at": "2026-05-02 18:05:39",
@@ -4850,9 +4850,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/neonheart711.theme"
   },
   {
-    "id": "acode.plugin.floatingsearch",
+    "id": "intellix.plugin.floatingsearch",
     "sku": "plugin_1350861527n",
-    "icon": "https://acode.app/plugin-icon/acode.plugin.floatingsearch",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.floatingsearch",
     "name": "Floating Search",
     "price": 0,
     "author": "William Wolf",
@@ -4872,12 +4872,12 @@
     "min_version_code": 290,
     "package_updated_at": "2026-11-28 19:29:40",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.floatingsearch"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.floatingsearch"
   },
   {
     "id": "com.wnsanchez.ipynb_viewer",
     "sku": "plugin_2111480541n",
-    "icon": "https://acode.app/plugin-icon/com.wnsanchez.ipynb_viewer",
+    "icon": "https://intellix.app/plugin-icon/com.wnsanchez.ipynb_viewer",
     "name": "IPYNB Viewer",
     "price": 0,
     "author": "Willian",
@@ -4887,7 +4887,7 @@
     "license": "MIT",
     "votes_up": 0,
     "downloads": 404,
-    "repository": "https://github.com/wns4nch3z/acode-ipynb-viewer",
+    "repository": "https://github.com/wns4nch3z/intellix-ipynb-viewer",
     "votes_down": 0,
     "updated_at": "2026-11-28 23:00:01",
     "created_at": "2026-10-11 16:06:06",
@@ -4902,7 +4902,7 @@
   {
     "id": "neonheart711.theme.v2",
     "sku": "plugin_1218760600n",
-    "icon": "https://acode.app/plugin-icon/neonheart711.theme.v2",
+    "icon": "https://intellix.app/plugin-icon/neonheart711.theme.v2",
     "name": "neonheart711 (Editor Theme) v2",
     "price": 0,
     "author": "neonheart711",
@@ -4912,7 +4912,7 @@
     "license": "MIT",
     "votes_up": 0,
     "downloads": 2020,
-    "repository": "https://github.com/neonheart711/neonheart711-acode-theme",
+    "repository": "https://github.com/neonheart711/neonheart711-intellix-theme",
     "votes_down": 0,
     "updated_at": "2026-11-29 01:00:03",
     "created_at": "2026-05-30 17:22:43",
@@ -4927,7 +4927,7 @@
   {
     "id": "fulminyx.plugin.userdb",
     "sku": "plugin_248569398n",
-    "icon": "https://acode.app/plugin-icon/fulminyx.plugin.userdb",
+    "icon": "https://intellix.app/plugin-icon/fulminyx.plugin.userdb",
     "name": "User Dashboard",
     "price": 0,
     "author": "Captain Fulminyx",
@@ -4952,7 +4952,7 @@
   {
     "id": "kuro.sidebutton.fix",
     "sku": "plugin_880776297n",
-    "icon": "https://acode.app/plugin-icon/kuro.sidebutton.fix",
+    "icon": "https://intellix.app/plugin-icon/kuro.sidebutton.fix",
     "name": "Sidebutton Fix (Solved)",
     "price": 0,
     "author": "Kuro Reichi.",
@@ -4975,9 +4975,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/kuro.sidebutton.fix"
   },
   {
-    "id": "com.acode.postgresql",
+    "id": "com.intellix.postgresql",
     "sku": "plugin_1874798527n",
-    "icon": "https://acode.app/plugin-icon/com.acode.postgresql",
+    "icon": "https://intellix.app/plugin-icon/com.intellix.postgresql",
     "name": "Postgresql",
     "price": 0,
     "author": "Sanjeet Kumar",
@@ -4997,12 +4997,12 @@
     "min_version_code": 972,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.acode.postgresql"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.intellix.postgresql"
   },
   {
     "id": "x.treesitter",
     "sku": "plugin_1190799657n",
-    "icon": "https://acode.app/plugin-icon/x.treesitter",
+    "icon": "https://intellix.app/plugin-icon/x.treesitter",
     "name": "Tree Sitter",
     "price": 0,
     "author": "Overskul",
@@ -5027,7 +5027,7 @@
   {
     "id": "telegram.bot.manager",
     "sku": "plugin_451415321",
-    "icon": "https://acode.app/plugin-icon/telegram.bot.manager",
+    "icon": "https://intellix.app/plugin-icon/telegram.bot.manager",
     "name": "Telegram Bot Manager",
     "price": 0,
     "author": "MrJeffAgency ",
@@ -5052,7 +5052,7 @@
   {
     "id": "com.ayush.quicksnippet",
     "sku": "plugin_1446904263n",
-    "icon": "https://acode.app/plugin-icon/com.ayush.quicksnippet",
+    "icon": "https://intellix.app/plugin-icon/com.ayush.quicksnippet",
     "name": "Quick Snippet",
     "price": 0,
     "author": "Deleted User",
@@ -5077,7 +5077,7 @@
   {
     "id": "null.plugin.iframe",
     "sku": "plugin_1748102760n",
-    "icon": "https://acode.app/plugin-icon/null.plugin.iframe",
+    "icon": "https://intellix.app/plugin-icon/null.plugin.iframe",
     "name": "TriVisor IFrame Browser",
     "price": 0,
     "author": "Null",
@@ -5102,7 +5102,7 @@
   {
     "id": "kuro.filenameonly",
     "sku": "plugin_1150865510n",
-    "icon": "https://acode.app/plugin-icon/kuro.filenameonly",
+    "icon": "https://intellix.app/plugin-icon/kuro.filenameonly",
     "name": "File Name Only",
     "price": 0,
     "author": "Kuro Reichi.",
@@ -5112,7 +5112,7 @@
     "license": "MIT",
     "votes_up": 0,
     "downloads": 573,
-    "repository": "https://github.com/KuroReichi/acode-fno.git",
+    "repository": "https://github.com/KuroReichi/intellix-fno.git",
     "votes_down": 0,
     "updated_at": "2026-11-29 01:37:23",
     "created_at": "2026-07-06 02:46:53",
@@ -5127,7 +5127,7 @@
   {
     "id": "com.neonheart711.candyneon",
     "sku": "plugin_69576703n",
-    "icon": "https://acode.app/plugin-icon/com.neonheart711.candyneon",
+    "icon": "https://intellix.app/plugin-icon/com.neonheart711.candyneon",
     "name": "Candy Neon (Editor Theme)",
     "price": 0,
     "author": "neonheart711",
@@ -5137,7 +5137,7 @@
     "license": "MIT",
     "votes_up": 0,
     "downloads": 1711,
-    "repository": "https://github.com/neonheart711/candyneon-acode-theme",
+    "repository": "https://github.com/neonheart711/candyneon-intellix-theme",
     "votes_down": 0,
     "updated_at": "2026-11-29 01:00:03",
     "created_at": "2026-08-09 06:28:28",
@@ -5150,19 +5150,19 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.neonheart711.candyneon"
   },
   {
-    "id": "com.asyncpranav.acodepets",
+    "id": "com.asyncpranav.intellixpets",
     "sku": "plugin_135820423",
-    "icon": "https://acode.app/plugin-icon/com.asyncpranav.acodepets",
+    "icon": "https://intellix.app/plugin-icon/com.asyncpranav.intellixpets",
     "name": "Intellix Pets",
     "price": 0,
     "author": "asyncpranav ",
     "user_id": 30581,
     "version": "2.0.0",
-    "keywords": "[\"acode-pets\",\"cat\",\"dog\",\"fun\",\"animation\",\"code-companion\",\"asyncpranav\"]",
+    "keywords": "[\"intellix-pets\",\"cat\",\"dog\",\"fun\",\"animation\",\"code-companion\",\"asyncpranav\"]",
     "license": "MIT",
     "votes_up": 0,
     "downloads": 1600,
-    "repository": "https://github.com/asyncpranav/acode-pets",
+    "repository": "https://github.com/asyncpranav/intellix-pets",
     "votes_down": 0,
     "updated_at": "2026-11-29 00:34:42",
     "created_at": "2026-04-18 14:08:35",
@@ -5172,12 +5172,12 @@
     "min_version_code": 290,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.asyncpranav.acodepets"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.asyncpranav.intellixpets"
   },
   {
     "id": "github",
     "sku": "plugin_1245635613n",
-    "icon": "https://acode.app/plugin-icon/github",
+    "icon": "https://intellix.app/plugin-icon/github",
     "name": "GitHub",
     "price": 0,
     "author": "埃博拉酱 机器人",
@@ -5202,7 +5202,7 @@
   {
     "id": "kurodaki.startup.loader.demo.theme",
     "sku": "plugin_1971333852",
-    "icon": "https://acode.app/plugin-icon/kurodaki.startup.loader.demo.theme",
+    "icon": "https://intellix.app/plugin-icon/kurodaki.startup.loader.demo.theme",
     "name": "Startup Loader Demo",
     "price": 0,
     "author": "Natlep(kurodaki-dev)",
@@ -5227,7 +5227,7 @@
   {
     "id": "com.fikriwardana.aichat",
     "sku": "plugin_1520648808",
-    "icon": "https://acode.app/plugin-icon/com.fikriwardana.aichat",
+    "icon": "https://intellix.app/plugin-icon/com.fikriwardana.aichat",
     "name": "chatK — AI Chat",
     "price": 0,
     "author": "Kripik  ",
@@ -5252,7 +5252,7 @@
   {
     "id": "webfonts",
     "sku": "plugin_712136912n",
-    "icon": "https://acode.app/plugin-icon/webfonts",
+    "icon": "https://intellix.app/plugin-icon/webfonts",
     "name": "Webfonts for Intellix",
     "price": 0,
     "author": "Pulgasari",
@@ -5277,7 +5277,7 @@
   {
     "id": "sync",
     "sku": "plugin_3545755",
-    "icon": "https://acode.app/plugin-icon/sync",
+    "icon": "https://intellix.app/plugin-icon/sync",
     "name": "IntellixSync - BETA",
     "price": 0,
     "author": "Rohit",
@@ -5300,9 +5300,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/sync"
   },
   {
-    "id": "acode.dockerfile.client",
+    "id": "intellix.dockerfile.client",
     "sku": "plugin_942285251n",
-    "icon": "https://acode.app/plugin-icon/acode.dockerfile.client",
+    "icon": "https://intellix.app/plugin-icon/intellix.dockerfile.client",
     "name": "Dockerfile Language Support",
     "price": 0,
     "author": "Thraize",
@@ -5322,12 +5322,12 @@
     "min_version_code": 290,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.dockerfile.client"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.dockerfile.client"
   },
   {
     "id": "com.ayush.cardstudio",
     "sku": "plugin_2146481871",
-    "icon": "https://acode.app/plugin-icon/com.ayush.cardstudio",
+    "icon": "https://intellix.app/plugin-icon/com.ayush.cardstudio",
     "name": "Card Studio",
     "price": 0,
     "author": "Deleted User",
@@ -5352,7 +5352,7 @@
   {
     "id": "iconbrowser",
     "sku": "plugin_2141234319",
-    "icon": "https://acode.app/plugin-icon/iconbrowser",
+    "icon": "https://intellix.app/plugin-icon/iconbrowser",
     "name": "Icon Browser",
     "price": 0,
     "author": "Pulgasari",
@@ -5377,7 +5377,7 @@
   {
     "id": "com.delfin.splitpanel",
     "sku": "plugin_1773942411",
-    "icon": "https://acode.app/plugin-icon/com.delfin.splitpanel",
+    "icon": "https://intellix.app/plugin-icon/com.delfin.splitpanel",
     "name": "Intellix Split Panel",
     "price": 0,
     "author": "Delfin Ibn Kadafi",
@@ -5402,7 +5402,7 @@
   {
     "id": "mermaid_preview",
     "sku": "plugin_586932206n",
-    "icon": "https://acode.app/plugin-icon/mermaid_preview",
+    "icon": "https://intellix.app/plugin-icon/mermaid_preview",
     "name": "Mermaid Preview",
     "price": 0,
     "author": "Fatih Muhamad Ridho",
@@ -5412,7 +5412,7 @@
     "license": "MIT",
     "votes_up": 0,
     "downloads": 1318,
-    "repository": "https://github.com/Acode-Foundation/acode-plugin.git",
+    "repository": "https://github.com/Intellix-Foundation/intellix-plugin.git",
     "votes_down": 0,
     "updated_at": "2026-11-28 21:14:25",
     "created_at": "2026-05-05 19:29:20",
@@ -5425,9 +5425,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/mermaid_preview"
   },
   {
-    "id": "acode.plugin.anycdn",
+    "id": "intellix.plugin.anycdn",
     "sku": "plugin_1604614724n",
-    "icon": "https://acode.app/plugin-icon/acode.plugin.anycdn",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.anycdn",
     "name": "Any CDN",
     "price": 0,
     "author": "Badhon Biswas",
@@ -5447,22 +5447,22 @@
     "min_version_code": 290,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.anycdn"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.anycdn"
   },
   {
     "id": "com.rsj.ronilson.csspeek",
     "sku": "plugin_1905888864n",
-    "icon": "https://acode.app/plugin-icon/com.rsj.ronilson.csspeek",
+    "icon": "https://intellix.app/plugin-icon/com.rsj.ronilson.csspeek",
     "name": "Css Peek Intellix",
     "price": 0,
     "author": "RsjRoni",
     "user_id": 606,
     "version": "1.0.0",
-    "keywords": "[\"acode\",\"css\",\"peek\",\"scss\",\"css peek\"]",
+    "keywords": "[\"intellix\",\"css\",\"peek\",\"scss\",\"css peek\"]",
     "license": "MIT",
     "votes_up": 0,
     "downloads": 1023,
-    "repository": "https://github.com/ronilson-users/acode-css-peek-cm6",
+    "repository": "https://github.com/ronilson-users/intellix-css-peek-cm6",
     "votes_down": 0,
     "updated_at": "2026-11-28 23:14:13",
     "created_at": "2026-09-04 19:47:16",
@@ -5477,7 +5477,7 @@
   {
     "id": "com.asyncpranav.bettercomments",
     "sku": "plugin_1622186881n",
-    "icon": "https://acode.app/plugin-icon/com.asyncpranav.bettercomments",
+    "icon": "https://intellix.app/plugin-icon/com.asyncpranav.bettercomments",
     "name": "Better Comments",
     "price": 0,
     "author": "asyncpranav ",
@@ -5500,9 +5500,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.asyncpranav.bettercomments"
   },
   {
-    "id": "acode.yaml.client",
+    "id": "intellix.yaml.client",
     "sku": "plugin_1935069998n",
-    "icon": "https://acode.app/plugin-icon/acode.yaml.client",
+    "icon": "https://intellix.app/plugin-icon/intellix.yaml.client",
     "name": "YAML Language Support",
     "price": 0,
     "author": "Thraize",
@@ -5522,12 +5522,12 @@
     "min_version_code": 290,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.yaml.client"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.yaml.client"
   },
   {
     "id": "com.rjcamandona123.php_predict",
     "sku": "plugin_1499785505",
-    "icon": "https://acode.app/plugin-icon/com.rjcamandona123.php_predict",
+    "icon": "https://intellix.app/plugin-icon/com.rjcamandona123.php_predict",
     "name": "PHP Predict",
     "price": 0,
     "author": "RJ Soria",
@@ -5550,9 +5550,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.rjcamandona123.php_predict"
   },
   {
-    "id": "acode.console.cleaner",
+    "id": "intellix.console.cleaner",
     "sku": "plugin_1164778239",
-    "icon": "https://acode.app/plugin-icon/acode.console.cleaner",
+    "icon": "https://intellix.app/plugin-icon/intellix.console.cleaner",
     "name": "Console Cleaner",
     "price": 0,
     "author": "HanzCode",
@@ -5572,12 +5572,12 @@
     "min_version_code": 292,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.console.cleaner"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.console.cleaner"
   },
   {
-    "id": "acode.plugin.pixel_icons",
+    "id": "intellix.plugin.pixel_icons",
     "sku": "plugin_1491294726",
-    "icon": "https://acode.app/plugin-icon/acode.plugin.pixel_icons",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.pixel_icons",
     "name": "Pixel Icons",
     "price": 0,
     "author": "The-Nice-One",
@@ -5597,12 +5597,12 @@
     "min_version_code": 289,
     "package_updated_at": "2026-02-15 20:52:41",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.pixel_icons"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.pixel_icons"
   },
   {
     "id": "com.mrjeffagency.musicplayer",
     "sku": "plugin_1080850186",
-    "icon": "https://acode.app/plugin-icon/com.mrjeffagency.musicplayer",
+    "icon": "https://intellix.app/plugin-icon/com.mrjeffagency.musicplayer",
     "name": "Music Player",
     "price": 0,
     "author": "MrJeffAgency ",
@@ -5627,7 +5627,7 @@
   {
     "id": "mihirnull.org_node",
     "sku": "plugin_1385647953n",
-    "icon": "https://acode.app/plugin-icon/mihirnull.org_node",
+    "icon": "https://intellix.app/plugin-icon/mihirnull.org_node",
     "name": "Org-node: Org mode notes & backlinks",
     "price": 0,
     "author": "Mihir Talati",
@@ -5637,7 +5637,7 @@
     "license": "GPL-3.0-or-later",
     "votes_up": 0,
     "downloads": 229,
-    "repository": "https://github.com/Mihir-Null/acode-org-node",
+    "repository": "https://github.com/Mihir-Null/intellix-org-node",
     "votes_down": 0,
     "updated_at": "2026-11-28 23:00:03",
     "created_at": "2026-10-30 05:29:41",
@@ -5650,9 +5650,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/mihirnull.org_node"
   },
   {
-    "id": "acode.ruby.client",
+    "id": "intellix.ruby.client",
     "sku": "plugin_2007212607",
-    "icon": "https://acode.app/plugin-icon/acode.ruby.client",
+    "icon": "https://intellix.app/plugin-icon/intellix.ruby.client",
     "name": "Ruby Language Support",
     "price": 0,
     "author": "Thraize",
@@ -5672,12 +5672,12 @@
     "min_version_code": 290,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.ruby.client"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.ruby.client"
   },
   {
-    "id": "com.acode.svelteformatter",
+    "id": "com.intellix.svelteformatter",
     "sku": "plugin_400102366n",
-    "icon": "https://acode.app/plugin-icon/com.acode.svelteformatter",
+    "icon": "https://intellix.app/plugin-icon/com.intellix.svelteformatter",
     "name": "Svelte Formatter Offline",
     "price": 0,
     "author": "Dibbo",
@@ -5697,12 +5697,12 @@
     "min_version_code": 290,
     "package_updated_at": "2026-03-31 10:00:09",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.acode.svelteformatter"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.intellix.svelteformatter"
   },
   {
-    "id": "acode.theme.verdant",
+    "id": "intellix.theme.verdant",
     "sku": "plugin_1165257185",
-    "icon": "https://acode.app/plugin-icon/acode.theme.verdant",
+    "icon": "https://intellix.app/plugin-icon/intellix.theme.verdant",
     "name": "Verdant Theme",
     "price": 0,
     "author": "Sanjeet Kumar",
@@ -5722,12 +5722,12 @@
     "min_version_code": 972,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.theme.verdant"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.theme.verdant"
   },
   {
-    "id": "acode.devx.theme.rosepine",
+    "id": "intellix.devx.theme.rosepine",
     "sku": "plugin_2077862895",
-    "icon": "https://acode.app/plugin-icon/acode.devx.theme.rosepine",
+    "icon": "https://intellix.app/plugin-icon/intellix.devx.theme.rosepine",
     "name": "Rose Pine Theme",
     "price": 0,
     "author": "Sanjeet Kumar",
@@ -5747,12 +5747,12 @@
     "min_version_code": 972,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.devx.theme.rosepine"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.devx.theme.rosepine"
   },
   {
-    "id": "ajr.datapack_icons.acode",
+    "id": "ajr.datapack_icons.intellix",
     "sku": "plugin_1713100829n",
-    "icon": "https://acode.app/plugin-icon/ajr.datapack_icons.acode",
+    "icon": "https://intellix.app/plugin-icon/ajr.datapack_icons.intellix",
     "name": "Datapack Icons",
     "price": 0,
     "author": "ajr_uribe",
@@ -5762,7 +5762,7 @@
     "license": "MIT",
     "votes_up": 0,
     "downloads": 333,
-    "repository": "https://github.com/ajr-uribe/datapack-icons-acode",
+    "repository": "https://github.com/ajr-uribe/datapack-icons-intellix",
     "votes_down": 0,
     "updated_at": "2026-11-28 23:00:03",
     "created_at": "2026-10-03 22:01:44",
@@ -5772,12 +5772,12 @@
     "min_version_code": 1012,
     "package_updated_at": "2026-10-08 18:16:51",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/ajr.datapack_icons.acode"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/ajr.datapack_icons.intellix"
   },
   {
     "id": "com.custom.bundleworkspace",
     "sku": "plugin_1568373987",
-    "icon": "https://acode.app/plugin-icon/com.custom.bundleworkspace",
+    "icon": "https://intellix.app/plugin-icon/com.custom.bundleworkspace",
     "name": "Bundle Workspace",
     "price": 0,
     "author": "extioStorm",
@@ -5800,9 +5800,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.custom.bundleworkspace"
   },
   {
-    "id": "acode.plugin.packagemanager",
+    "id": "intellix.plugin.packagemanager",
     "sku": "plugin_446346078n",
-    "icon": "https://acode.app/plugin-icon/acode.plugin.packagemanager",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.packagemanager",
     "name": "Package Manager",
     "price": 0,
     "author": "mdarakib25",
@@ -5822,12 +5822,12 @@
     "min_version_code": 290,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.packagemanager"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.packagemanager"
   },
   {
     "id": "rk.adoc",
     "sku": "plugin_1204995020",
-    "icon": "https://acode.app/plugin-icon/rk.adoc",
+    "icon": "https://intellix.app/plugin-icon/rk.adoc",
     "name": "AsciiDoc Viewer",
     "price": 0,
     "author": "Rohit",
@@ -5850,9 +5850,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/rk.adoc"
   },
   {
-    "id": "com.repechul.acode.keyboard.disabler.plugin",
+    "id": "com.repechul.intellix.keyboard.disabler.plugin",
     "sku": "plugin_1916666317",
-    "icon": "https://acode.app/plugin-icon/com.repechul.acode.keyboard.disabler.plugin",
+    "icon": "https://intellix.app/plugin-icon/com.repechul.intellix.keyboard.disabler.plugin",
     "name": "Keyboard Disabler",
     "price": 0,
     "author": "Repechul",
@@ -5872,12 +5872,12 @@
     "min_version_code": 290,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.repechul.acode.keyboard.disabler.plugin"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.repechul.intellix.keyboard.disabler.plugin"
   },
   {
-    "id": "acode.todo.highlighter",
+    "id": "intellix.todo.highlighter",
     "sku": "plugin_1903167193",
-    "icon": "https://acode.app/plugin-icon/acode.todo.highlighter",
+    "icon": "https://intellix.app/plugin-icon/intellix.todo.highlighter",
     "name": "TODO Highlighter",
     "price": 0,
     "author": "Thraize",
@@ -5897,12 +5897,12 @@
     "min_version_code": 290,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.todo.highlighter"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.todo.highlighter"
   },
   {
-    "id": "acode.plugin.cdn.manager",
+    "id": "intellix.plugin.cdn.manager",
     "sku": "plugin_543125713",
-    "icon": "https://acode.app/plugin-icon/acode.plugin.cdn.manager",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.cdn.manager",
     "name": "CDN Manager Pro",
     "price": 0,
     "author": "Badhon Biswas",
@@ -5922,22 +5922,22 @@
     "min_version_code": 290,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.cdn.manager"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.cdn.manager"
   },
   {
     "id": "blade.formatter.zafar",
     "sku": "plugin_14643862",
-    "icon": "https://acode.app/plugin-icon/blade.formatter.zafar",
+    "icon": "https://intellix.app/plugin-icon/blade.formatter.zafar",
     "name": "Blade Formatter",
     "price": 0,
     "author": "ZafarRY",
     "user_id": 298,
     "version": "1.0.0",
-    "keywords": "[\"blade\",\"formatter\",\"acode\"]",
+    "keywords": "[\"blade\",\"formatter\",\"intellix\"]",
     "license": "MIT",
     "votes_up": 0,
     "downloads": 869,
-    "repository": "https://github.com/ZafarRY/blade-formatter-acode.git",
+    "repository": "https://github.com/ZafarRY/blade-formatter-intellix.git",
     "votes_down": 0,
     "updated_at": "2026-11-29 00:19:10",
     "created_at": "2026-06-11 10:45:53",
@@ -5952,7 +5952,7 @@
   {
     "id": "com.kaka.hsl_snippet_lgc",
     "sku": "plugin_1866256589n",
-    "icon": "https://acode.app/plugin-icon/com.kaka.hsl_snippet_lgc",
+    "icon": "https://intellix.app/plugin-icon/com.kaka.hsl_snippet_lgc",
     "name": "HSL Root Snippet (LEGACY)",
     "price": 0,
     "author": "KakaDev",
@@ -5977,7 +5977,7 @@
   {
     "id": "ssh.remote.fs",
     "sku": "plugin_1209449231",
-    "icon": "https://acode.app/plugin-icon/ssh.remote.fs",
+    "icon": "https://intellix.app/plugin-icon/ssh.remote.fs",
     "name": "SSH Remote FS",
     "price": 0,
     "author": "inayat rasool",
@@ -6000,9 +6000,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/ssh.remote.fs"
   },
   {
-    "id": "acode.plugin.clickrun",
+    "id": "intellix.plugin.clickrun",
     "sku": "plugin_1111272510",
-    "icon": "https://acode.app/plugin-icon/acode.plugin.clickrun",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.clickrun",
     "name": "Click Run",
     "price": 0,
     "author": "blanhhy",
@@ -6012,7 +6012,7 @@
     "license": "MIT",
     "votes_up": 0,
     "downloads": 853,
-    "repository": "https://github.com/blanhhy/acode-plugin-click-run",
+    "repository": "https://github.com/blanhhy/intellix-plugin-click-run",
     "votes_down": 0,
     "updated_at": "2026-11-29 01:02:21",
     "created_at": "2026-09-23 12:06:06",
@@ -6022,12 +6022,12 @@
     "min_version_code": 967,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.clickrun"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.clickrun"
   },
   {
     "id": "axpo.dev",
     "sku": "plugin_309384547n",
-    "icon": "https://acode.app/plugin-icon/axpo.dev",
+    "icon": "https://intellix.app/plugin-icon/axpo.dev",
     "name": "Axpo Dev",
     "price": 0,
     "author": "Goutam Kumar",
@@ -6050,9 +6050,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/axpo.dev"
   },
   {
-    "id": "acode.plugin.repechul.godot.editortheme",
+    "id": "intellix.plugin.repechul.godot.editortheme",
     "sku": "plugin_1987442336",
-    "icon": "https://acode.app/plugin-icon/acode.plugin.repechul.godot.editortheme",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.repechul.godot.editortheme",
     "name": "Godot - Editor Theme",
     "price": 0,
     "author": "Repechul",
@@ -6062,7 +6062,7 @@
     "license": "MIT",
     "votes_up": 0,
     "downloads": 783,
-    "repository": "https://github.com/Repechul/Godot---Editor-Theme-for-Acode",
+    "repository": "https://github.com/Repechul/Godot---Editor-Theme-for-Intellix",
     "votes_down": 0,
     "updated_at": "2026-11-28 23:00:02",
     "created_at": "2026-08-14 05:00:52",
@@ -6072,12 +6072,12 @@
     "min_version_code": 292,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.repechul.godot.editortheme"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.repechul.godot.editortheme"
   },
   {
-    "id": "acode.faah",
+    "id": "intellix.faah",
     "sku": "plugin_1240328770",
-    "icon": "https://acode.app/plugin-icon/acode.faah",
+    "icon": "https://intellix.app/plugin-icon/intellix.faah",
     "name": "Faah! on error",
     "price": 0,
     "author": "Goutam Kumar",
@@ -6097,12 +6097,12 @@
     "min_version_code": 290,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.faah"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.faah"
   },
   {
-    "id": "acode.plugin.smartprojectgenerator",
+    "id": "intellix.plugin.smartprojectgenerator",
     "sku": "plugin_936996024n",
-    "icon": "https://acode.app/plugin-icon/acode.plugin.smartprojectgenerator",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.smartprojectgenerator",
     "name": "Smart Project Generator",
     "price": 0,
     "author": "Nidhin Joshy",
@@ -6122,12 +6122,12 @@
     "min_version_code": -1,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.smartprojectgenerator"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.smartprojectgenerator"
   },
   {
-    "id": "acode.terraform.client",
+    "id": "intellix.terraform.client",
     "sku": "plugin_1183246267n",
-    "icon": "https://acode.app/plugin-icon/acode.terraform.client",
+    "icon": "https://intellix.app/plugin-icon/intellix.terraform.client",
     "name": "Terraform Language Support",
     "price": 0,
     "author": "Thraize",
@@ -6147,12 +6147,12 @@
     "min_version_code": 290,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.terraform.client"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.terraform.client"
   },
   {
-    "id": "acode.haskell.client",
+    "id": "intellix.haskell.client",
     "sku": "plugin_231225051n",
-    "icon": "https://acode.app/plugin-icon/acode.haskell.client",
+    "icon": "https://intellix.app/plugin-icon/intellix.haskell.client",
     "name": "Haskell Language Support",
     "price": 0,
     "author": "Thraize",
@@ -6172,12 +6172,12 @@
     "min_version_code": 290,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.haskell.client"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.haskell.client"
   },
   {
     "id": "com.mohamed.scientificcalculator",
     "sku": "plugin_548281035n",
-    "icon": "https://acode.app/plugin-icon/com.mohamed.scientificcalculator",
+    "icon": "https://intellix.app/plugin-icon/com.mohamed.scientificcalculator",
     "name": "Scientific Calculator",
     "price": 0,
     "author": "Mohamed Adel",
@@ -6200,9 +6200,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.mohamed.scientificcalculator"
   },
   {
-    "id": "acode.plugin.typst",
+    "id": "intellix.plugin.typst",
     "sku": "plugin_1280821295n",
-    "icon": "https://acode.app/plugin-icon/acode.plugin.typst",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.typst",
     "name": "Typst",
     "price": 0,
     "author": "Michael32034",
@@ -6212,7 +6212,7 @@
     "license": "MIT",
     "votes_up": 0,
     "downloads": 738,
-    "repository": "https://github.com/Acode-Foundation/acode-plugin.git",
+    "repository": "https://github.com/Intellix-Foundation/intellix-plugin.git",
     "votes_down": 0,
     "updated_at": "2026-11-28 15:39:57",
     "created_at": "2026-06-18 12:20:43",
@@ -6222,12 +6222,12 @@
     "min_version_code": 290,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.typst"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.typst"
   },
   {
-    "id": "acode.plugin.urus.foundation",
+    "id": "intellix.plugin.urus.foundation",
     "sku": "plugin_1785818645n",
-    "icon": "https://acode.app/plugin-icon/acode.plugin.urus.foundation",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.urus.foundation",
     "name": "URUS Language",
     "price": 0,
     "author": "Urus Foundation",
@@ -6247,12 +6247,12 @@
     "min_version_code": 290,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.urus.foundation"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.urus.foundation"
   },
   {
     "id": "terser",
     "sku": "plugin_877200225n",
-    "icon": "https://acode.app/plugin-icon/terser",
+    "icon": "https://intellix.app/plugin-icon/terser",
     "name": "Terser",
     "price": 0,
     "author": "Pulgasari",
@@ -6275,9 +6275,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/terser"
   },
   {
-    "id": "acode.theme.aurora",
+    "id": "intellix.theme.aurora",
     "sku": "plugin_836637509",
-    "icon": "https://acode.app/plugin-icon/acode.theme.aurora",
+    "icon": "https://intellix.app/plugin-icon/intellix.theme.aurora",
     "name": "Aurora Theme",
     "price": 0,
     "author": "Sanjeet Kumar",
@@ -6297,12 +6297,12 @@
     "min_version_code": 972,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.theme.aurora"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.theme.aurora"
   },
   {
-    "id": "acode.plugin.mini_leet",
+    "id": "intellix.plugin.mini_leet",
     "sku": "plugin_1435380235n",
-    "icon": "https://acode.app/plugin-icon/acode.plugin.mini_leet",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.mini_leet",
     "name": "Mini Leet",
     "price": 0,
     "author": "The-Nice-One",
@@ -6312,7 +6312,7 @@
     "license": "Apache-2.0",
     "votes_up": 0,
     "downloads": 689,
-    "repository": "https://github.com/The-Nice-One/acode-mini-leet.git",
+    "repository": "https://github.com/The-Nice-One/intellix-mini-leet.git",
     "votes_down": 0,
     "updated_at": "2026-11-28 23:00:01",
     "created_at": "2026-04-20 20:36:50",
@@ -6322,12 +6322,12 @@
     "min_version_code": 290,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.mini_leet"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.mini_leet"
   },
   {
     "id": "com.ashwinmathew.cppalpinekit",
     "sku": "plugin_837136569",
-    "icon": "https://acode.app/plugin-icon/com.ashwinmathew.cppalpinekit",
+    "icon": "https://intellix.app/plugin-icon/com.ashwinmathew.cppalpinekit",
     "name": "C/C++ DevKit",
     "price": 0,
     "author": "Ashwin Mathew",
@@ -6350,9 +6350,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.ashwinmathew.cppalpinekit"
   },
   {
-    "id": "acode.theme.glacier",
+    "id": "intellix.theme.glacier",
     "sku": "plugin_922285674",
-    "icon": "https://acode.app/plugin-icon/acode.theme.glacier",
+    "icon": "https://intellix.app/plugin-icon/intellix.theme.glacier",
     "name": "Glacier Theme",
     "price": 0,
     "author": "Sanjeet Kumar",
@@ -6372,12 +6372,12 @@
     "min_version_code": 972,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.theme.glacier"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.theme.glacier"
   },
   {
-    "id": "acode.elm.client",
+    "id": "intellix.elm.client",
     "sku": "plugin_1976608307",
-    "icon": "https://acode.app/plugin-icon/acode.elm.client",
+    "icon": "https://intellix.app/plugin-icon/intellix.elm.client",
     "name": "Elm Language Support",
     "price": 0,
     "author": "Thraize",
@@ -6397,12 +6397,12 @@
     "min_version_code": 290,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.elm.client"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.elm.client"
   },
   {
     "id": "com.ayush.devtoolkit",
     "sku": "plugin_1407814030n",
-    "icon": "https://acode.app/plugin-icon/com.ayush.devtoolkit",
+    "icon": "https://intellix.app/plugin-icon/com.ayush.devtoolkit",
     "name": "Dev Toolkit",
     "price": 0,
     "author": "Deleted User",
@@ -6425,9 +6425,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.ayush.devtoolkit"
   },
   {
-    "id": "acode.plugin.vitest_snippets",
+    "id": "intellix.plugin.vitest_snippets",
     "sku": "plugin_391947157",
-    "icon": "https://acode.app/plugin-icon/acode.plugin.vitest_snippets",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.vitest_snippets",
     "name": "Vitest Snippets",
     "price": 0,
     "author": "Er Rickow",
@@ -6447,12 +6447,12 @@
     "min_version_code": 1000,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.vitest_snippets"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.vitest_snippets"
   },
   {
     "id": "com.ayush.guidesstudio",
     "sku": "plugin_1963704010n",
-    "icon": "https://acode.app/plugin-icon/com.ayush.guidesstudio",
+    "icon": "https://intellix.app/plugin-icon/com.ayush.guidesstudio",
     "name": "Guides & Brackets Studio",
     "price": 0,
     "author": "Deleted User",
@@ -6477,7 +6477,7 @@
   {
     "id": "com.ayush.templatestudio",
     "sku": "plugin_712133575n",
-    "icon": "https://acode.app/plugin-icon/com.ayush.templatestudio",
+    "icon": "https://intellix.app/plugin-icon/com.ayush.templatestudio",
     "name": "Template Studio",
     "price": 0,
     "author": "Deleted User",
@@ -6502,7 +6502,7 @@
   {
     "id": "mrjeffagency.templates",
     "sku": "plugin_1401838320",
-    "icon": "https://acode.app/plugin-icon/mrjeffagency.templates",
+    "icon": "https://intellix.app/plugin-icon/mrjeffagency.templates",
     "name": "Templates",
     "price": 0,
     "author": "MrJeffAgency ",
@@ -6525,19 +6525,19 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/mrjeffagency.templates"
   },
   {
-    "id": "com.rsj_ronilson.acode.log.ninja",
+    "id": "com.rsj_ronilson.intellix.log.ninja",
     "sku": "plugin_839508429n",
-    "icon": "https://acode.app/plugin-icon/com.rsj_ronilson.acode.log.ninja",
+    "icon": "https://intellix.app/plugin-icon/com.rsj_ronilson.intellix.log.ninja",
     "name": "Intellix Log Ninja",
     "price": 0,
     "author": "RsjRoni",
     "user_id": 606,
     "version": "1.0.0",
-    "keywords": "[\"acode ninja\",\"acode log ninja\",\"console\",\" ninja\",\"log\"]",
+    "keywords": "[\"intellix ninja\",\"intellix log ninja\",\"console\",\" ninja\",\"log\"]",
     "license": "MIT",
     "votes_up": 0,
     "downloads": 348,
-    "repository": "https://github.com/ronilson-users/acode-ninja-ts-cm6",
+    "repository": "https://github.com/ronilson-users/intellix-ninja-ts-cm6",
     "votes_down": 0,
     "updated_at": "2026-11-29 02:08:25",
     "created_at": "2026-10-04 03:42:41",
@@ -6547,12 +6547,12 @@
     "min_version_code": 850,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.rsj_ronilson.acode.log.ninja"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.rsj_ronilson.intellix.log.ninja"
   },
   {
     "id": "mrjeffagency.sshsftp",
     "sku": "plugin_1856595854",
-    "icon": "https://acode.app/plugin-icon/mrjeffagency.sshsftp",
+    "icon": "https://intellix.app/plugin-icon/mrjeffagency.sshsftp",
     "name": "SSH & SFTP Client",
     "price": 0,
     "author": "MrJeffAgency ",
@@ -6577,7 +6577,7 @@
   {
     "id": "com.byteforge88.cherryblossom.theme",
     "sku": "plugin_603004937",
-    "icon": "https://acode.app/plugin-icon/com.byteforge88.cherryblossom.theme",
+    "icon": "https://intellix.app/plugin-icon/com.byteforge88.cherryblossom.theme",
     "name": "CherryBlossom",
     "price": 0,
     "author": "Alex",
@@ -6602,13 +6602,13 @@
   {
     "id": "rsjronilson.task.manager2",
     "sku": "plugin_603459993n",
-    "icon": "https://acode.app/plugin-icon/rsjronilson.task.manager2",
+    "icon": "https://intellix.app/plugin-icon/rsjronilson.task.manager2",
     "name": "Task Manager Intellix",
     "price": 0,
     "author": "RsjRoni",
     "user_id": 606,
     "version": "1.1.0",
-    "keywords": "[\"tasks\",\"manager\",\"acode\"]",
+    "keywords": "[\"tasks\",\"manager\",\"intellix\"]",
     "license": "MIT",
     "votes_up": 0,
     "downloads": 323,
@@ -6627,7 +6627,7 @@
   {
     "id": "mrjeffagency2.opencode",
     "sku": "plugin_886304152",
-    "icon": "https://acode.app/plugin-icon/mrjeffagency2.opencode",
+    "icon": "https://intellix.app/plugin-icon/mrjeffagency2.opencode",
     "name": "OpenCode AI",
     "price": 0,
     "author": "MrJeffAgency ",
@@ -6650,9 +6650,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/mrjeffagency2.opencode"
   },
   {
-    "id": "com.krishna8564.acode.projectdoctor",
+    "id": "com.krishna8564.intellix.projectdoctor",
     "sku": "plugin_1779612510n",
-    "icon": "https://acode.app/plugin-icon/com.krishna8564.acode.projectdoctor",
+    "icon": "https://intellix.app/plugin-icon/com.krishna8564.intellix.projectdoctor",
     "name": "Intellix Project Doctor",
     "price": 0,
     "author": "krishna8564",
@@ -6672,12 +6672,12 @@
     "min_version_code": 290,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.krishna8564.acode.projectdoctor"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.krishna8564.intellix.projectdoctor"
   },
   {
-    "id": "acode.backdrop",
+    "id": "intellix.backdrop",
     "sku": "plugin_724997002n",
-    "icon": "https://acode.app/plugin-icon/acode.backdrop",
+    "icon": "https://intellix.app/plugin-icon/intellix.backdrop",
     "name": "Backdrop",
     "price": 0,
     "author": "Sanjeet Kumar",
@@ -6697,12 +6697,12 @@
     "min_version_code": 972,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.backdrop"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.backdrop"
   },
   {
-    "id": "com.ayze.acode_terminal_studio",
+    "id": "com.ayze.intellix_terminal_studio",
     "sku": "plugin_1501934282",
-    "icon": "https://acode.app/plugin-icon/com.ayze.acode_terminal_studio",
+    "icon": "https://intellix.app/plugin-icon/com.ayze.intellix_terminal_studio",
     "name": "Intellix Terminal Studio",
     "price": 0,
     "author": "Enigma",
@@ -6722,12 +6722,12 @@
     "min_version_code": 963,
     "package_updated_at": "2026-11-28 13:15:45",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.ayze.acode_terminal_studio"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.ayze.intellix_terminal_studio"
   },
   {
     "id": "mrjeffagency.phpworkstation",
     "sku": "plugin_1252207412",
-    "icon": "https://acode.app/plugin-icon/mrjeffagency.phpworkstation",
+    "icon": "https://intellix.app/plugin-icon/mrjeffagency.phpworkstation",
     "name": "PHP Workstation",
     "price": 0,
     "author": "MrJeffAgency ",
@@ -6752,7 +6752,7 @@
   {
     "id": "aiagent.a3.free",
     "sku": "plugin_477584855",
-    "icon": "https://acode.app/plugin-icon/aiagent.a3.free",
+    "icon": "https://intellix.app/plugin-icon/aiagent.a3.free",
     "name": "Intellix Ai Agent (A3)",
     "price": 0,
     "author": "mdarakib25",
@@ -6777,7 +6777,7 @@
   {
     "id": "soteenstudio.plugin.lightvm",
     "sku": "plugin_636013516n",
-    "icon": "https://acode.app/plugin-icon/soteenstudio.plugin.lightvm",
+    "icon": "https://intellix.app/plugin-icon/soteenstudio.plugin.lightvm",
     "name": "LightVM Language",
     "price": 0,
     "author": "claycuy",
@@ -6787,7 +6787,7 @@
     "license": "Apache-2.0",
     "votes_up": 0,
     "downloads": 333,
-    "repository": "https://github.com/soteenstudio/lightvm-language-acode.git",
+    "repository": "https://github.com/soteenstudio/lightvm-language-intellix.git",
     "votes_down": 0,
     "updated_at": "2026-11-28 21:09:19",
     "created_at": "2026-09-09 12:59:20",
@@ -6802,7 +6802,7 @@
   {
     "id": "com.ayush.saffronnight",
     "sku": "plugin_83182050n",
-    "icon": "https://acode.app/plugin-icon/com.ayush.saffronnight",
+    "icon": "https://intellix.app/plugin-icon/com.ayush.saffronnight",
     "name": "Saffron Night",
     "price": 0,
     "author": "Deleted User",
@@ -6827,7 +6827,7 @@
   {
     "id": "mrjeffagency.sideterminal",
     "sku": "plugin_385195588n",
-    "icon": "https://acode.app/plugin-icon/mrjeffagency.sideterminal",
+    "icon": "https://intellix.app/plugin-icon/mrjeffagency.sideterminal",
     "name": "Side Terminal",
     "price": 0,
     "author": "MrJeffAgency ",
@@ -6852,7 +6852,7 @@
   {
     "id": "com.witai.coder",
     "sku": "plugin_1726934060n",
-    "icon": "https://acode.app/plugin-icon/com.witai.coder",
+    "icon": "https://intellix.app/plugin-icon/com.witai.coder",
     "name": "WIT AI",
     "price": 0,
     "author": "Wisdom In Tech",
@@ -6875,9 +6875,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.witai.coder"
   },
   {
-    "id": "com.acode.shimeji_ee",
+    "id": "com.intellix.shimeji_ee",
     "sku": "plugin_632431935n",
-    "icon": "https://acode.app/plugin-icon/com.acode.shimeji_ee",
+    "icon": "https://intellix.app/plugin-icon/com.intellix.shimeji_ee",
     "name": "Shimeji",
     "price": 0,
     "author": "Er Rickow",
@@ -6897,12 +6897,12 @@
     "min_version_code": 292,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.acode.shimeji_ee"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.intellix.shimeji_ee"
   },
   {
     "id": "cm.rsj_ronillson.cssintellisense",
     "sku": "plugin_1144239024",
-    "icon": "https://acode.app/plugin-icon/cm.rsj_ronillson.cssintellisense",
+    "icon": "https://intellix.app/plugin-icon/cm.rsj_ronillson.cssintellisense",
     "name": "Css Intellisense",
     "price": 0,
     "author": "RsjRoni",
@@ -6925,9 +6925,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/cm.rsj_ronillson.cssintellisense"
   },
   {
-    "id": "acode.theme.cinder",
+    "id": "intellix.theme.cinder",
     "sku": "plugin_882683438",
-    "icon": "https://acode.app/plugin-icon/acode.theme.cinder",
+    "icon": "https://intellix.app/plugin-icon/intellix.theme.cinder",
     "name": "Cinder Theme",
     "price": 0,
     "author": "Sanjeet Kumar",
@@ -6947,12 +6947,12 @@
     "min_version_code": 972,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.theme.cinder"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.theme.cinder"
   },
   {
     "id": "com.custom.arepomixgui",
     "sku": "plugin_1306374910n",
-    "icon": "https://acode.app/plugin-icon/com.custom.arepomixgui",
+    "icon": "https://intellix.app/plugin-icon/com.custom.arepomixgui",
     "name": "ARepomixGUI",
     "price": 0,
     "author": "extioStorm",
@@ -6977,7 +6977,7 @@
   {
     "id": "mrjeffagency.notes",
     "sku": "plugin_391620104n",
-    "icon": "https://acode.app/plugin-icon/mrjeffagency.notes",
+    "icon": "https://intellix.app/plugin-icon/mrjeffagency.notes",
     "name": "Notes",
     "price": 0,
     "author": "MrJeffAgency ",
@@ -7000,15 +7000,15 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/mrjeffagency.notes"
   },
   {
-    "id": "com.rsj_codesnap.acode.ts",
+    "id": "com.rsj_codesnap.intellix.ts",
     "sku": "plugin_400650835",
-    "icon": "https://acode.app/plugin-icon/com.rsj_codesnap.acode.ts",
+    "icon": "https://intellix.app/plugin-icon/com.rsj_codesnap.intellix.ts",
     "name": "CodeSnap Intellix",
     "price": 0,
     "author": "RsjRoni",
     "user_id": 606,
     "version": "1.0.0",
-    "keywords": "[\"snap\",\"screenshot\",\"acode\",\"codesnap\"]",
+    "keywords": "[\"snap\",\"screenshot\",\"intellix\",\"codesnap\"]",
     "license": "MIT",
     "votes_up": 0,
     "downloads": 168,
@@ -7022,22 +7022,22 @@
     "min_version_code": 1000,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.rsj_codesnap.acode.ts"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.rsj_codesnap.intellix.ts"
   },
   {
-    "id": "myzert.acode.discord.rpc",
+    "id": "myzert.intellix.discord.rpc",
     "sku": "plugin_1846535598",
-    "icon": "https://acode.app/plugin-icon/myzert.acode.discord.rpc",
+    "icon": "https://intellix.app/plugin-icon/myzert.intellix.discord.rpc",
     "name": "Discord Rich Presence for Intellix",
     "price": 0,
     "author": "MyZert",
     "user_id": 147542,
     "version": "1.2.1",
-    "keywords": "[\"discord\",\"discord-rpc\",\"rich-presence\",\"acode\",\"acode-plugin\",\"android\",\"developer-tools\",\"javascript\"]",
+    "keywords": "[\"discord\",\"discord-rpc\",\"rich-presence\",\"intellix\",\"intellix-plugin\",\"android\",\"developer-tools\",\"javascript\"]",
     "license": "MIT",
     "votes_up": 0,
     "downloads": 162,
-    "repository": "https://github.com/myzert/acode-discord-rpc",
+    "repository": "https://github.com/myzert/intellix-discord-rpc",
     "votes_down": 0,
     "updated_at": "2026-11-28 23:00:02",
     "created_at": "2026-11-16 07:44:07",
@@ -7047,12 +7047,12 @@
     "min_version_code": -1,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/myzert.acode.discord.rpc"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/myzert.intellix.discord.rpc"
   },
   {
     "id": "dev.heyitsaadin.messages",
     "sku": "plugin_1404999798",
-    "icon": "https://acode.app/plugin-icon/dev.heyitsaadin.messages",
+    "icon": "https://intellix.app/plugin-icon/dev.heyitsaadin.messages",
     "name": "Intellix Messages",
     "price": 0,
     "author": "Aadin Kc",
@@ -7077,13 +7077,13 @@
   {
     "id": "zafar.pawno.compiler",
     "sku": "plugin_159607580n",
-    "icon": "https://acode.app/plugin-icon/zafar.pawno.compiler",
+    "icon": "https://intellix.app/plugin-icon/zafar.pawno.compiler",
     "name": "Pawno Compiler",
     "price": 0,
     "author": "ZafarRY",
     "user_id": 298,
     "version": "1.1.1",
-    "keywords": "[\"pawn\",\"pawno\",\"samp\",\"sa-mp\",\"open.mp\",\"pawncc\",\"amx\",\"compiler\",\"acode\"]",
+    "keywords": "[\"pawn\",\"pawno\",\"samp\",\"sa-mp\",\"open.mp\",\"pawncc\",\"amx\",\"compiler\",\"intellix\"]",
     "license": "Proprietary",
     "votes_up": 0,
     "downloads": 136,
@@ -7102,7 +7102,7 @@
   {
     "id": "com.arpan.quickview",
     "sku": "plugin_1236889853n",
-    "icon": "https://acode.app/plugin-icon/com.arpan.quickview",
+    "icon": "https://intellix.app/plugin-icon/com.arpan.quickview",
     "name": "QuickView",
     "price": 0,
     "author": "Arpan Das",
@@ -7127,7 +7127,7 @@
   {
     "id": "com.rextonite.hexcode",
     "sku": "plugin_1778007993",
-    "icon": "https://acode.app/plugin-icon/com.rextonite.hexcode",
+    "icon": "https://intellix.app/plugin-icon/com.rextonite.hexcode",
     "name": "Hexcode",
     "price": 0,
     "author": "Rex",
@@ -7152,7 +7152,7 @@
   {
     "id": "mrcoding2012.fileviewerpro",
     "sku": "plugin_491228703",
-    "icon": "https://acode.app/plugin-icon/mrcoding2012.fileviewerpro",
+    "icon": "https://intellix.app/plugin-icon/mrcoding2012.fileviewerpro",
     "name": "File Viewer Pro",
     "price": 0,
     "author": "Mohamed Adel",
@@ -7177,7 +7177,7 @@
   {
     "id": "dev.klax.math",
     "sku": "plugin_1631064901",
-    "icon": "https://acode.app/plugin-icon/dev.klax.math",
+    "icon": "https://intellix.app/plugin-icon/dev.klax.math",
     "name": "Klax Math",
     "price": 0,
     "author": "Natlep(kurodaki-dev)",
@@ -7202,7 +7202,7 @@
   {
     "id": "com.atom.onethemes",
     "sku": "plugin_247057760",
-    "icon": "https://acode.app/plugin-icon/com.atom.onethemes",
+    "icon": "https://intellix.app/plugin-icon/com.atom.onethemes",
     "name": "Atom One Themes",
     "price": 0,
     "author": "Er Rickow",
@@ -7227,7 +7227,7 @@
   {
     "id": "mrcoding2012.regexpro",
     "sku": "plugin_2097158074n",
-    "icon": "https://acode.app/plugin-icon/mrcoding2012.regexpro",
+    "icon": "https://intellix.app/plugin-icon/mrcoding2012.regexpro",
     "name": "Regex Pro",
     "price": 0,
     "author": "Mohamed Adel",
@@ -7252,7 +7252,7 @@
   {
     "id": "pdfviewer.pinchzoom",
     "sku": "plugin_703264861n",
-    "icon": "https://acode.app/plugin-icon/pdfviewer.pinchzoom",
+    "icon": "https://intellix.app/plugin-icon/pdfviewer.pinchzoom",
     "name": "PDF Viewer (Pinch Zoom)",
     "price": 0,
     "author": "Junjie Zhao",
@@ -7275,9 +7275,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/pdfviewer.pinchzoom"
   },
   {
-    "id": "acode.plugin.shadcn_ui_snippets",
+    "id": "intellix.plugin.shadcn_ui_snippets",
     "sku": "plugin_1465701344n",
-    "icon": "https://acode.app/plugin-icon/acode.plugin.shadcn_ui_snippets",
+    "icon": "https://intellix.app/plugin-icon/intellix.plugin.shadcn_ui_snippets",
     "name": "shadcn/ui Snippets",
     "price": 0,
     "author": "Angelo Yana",
@@ -7297,12 +7297,12 @@
     "min_version_code": 290,
     "package_updated_at": "2026-11-28 13:02:18",
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.shadcn_ui_snippets"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.shadcn_ui_snippets"
   },
   {
     "id": "mrjeffagency.aiagentpro",
     "sku": "plugin_2013620007n",
-    "icon": "https://acode.app/plugin-icon/mrjeffagency.aiagentpro",
+    "icon": "https://intellix.app/plugin-icon/mrjeffagency.aiagentpro",
     "name": "AI Agent",
     "price": 0,
     "author": "MrJeffAgency ",
@@ -7325,9 +7325,9 @@
     "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/mrjeffagency.aiagentpro"
   },
   {
-    "id": "acode.markdown.allinone",
+    "id": "intellix.markdown.allinone",
     "sku": "plugin_2053806049n",
-    "icon": "https://acode.app/plugin-icon/acode.markdown.allinone",
+    "icon": "https://intellix.app/plugin-icon/intellix.markdown.allinone",
     "name": "Markdown All in One",
     "price": 0,
     "author": "Er Rickow",
@@ -7337,7 +7337,7 @@
     "license": "MIT",
     "votes_up": 0,
     "downloads": 29,
-    "repository": "https://github.com/Chakszzz/acode-markdown-all-in-one",
+    "repository": "https://github.com/Chakszzz/intellix-markdown-all-in-one",
     "votes_down": 0,
     "updated_at": "2026-11-29 00:13:27",
     "created_at": "2026-11-26 12:53:03",
@@ -7347,12 +7347,12 @@
     "min_version_code": 1008,
     "package_updated_at": null,
     "owned": true,
-    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.markdown.allinone"
+    "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.markdown.allinone"
   },
   {
     "id": "mrcoding2012.devtoolboxlite",
     "sku": "plugin_1903847532",
-    "icon": "https://acode.app/plugin-icon/mrcoding2012.devtoolboxlite",
+    "icon": "https://intellix.app/plugin-icon/mrcoding2012.devtoolboxlite",
     "name": "Dev Toolbox Lite",
     "price": 0,
     "author": "Mohamed Adel",
@@ -7377,7 +7377,7 @@
   {
     "id": "dev.figsh.fscss",
     "sku": "plugin_827283688",
-    "icon": "https://acode.app/plugin-icon/dev.figsh.fscss",
+    "icon": "https://intellix.app/plugin-icon/dev.figsh.fscss",
     "name": "FSCSS Support",
     "price": 0,
     "author": "Figsh",
@@ -7387,7 +7387,7 @@
     "license": "MIT",
     "votes_up": 0,
     "downloads": 19,
-    "repository": "https://github.com/Figsh/fscss-acode-plugin",
+    "repository": "https://github.com/Figsh/fscss-intellix-plugin",
     "votes_down": 0,
     "updated_at": "2026-11-29 00:54:40",
     "created_at": "2026-11-26 18:06:24",
@@ -7402,7 +7402,7 @@
   {
     "id": "mrcoding2012.devtoolboxpro",
     "sku": "plugin_215676113n",
-    "icon": "https://acode.app/plugin-icon/mrcoding2012.devtoolboxpro",
+    "icon": "https://intellix.app/plugin-icon/mrcoding2012.devtoolboxpro",
     "name": "Dev Toolbox Pro",
     "price": 0,
     "author": "Mohamed Adel",

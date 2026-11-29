@@ -1,7 +1,7 @@
 {
-  "id": "acode.plugin.smali",
+  "id": "intellix.plugin.smali",
   "sku": "plugin_1282116951n",
-  "icon": "https://acode.app/plugin-icon/acode.plugin.smali",
+  "icon": "https://intellix.app/plugin-icon/intellix.plugin.smali",
   "name": "Smali",
   "price": 0,
   "author": "Ajit Kumar",
@@ -21,5 +21,5 @@
   "min_version_code": 292,
   "package_updated_at": "2026-09-01 14:06:01",
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.smali"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.smali"
 }

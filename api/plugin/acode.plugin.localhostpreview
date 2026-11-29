@@ -1,7 +1,7 @@
 {
-  "id": "acode.plugin.localhostpreview",
+  "id": "intellix.plugin.localhostpreview",
   "sku": "plugin_1582250512",
-  "icon": "https://acode.app/plugin-icon/acode.plugin.localhostpreview",
+  "icon": "https://intellix.app/plugin-icon/intellix.plugin.localhostpreview",
   "name": "Localhost previewer",
   "price": 0,
   "author": "Priyansh Singh Bisht",
@@ -21,5 +21,5 @@
   "min_version_code": 290,
   "package_updated_at": null,
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.localhostpreview"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.localhostpreview"
 }

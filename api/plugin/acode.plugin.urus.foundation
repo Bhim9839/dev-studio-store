@@ -1,7 +1,7 @@
 {
-  "id": "acode.plugin.urus.foundation",
+  "id": "intellix.plugin.urus.foundation",
   "sku": "plugin_1785818645n",
-  "icon": "https://acode.app/plugin-icon/acode.plugin.urus.foundation",
+  "icon": "https://intellix.app/plugin-icon/intellix.plugin.urus.foundation",
   "name": "URUS Language",
   "price": 0,
   "author": "Urus Foundation",
@@ -21,5 +21,5 @@
   "min_version_code": 290,
   "package_updated_at": null,
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.urus.foundation"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.urus.foundation"
 }

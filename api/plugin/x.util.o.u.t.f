@@ -1,7 +1,7 @@
 {
   "id": "x.util.o.u.t.f",
   "sku": "plugin_1705085438",
-  "icon": "https://acode.app/plugin-icon/x.util.o.u.t.f",
+  "icon": "https://intellix.app/plugin-icon/x.util.o.u.t.f",
   "name": "Open Untitled File",
   "price": 0,
   "author": "Overskul",
@@ -11,7 +11,7 @@
   "license": "MIT",
   "votes_up": 1,
   "downloads": 3067,
-  "repository": "https://github.com/overskul/acode-open-untitled-file",
+  "repository": "https://github.com/overskul/intellix-open-untitled-file",
   "votes_down": 0,
   "updated_at": "2026-11-29 00:01:44",
   "created_at": "2025-06-06 16:03:52",

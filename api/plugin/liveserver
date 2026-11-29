@@ -1,7 +1,7 @@
 {
   "id": "liveserver",
   "sku": "plugin_1773109039",
-  "icon": "https://acode.app/plugin-icon/liveserver",
+  "icon": "https://intellix.app/plugin-icon/liveserver",
   "name": "Live Server",
   "price": 0,
   "author": "HACKESOFICE",
@@ -11,7 +11,7 @@
   "license": "Unknown",
   "votes_up": 3,
   "downloads": 65533,
-  "repository": "https://github.com/hackesofice/Acode-live-server.git",
+  "repository": "https://github.com/hackesofice/Intellix-live-server.git",
   "votes_down": 0,
   "updated_at": "2026-11-29 02:11:54",
   "created_at": "2025-04-07 05:31:47",

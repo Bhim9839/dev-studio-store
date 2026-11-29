@@ -1,7 +1,7 @@
 {
-  "id": "com.acode.postgresql",
+  "id": "com.intellix.postgresql",
   "sku": "plugin_1874798527n",
-  "icon": "https://acode.app/plugin-icon/com.acode.postgresql",
+  "icon": "https://intellix.app/plugin-icon/com.intellix.postgresql",
   "name": "Postgresql",
   "price": 0,
   "author": "Sanjeet Kumar",
@@ -21,5 +21,5 @@
   "min_version_code": 972,
   "package_updated_at": null,
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.acode.postgresql"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.intellix.postgresql"
 }

@@ -1,7 +1,7 @@
 {
-  "id": "acode.plugin.anote",
+  "id": "intellix.plugin.anote",
   "sku": "plugin_1298696840n",
-  "icon": "https://acode.app/plugin-icon/acode.plugin.anote",
+  "icon": "https://intellix.app/plugin-icon/intellix.plugin.anote",
   "name": "Anote",
   "price": 0,
   "author": "Dev. Sourav",
@@ -21,5 +21,5 @@
   "min_version_code": 290,
   "package_updated_at": null,
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.anote"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.anote"
 }

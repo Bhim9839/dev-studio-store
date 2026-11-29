@@ -1,7 +1,7 @@
 {
-  "id": "acode.plugin.pixel_icons",
+  "id": "intellix.plugin.pixel_icons",
   "sku": "plugin_1491294726",
-  "icon": "https://acode.app/plugin-icon/acode.plugin.pixel_icons",
+  "icon": "https://intellix.app/plugin-icon/intellix.plugin.pixel_icons",
   "name": "Pixel Icons",
   "price": 0,
   "author": "The-Nice-One",
@@ -21,5 +21,5 @@
   "min_version_code": 289,
   "package_updated_at": "2026-02-15 20:52:41",
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.pixel_icons"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.pixel_icons"
 }

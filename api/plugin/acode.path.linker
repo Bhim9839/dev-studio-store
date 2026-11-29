@@ -1,7 +1,7 @@
 {
-  "id": "acode.path.linker",
+  "id": "intellix.path.linker",
   "sku": "plugin_835916816n",
-  "icon": "https://acode.app/plugin-icon/acode.path.linker",
+  "icon": "https://intellix.app/plugin-icon/intellix.path.linker",
   "name": "Path Linker",
   "price": 0,
   "author": "Raunak Raj",
@@ -21,5 +21,5 @@
   "min_version_code": -1,
   "package_updated_at": null,
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.path.linker"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.path.linker"
 }

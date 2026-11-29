@@ -1,7 +1,7 @@
 {
   "id": "x.always.welcome.page",
   "sku": "plugin_452989092",
-  "icon": "https://acode.app/plugin-icon/x.always.welcome.page",
+  "icon": "https://intellix.app/plugin-icon/x.always.welcome.page",
   "name": "Always Welcome Page",
   "price": 0,
   "author": "Overskul",
@@ -11,7 +11,7 @@
   "license": "MIT",
   "votes_up": 0,
   "downloads": 1095,
-  "repository": "https://github.com/overskul/acode-always-welcome-page",
+  "repository": "https://github.com/overskul/intellix-always-welcome-page",
   "votes_down": 0,
   "updated_at": "2026-11-28 20:07:19",
   "created_at": "2026-03-13 12:51:38",

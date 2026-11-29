@@ -1,13 +1,13 @@
 {
-  "id": "com.rsj_codesnap.acode.ts",
+  "id": "com.rsj_codesnap.intellix.ts",
   "sku": "plugin_400650835",
-  "icon": "https://acode.app/plugin-icon/com.rsj_codesnap.acode.ts",
+  "icon": "https://intellix.app/plugin-icon/com.rsj_codesnap.intellix.ts",
   "name": "CodeSnap Intellix",
   "price": 0,
   "author": "RsjRoni",
   "user_id": 606,
   "version": "1.0.0",
-  "keywords": "[\"snap\",\"screenshot\",\"acode\",\"codesnap\"]",
+  "keywords": "[\"snap\",\"screenshot\",\"intellix\",\"codesnap\"]",
   "license": "MIT",
   "votes_up": 0,
   "downloads": 168,
@@ -21,5 +21,5 @@
   "min_version_code": 1000,
   "package_updated_at": null,
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.rsj_codesnap.acode.ts"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.rsj_codesnap.intellix.ts"
 }

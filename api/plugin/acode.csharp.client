@@ -1,7 +1,7 @@
 {
-  "id": "acode.csharp.client",
+  "id": "intellix.csharp.client",
   "sku": "plugin_2041217554",
-  "icon": "https://acode.app/plugin-icon/acode.csharp.client",
+  "icon": "https://intellix.app/plugin-icon/intellix.csharp.client",
   "name": "C# Language Support",
   "price": 0,
   "author": "Thraize",
@@ -21,5 +21,5 @@
   "min_version_code": 290,
   "package_updated_at": null,
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.csharp.client"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.csharp.client"
 }

@@ -1,7 +1,7 @@
 {
-  "id": "com.acode.shimeji_ee",
+  "id": "com.intellix.shimeji_ee",
   "sku": "plugin_632431935n",
-  "icon": "https://acode.app/plugin-icon/com.acode.shimeji_ee",
+  "icon": "https://intellix.app/plugin-icon/com.intellix.shimeji_ee",
   "name": "Shimeji",
   "price": 0,
   "author": "Er Rickow",
@@ -21,5 +21,5 @@
   "min_version_code": 292,
   "package_updated_at": null,
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.acode.shimeji_ee"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.intellix.shimeji_ee"
 }

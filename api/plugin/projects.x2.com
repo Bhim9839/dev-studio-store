@@ -1,7 +1,7 @@
 {
   "id": "projects.x2.com",
   "sku": "plugin_538543039n",
-  "icon": "https://acode.app/plugin-icon/projects.x2.com",
+  "icon": "https://intellix.app/plugin-icon/projects.x2.com",
   "name": "Templates",
   "price": 0,
   "author": "superninjax2",

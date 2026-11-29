@@ -1,7 +1,7 @@
 {
-  "id": "bajrangcoder.acode.ayumirage",
+  "id": "bajrangcoder.intellix.ayumirage",
   "sku": "plugin_1448475562",
-  "icon": "https://acode.app/plugin-icon/bajrangcoder.acode.ayumirage",
+  "icon": "https://intellix.app/plugin-icon/bajrangcoder.intellix.ayumirage",
   "name": "Intellix Ayu",
   "price": 0,
   "author": "Raunak Raj",
@@ -21,5 +21,5 @@
   "min_version_code": -1,
   "package_updated_at": null,
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/bajrangcoder.acode.ayumirage"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/bajrangcoder.intellix.ayumirage"
 }

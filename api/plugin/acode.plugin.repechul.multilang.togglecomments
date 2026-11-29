@@ -1,7 +1,7 @@
 {
-  "id": "acode.plugin.repechul.multilang.togglecomments",
+  "id": "intellix.plugin.repechul.multilang.togglecomments",
   "sku": "plugin_575912674n",
-  "icon": "https://acode.app/plugin-icon/acode.plugin.repechul.multilang.togglecomments",
+  "icon": "https://intellix.app/plugin-icon/intellix.plugin.repechul.multilang.togglecomments",
   "name": "Toggle Comment (Multi-Language)",
   "price": 0,
   "author": "Repechul",
@@ -21,5 +21,5 @@
   "min_version_code": 290,
   "package_updated_at": "2026-07-16 16:31:35",
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.repechul.multilang.togglecomments"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.repechul.multilang.togglecomments"
 }

@@ -1,7 +1,7 @@
 {
-  "id": "ajr.datapack_icons.acode",
+  "id": "ajr.datapack_icons.intellix",
   "sku": "plugin_1713100829n",
-  "icon": "https://acode.app/plugin-icon/ajr.datapack_icons.acode",
+  "icon": "https://intellix.app/plugin-icon/ajr.datapack_icons.intellix",
   "name": "Datapack Icons",
   "price": 0,
   "author": "ajr_uribe",
@@ -11,7 +11,7 @@
   "license": "MIT",
   "votes_up": 0,
   "downloads": 333,
-  "repository": "https://github.com/ajr-uribe/datapack-icons-acode",
+  "repository": "https://github.com/ajr-uribe/datapack-icons-intellix",
   "votes_down": 0,
   "updated_at": "2026-11-28 23:00:03",
   "created_at": "2026-10-03 22:01:44",
@@ -21,5 +21,5 @@
   "min_version_code": 1012,
   "package_updated_at": "2026-10-08 18:16:51",
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/ajr.datapack_icons.acode"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/ajr.datapack_icons.intellix"
 }

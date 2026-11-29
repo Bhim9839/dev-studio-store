@@ -1,7 +1,7 @@
 {
   "id": "bajrangcoder.markdown",
   "sku": "plugin_341717493n",
-  "icon": "https://acode.app/plugin-icon/bajrangcoder.markdown",
+  "icon": "https://intellix.app/plugin-icon/bajrangcoder.markdown",
   "name": "MarkdownPreviewer",
   "price": 0,
   "author": "Raunak Raj",

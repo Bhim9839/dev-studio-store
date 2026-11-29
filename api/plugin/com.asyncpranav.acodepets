@@ -1,17 +1,17 @@
 {
-  "id": "com.asyncpranav.acodepets",
+  "id": "com.asyncpranav.intellixpets",
   "sku": "plugin_135820423",
-  "icon": "https://acode.app/plugin-icon/com.asyncpranav.acodepets",
+  "icon": "https://intellix.app/plugin-icon/com.asyncpranav.intellixpets",
   "name": "Intellix Pets",
   "price": 0,
   "author": "asyncpranav ",
   "user_id": 30581,
   "version": "2.0.0",
-  "keywords": "[\"acode-pets\",\"cat\",\"dog\",\"fun\",\"animation\",\"code-companion\",\"asyncpranav\"]",
+  "keywords": "[\"intellix-pets\",\"cat\",\"dog\",\"fun\",\"animation\",\"code-companion\",\"asyncpranav\"]",
   "license": "MIT",
   "votes_up": 0,
   "downloads": 1600,
-  "repository": "https://github.com/asyncpranav/acode-pets",
+  "repository": "https://github.com/asyncpranav/intellix-pets",
   "votes_down": 0,
   "updated_at": "2026-11-29 00:34:42",
   "created_at": "2026-04-18 14:08:35",
@@ -21,5 +21,5 @@
   "min_version_code": 290,
   "package_updated_at": null,
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.asyncpranav.acodepets"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.asyncpranav.intellixpets"
 }

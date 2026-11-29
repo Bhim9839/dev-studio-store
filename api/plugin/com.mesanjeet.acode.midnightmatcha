@@ -1,7 +1,7 @@
 {
-  "id": "com.mesanjeet.acode.midnightmatcha",
+  "id": "com.mesanjeet.intellix.midnightmatcha",
   "sku": "plugin_836541899n",
-  "icon": "https://acode.app/plugin-icon/com.mesanjeet.acode.midnightmatcha",
+  "icon": "https://intellix.app/plugin-icon/com.mesanjeet.intellix.midnightmatcha",
   "name": "Midnight Matcha",
   "price": 0,
   "author": "Sanjeet Kumar",
@@ -11,7 +11,7 @@
   "license": "MIT",
   "votes_up": 0,
   "downloads": 8431,
-  "repository": "https://github.com/mesanjeetk/acode-MidnightMatcha.git",
+  "repository": "https://github.com/mesanjeetk/intellix-MidnightMatcha.git",
   "votes_down": 0,
   "updated_at": "2026-11-29 00:48:52",
   "created_at": "2026-04-05 08:15:58",
@@ -21,5 +21,5 @@
   "min_version_code": 967,
   "package_updated_at": "2026-04-10 17:31:06",
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.mesanjeet.acode.midnightmatcha"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.mesanjeet.intellix.midnightmatcha"
 }

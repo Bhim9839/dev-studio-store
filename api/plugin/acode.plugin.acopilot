@@ -1,7 +1,7 @@
 {
-  "id": "acode.plugin.acopilot",
+  "id": "intellix.plugin.acopilot",
   "sku": "plugin_1588231546n",
-  "icon": "https://acode.app/plugin-icon/acode.plugin.acopilot",
+  "icon": "https://intellix.app/plugin-icon/intellix.plugin.acopilot",
   "name": "ACopilot",
   "price": 0,
   "author": "HellFive Osborn",
@@ -21,5 +21,5 @@
   "min_version_code": 281,
   "package_updated_at": null,
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.acopilot"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.acopilot"
 }

@@ -1,7 +1,7 @@
 {
   "id": "mihirnull.org_node",
   "sku": "plugin_1385647953n",
-  "icon": "https://acode.app/plugin-icon/mihirnull.org_node",
+  "icon": "https://intellix.app/plugin-icon/mihirnull.org_node",
   "name": "Org-node: Org mode notes & backlinks",
   "price": 0,
   "author": "Mihir Talati",
@@ -11,7 +11,7 @@
   "license": "GPL-3.0-or-later",
   "votes_up": 0,
   "downloads": 229,
-  "repository": "https://github.com/Mihir-Null/acode-org-node",
+  "repository": "https://github.com/Mihir-Null/intellix-org-node",
   "votes_down": 0,
   "updated_at": "2026-11-28 23:00:03",
   "created_at": "2026-10-30 05:29:41",

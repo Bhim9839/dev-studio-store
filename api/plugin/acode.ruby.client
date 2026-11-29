@@ -1,7 +1,7 @@
 {
-  "id": "acode.ruby.client",
+  "id": "intellix.ruby.client",
   "sku": "plugin_2007212607",
-  "icon": "https://acode.app/plugin-icon/acode.ruby.client",
+  "icon": "https://intellix.app/plugin-icon/intellix.ruby.client",
   "name": "Ruby Language Support",
   "price": 0,
   "author": "Thraize",
@@ -21,5 +21,5 @@
   "min_version_code": 290,
   "package_updated_at": null,
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.ruby.client"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.ruby.client"
 }

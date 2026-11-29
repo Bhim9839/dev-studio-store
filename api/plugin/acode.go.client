@@ -1,7 +1,7 @@
 {
-  "id": "acode.go.client",
+  "id": "intellix.go.client",
   "sku": "plugin_1462122353",
-  "icon": "https://acode.app/plugin-icon/acode.go.client",
+  "icon": "https://intellix.app/plugin-icon/intellix.go.client",
   "name": "Go Language Features",
   "price": 0,
   "author": "Thraize",
@@ -21,5 +21,5 @@
   "min_version_code": 290,
   "package_updated_at": "2026-06-28 18:36:47",
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.go.client"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.go.client"
 }

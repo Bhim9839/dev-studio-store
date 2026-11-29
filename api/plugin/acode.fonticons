@@ -1,7 +1,7 @@
 {
-  "id": "acode.fonticons",
+  "id": "intellix.fonticons",
   "sku": "plugin_424026123",
-  "icon": "https://acode.app/plugin-icon/acode.fonticons",
+  "icon": "https://intellix.app/plugin-icon/intellix.fonticons",
   "name": "Font icons",
   "price": 0,
   "author": "Luck Sharma",
@@ -21,5 +21,5 @@
   "min_version_code": -1,
   "package_updated_at": null,
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.fonticons"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.fonticons"
 }

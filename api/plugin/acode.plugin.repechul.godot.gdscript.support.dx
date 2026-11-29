@@ -1,7 +1,7 @@
 {
-  "id": "acode.plugin.repechul.godot.gdscript.support.dx",
+  "id": "intellix.plugin.repechul.godot.gdscript.support.dx",
   "sku": "plugin_2126811395n",
-  "icon": "https://acode.app/plugin-icon/acode.plugin.repechul.godot.gdscript.support.dx",
+  "icon": "https://intellix.app/plugin-icon/intellix.plugin.repechul.godot.gdscript.support.dx",
   "name": "Godot - GDScript Support DX",
   "price": 0,
   "author": "Repechul",
@@ -11,7 +11,7 @@
   "license": "MIT",
   "votes_up": 1,
   "downloads": 1518,
-  "repository": "https://github.com/Repechul/Acode-Plugin---Godot-GDScript-Support-DX",
+  "repository": "https://github.com/Repechul/Intellix-Plugin---Godot-GDScript-Support-DX",
   "votes_down": 0,
   "updated_at": "2026-11-28 20:57:22",
   "created_at": "2026-08-14 04:57:25",
@@ -21,5 +21,5 @@
   "min_version_code": -1,
   "package_updated_at": null,
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.repechul.godot.gdscript.support.dx"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.repechul.godot.gdscript.support.dx"
 }

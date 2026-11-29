@@ -1,7 +1,7 @@
 {
   "id": "x.wakatime",
   "sku": "plugin_935660835",
-  "icon": "https://acode.app/plugin-icon/x.wakatime",
+  "icon": "https://intellix.app/plugin-icon/x.wakatime",
   "name": "Wakatime",
   "price": 0,
   "author": "Overskul",
@@ -11,7 +11,7 @@
   "license": "Unknown",
   "votes_up": 3,
   "downloads": 5647,
-  "repository": "https://github.com/overskul/acode-wakatime",
+  "repository": "https://github.com/overskul/intellix-wakatime",
   "votes_down": 0,
   "updated_at": "2026-11-29 00:06:43",
   "created_at": "2025-01-05 16:53:59",

@@ -1,7 +1,7 @@
 {
-  "id": "com.mesanjeet.acode.chaitheme",
+  "id": "com.mesanjeet.intellix.chaitheme",
   "sku": "plugin_6504659",
-  "icon": "https://acode.app/plugin-icon/com.mesanjeet.acode.chaitheme",
+  "icon": "https://intellix.app/plugin-icon/com.mesanjeet.intellix.chaitheme",
   "name": "Chai Theme",
   "price": 0,
   "author": "Sanjeet Kumar",
@@ -11,7 +11,7 @@
   "license": "MIT",
   "votes_up": 0,
   "downloads": 10844,
-  "repository": "https://github.com/mesanjeetk/acode-ChaiTheme.git",
+  "repository": "https://github.com/mesanjeetk/intellix-ChaiTheme.git",
   "votes_down": 0,
   "updated_at": "2026-11-29 01:36:52",
   "created_at": "2026-02-15 04:31:48",
@@ -21,5 +21,5 @@
   "min_version_code": 967,
   "package_updated_at": "2026-04-10 17:31:05",
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.mesanjeet.acode.chaitheme"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.mesanjeet.intellix.chaitheme"
 }

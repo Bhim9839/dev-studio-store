@@ -1,7 +1,7 @@
 {
   "id": "com.wnsanchez.ipynb_viewer",
   "sku": "plugin_2111480541n",
-  "icon": "https://acode.app/plugin-icon/com.wnsanchez.ipynb_viewer",
+  "icon": "https://intellix.app/plugin-icon/com.wnsanchez.ipynb_viewer",
   "name": "IPYNB Viewer",
   "price": 0,
   "author": "Willian",
@@ -11,7 +11,7 @@
   "license": "MIT",
   "votes_up": 0,
   "downloads": 404,
-  "repository": "https://github.com/wns4nch3z/acode-ipynb-viewer",
+  "repository": "https://github.com/wns4nch3z/intellix-ipynb-viewer",
   "votes_down": 0,
   "updated_at": "2026-11-28 23:00:01",
   "created_at": "2026-10-11 16:06:06",

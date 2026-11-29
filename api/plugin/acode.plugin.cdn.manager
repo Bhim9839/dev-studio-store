@@ -1,7 +1,7 @@
 {
-  "id": "acode.plugin.cdn.manager",
+  "id": "intellix.plugin.cdn.manager",
   "sku": "plugin_543125713",
-  "icon": "https://acode.app/plugin-icon/acode.plugin.cdn.manager",
+  "icon": "https://intellix.app/plugin-icon/intellix.plugin.cdn.manager",
   "name": "CDN Manager Pro",
   "price": 0,
   "author": "Badhon Biswas",
@@ -21,5 +21,5 @@
   "min_version_code": 290,
   "package_updated_at": null,
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.cdn.manager"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.cdn.manager"
 }

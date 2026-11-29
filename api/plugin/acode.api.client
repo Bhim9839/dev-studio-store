@@ -1,7 +1,7 @@
 {
-  "id": "acode.api.client",
+  "id": "intellix.api.client",
   "sku": "plugin_1446505023",
-  "icon": "https://acode.app/plugin-icon/acode.api.client",
+  "icon": "https://intellix.app/plugin-icon/intellix.api.client",
   "name": "Api Client",
   "price": 0,
   "author": "Jay Cross",
@@ -21,5 +21,5 @@
   "min_version_code": 290,
   "package_updated_at": "2026-05-21 02:09:57",
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.api.client"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.api.client"
 }

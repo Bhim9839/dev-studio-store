@@ -1,7 +1,7 @@
 {
-  "id": "acode.plugin.shadcn_ui_snippets",
+  "id": "intellix.plugin.shadcn_ui_snippets",
   "sku": "plugin_1465701344n",
-  "icon": "https://acode.app/plugin-icon/acode.plugin.shadcn_ui_snippets",
+  "icon": "https://intellix.app/plugin-icon/intellix.plugin.shadcn_ui_snippets",
   "name": "shadcn/ui Snippets",
   "price": 0,
   "author": "Angelo Yana",
@@ -21,5 +21,5 @@
   "min_version_code": 290,
   "package_updated_at": "2026-11-28 13:02:18",
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.shadcn_ui_snippets"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.shadcn_ui_snippets"
 }

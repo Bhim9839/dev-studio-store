@@ -1,7 +1,7 @@
 {
-  "id": "acode.plugin.workspace",
+  "id": "intellix.plugin.workspace",
   "sku": "plugin_1132236870n",
-  "icon": "https://acode.app/plugin-icon/acode.plugin.workspace",
+  "icon": "https://intellix.app/plugin-icon/intellix.plugin.workspace",
   "name": "Workspace Manager",
   "price": 0,
   "author": "Thraize",
@@ -21,5 +21,5 @@
   "min_version_code": 290,
   "package_updated_at": "2026-11-07 06:02:12",
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.workspace"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.workspace"
 }

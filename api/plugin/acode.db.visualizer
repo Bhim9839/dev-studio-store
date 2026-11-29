@@ -1,7 +1,7 @@
 {
-  "id": "acode.db.visualizer",
+  "id": "intellix.db.visualizer",
   "sku": "plugin_582746066n",
-  "icon": "https://acode.app/plugin-icon/acode.db.visualizer",
+  "icon": "https://intellix.app/plugin-icon/intellix.db.visualizer",
   "name": "Database Visualizer",
   "price": 0,
   "author": "Yash Modi",
@@ -11,7 +11,7 @@
   "license": "MIT",
   "votes_up": 1,
   "downloads": 1795,
-  "repository": "https://github.com/yashmodi6/acode-db-visualiser",
+  "repository": "https://github.com/yashmodi6/intellix-db-visualiser",
   "votes_down": 0,
   "updated_at": "2026-11-29 01:50:50",
   "created_at": "2026-08-08 07:30:53",
@@ -21,5 +21,5 @@
   "min_version_code": 290,
   "package_updated_at": null,
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.db.visualizer"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.db.visualizer"
 }

@@ -1,7 +1,7 @@
 {
-  "id": "acode.plugin.acelivepreview",
+  "id": "intellix.plugin.acelivepreview",
   "sku": "plugin_943875316",
-  "icon": "https://acode.app/plugin-icon/acode.plugin.acelivepreview",
+  "icon": "https://intellix.app/plugin-icon/intellix.plugin.acelivepreview",
   "name": "Intellix Live Preview",
   "price": 0,
   "author": "Ozi Saputra",
@@ -21,5 +21,5 @@
   "min_version_code": 290,
   "package_updated_at": "2025-08-29 12:54:07",
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.acelivepreview"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.acelivepreview"
 }

@@ -1,7 +1,7 @@
 {
   "id": "kc.aadin.smoothcursor",
   "sku": "plugin_124714047",
-  "icon": "https://acode.app/plugin-icon/kc.aadin.smoothcursor",
+  "icon": "https://intellix.app/plugin-icon/kc.aadin.smoothcursor",
   "name": "Smooth Cursor",
   "price": 0,
   "author": "Aadin Kc",
@@ -11,7 +11,7 @@
   "license": "Apache-2.0",
   "votes_up": 0,
   "downloads": 938,
-  "repository": "https://github.com/heyitsaadin/Smooth_Cursor_Acode",
+  "repository": "https://github.com/heyitsaadin/Smooth_Cursor_Intellix",
   "votes_down": 0,
   "updated_at": "2026-11-29 01:45:18",
   "created_at": "2026-07-11 20:05:47",

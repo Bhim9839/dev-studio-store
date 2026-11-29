@@ -1,7 +1,7 @@
 {
-  "id": "acode.plugin.ai.sidebar",
+  "id": "intellix.plugin.ai.sidebar",
   "sku": "plugin_1504338193",
-  "icon": "https://acode.app/plugin-icon/acode.plugin.ai.sidebar",
+  "icon": "https://intellix.app/plugin-icon/intellix.plugin.ai.sidebar",
   "name": "AI Assistant Sidebar",
   "price": 0,
   "author": "Renz",
@@ -21,5 +21,5 @@
   "min_version_code": 290,
   "package_updated_at": "2025-11-26 13:58:11",
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.ai.sidebar"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.ai.sidebar"
 }

@@ -1,7 +1,7 @@
 {
-  "id": "acode.plugin",
+  "id": "intellix.plugin",
   "sku": "plugin_1747911853n",
-  "icon": "https://acode.app/plugin-icon/acode.plugin",
+  "icon": "https://intellix.app/plugin-icon/intellix.plugin",
   "name": "cb live",
   "price": 0,
   "author": "crossberry",
@@ -11,7 +11,7 @@
   "license": "MIT",
   "votes_up": 0,
   "downloads": 5147,
-  "repository": "https://github.com/Acode-Foundation/acode-plugin.git",
+  "repository": "https://github.com/Intellix-Foundation/intellix-plugin.git",
   "votes_down": 0,
   "updated_at": "2026-11-29 01:45:44",
   "created_at": "2025-09-02 02:26:37",
@@ -21,5 +21,5 @@
   "min_version_code": 290,
   "package_updated_at": "2025-09-08 09:33:05",
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin"
 }

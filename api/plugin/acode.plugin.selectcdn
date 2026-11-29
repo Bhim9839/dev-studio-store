@@ -1,7 +1,7 @@
 {
-  "id": "acode.plugin.selectcdn",
+  "id": "intellix.plugin.selectcdn",
   "sku": "plugin_337894614",
-  "icon": "https://acode.app/plugin-icon/acode.plugin.selectcdn",
+  "icon": "https://intellix.app/plugin-icon/intellix.plugin.selectcdn",
   "name": "SelectCDN",
   "price": 0,
   "author": "Pro Bandey",
@@ -21,5 +21,5 @@
   "min_version_code": 290,
   "package_updated_at": "2026-08-23 13:19:27",
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.selectcdn"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.selectcdn"
 }

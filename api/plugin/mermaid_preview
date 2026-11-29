@@ -1,7 +1,7 @@
 {
   "id": "mermaid_preview",
   "sku": "plugin_586932206n",
-  "icon": "https://acode.app/plugin-icon/mermaid_preview",
+  "icon": "https://intellix.app/plugin-icon/mermaid_preview",
   "name": "Mermaid Preview",
   "price": 0,
   "author": "Fatih Muhamad Ridho",
@@ -11,7 +11,7 @@
   "license": "MIT",
   "votes_up": 0,
   "downloads": 1318,
-  "repository": "https://github.com/Acode-Foundation/acode-plugin.git",
+  "repository": "https://github.com/Intellix-Foundation/intellix-plugin.git",
   "votes_down": 0,
   "updated_at": "2026-11-28 21:14:25",
   "created_at": "2026-05-05 19:29:20",

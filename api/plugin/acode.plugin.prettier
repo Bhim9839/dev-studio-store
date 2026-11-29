@@ -1,7 +1,7 @@
 {
-  "id": "acode.plugin.prettier",
+  "id": "intellix.plugin.prettier",
   "sku": null,
-  "icon": "https://acode.app/plugin-icon/acode.plugin.prettier",
+  "icon": "https://intellix.app/plugin-icon/intellix.plugin.prettier",
   "name": "Prettier",
   "price": 0,
   "author": "Ajit Kumar",
@@ -21,5 +21,5 @@
   "min_version_code": -1,
   "package_updated_at": "2026-11-28 23:44:51",
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.prettier"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.prettier"
 }

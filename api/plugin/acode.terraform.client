@@ -1,7 +1,7 @@
 {
-  "id": "acode.terraform.client",
+  "id": "intellix.terraform.client",
   "sku": "plugin_1183246267n",
-  "icon": "https://acode.app/plugin-icon/acode.terraform.client",
+  "icon": "https://intellix.app/plugin-icon/intellix.terraform.client",
   "name": "Terraform Language Support",
   "price": 0,
   "author": "Thraize",
@@ -21,5 +21,5 @@
   "min_version_code": 290,
   "package_updated_at": null,
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.terraform.client"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.terraform.client"
 }

@@ -1,7 +1,7 @@
 {
-  "id": "acode.cli.plugin",
+  "id": "intellix.cli.plugin",
   "sku": "plugin_65899489",
-  "icon": "https://acode.app/plugin-icon/acode.cli.plugin",
+  "icon": "https://intellix.app/plugin-icon/intellix.cli.plugin",
   "name": "Intellix CLI Plugin",
   "price": 0,
   "author": "Thraize",
@@ -21,5 +21,5 @@
   "min_version_code": 290,
   "package_updated_at": null,
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.cli.plugin"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.cli.plugin"
 }

@@ -1,7 +1,7 @@
 {
-  "id": "acode.plugin.floatingsearch",
+  "id": "intellix.plugin.floatingsearch",
   "sku": "plugin_1350861527n",
-  "icon": "https://acode.app/plugin-icon/acode.plugin.floatingsearch",
+  "icon": "https://intellix.app/plugin-icon/intellix.plugin.floatingsearch",
   "name": "Floating Search",
   "price": 0,
   "author": "William Wolf",
@@ -21,5 +21,5 @@
   "min_version_code": 290,
   "package_updated_at": "2026-11-28 19:29:40",
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.floatingsearch"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.floatingsearch"
 }

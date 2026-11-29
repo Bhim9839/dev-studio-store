@@ -1,7 +1,7 @@
 {
-  "id": "acode.console.cleaner",
+  "id": "intellix.console.cleaner",
   "sku": "plugin_1164778239",
-  "icon": "https://acode.app/plugin-icon/acode.console.cleaner",
+  "icon": "https://intellix.app/plugin-icon/intellix.console.cleaner",
   "name": "Console Cleaner",
   "price": 0,
   "author": "HanzCode",
@@ -21,5 +21,5 @@
   "min_version_code": 292,
   "package_updated_at": null,
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.console.cleaner"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.console.cleaner"
 }

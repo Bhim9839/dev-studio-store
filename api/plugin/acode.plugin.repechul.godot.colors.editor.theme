@@ -1,7 +1,7 @@
 {
-  "id": "acode.plugin.repechul.godot.colors.editor.theme",
+  "id": "intellix.plugin.repechul.godot.colors.editor.theme",
   "sku": "plugin_659282966n",
-  "icon": "https://acode.app/plugin-icon/acode.plugin.repechul.godot.colors.editor.theme",
+  "icon": "https://intellix.app/plugin-icon/intellix.plugin.repechul.godot.colors.editor.theme",
   "name": "Godot Colors - Editor Theme",
   "price": 0,
   "author": "Repechul",
@@ -11,7 +11,7 @@
   "license": "MIT",
   "votes_up": 0,
   "downloads": 1143,
-  "repository": "https://github.com/Repechul/acode-plugin-godot-colors-editor-theme",
+  "repository": "https://github.com/Repechul/intellix-plugin-godot-colors-editor-theme",
   "votes_down": 0,
   "updated_at": "2026-11-29 02:09:25",
   "created_at": "2026-07-10 16:09:00",
@@ -21,5 +21,5 @@
   "min_version_code": 290,
   "package_updated_at": "2026-08-11 22:24:38",
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.repechul.godot.colors.editor.theme"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.repechul.godot.colors.editor.theme"
 }

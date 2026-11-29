@@ -1,7 +1,7 @@
 {
-  "id": "acode.plugin.webpreviewpip",
+  "id": "intellix.plugin.webpreviewpip",
   "sku": "plugin_1779102664",
-  "icon": "https://acode.app/plugin-icon/acode.plugin.webpreviewpip",
+  "icon": "https://intellix.app/plugin-icon/intellix.plugin.webpreviewpip",
   "name": "Web Preview PiP",
   "price": 0,
   "author": "Ihsann",
@@ -21,5 +21,5 @@
   "min_version_code": 290,
   "package_updated_at": "2026-10-06 22:49:13",
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.webpreviewpip"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.webpreviewpip"
 }

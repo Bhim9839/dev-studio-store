@@ -1,7 +1,7 @@
 {
   "id": "com.custom.bundleworkspace",
   "sku": "plugin_1568373987",
-  "icon": "https://acode.app/plugin-icon/com.custom.bundleworkspace",
+  "icon": "https://intellix.app/plugin-icon/com.custom.bundleworkspace",
   "name": "Bundle Workspace",
   "price": 0,
   "author": "extioStorm",

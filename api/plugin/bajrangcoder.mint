@@ -1,7 +1,7 @@
 {
   "id": "bajrangcoder.mint",
   "sku": "plugin_1291197570n",
-  "icon": "https://acode.app/plugin-icon/bajrangcoder.mint",
+  "icon": "https://intellix.app/plugin-icon/bajrangcoder.mint",
   "name": "IntellixMint",
   "price": 0,
   "author": "Raunak Raj",

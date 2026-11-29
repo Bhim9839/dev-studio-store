@@ -1,7 +1,7 @@
 {
-  "id": "acode.markdown.allinone",
+  "id": "intellix.markdown.allinone",
   "sku": "plugin_2053806049n",
-  "icon": "https://acode.app/plugin-icon/acode.markdown.allinone",
+  "icon": "https://intellix.app/plugin-icon/intellix.markdown.allinone",
   "name": "Markdown All in One",
   "price": 0,
   "author": "Er Rickow",
@@ -11,7 +11,7 @@
   "license": "MIT",
   "votes_up": 0,
   "downloads": 29,
-  "repository": "https://github.com/Chakszzz/acode-markdown-all-in-one",
+  "repository": "https://github.com/Chakszzz/intellix-markdown-all-in-one",
   "votes_down": 0,
   "updated_at": "2026-11-29 00:13:27",
   "created_at": "2026-11-26 12:53:03",
@@ -21,5 +21,5 @@
   "min_version_code": 1008,
   "package_updated_at": null,
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.markdown.allinone"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.markdown.allinone"
 }

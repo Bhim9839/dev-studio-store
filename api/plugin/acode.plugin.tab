@@ -1,7 +1,7 @@
 {
-  "id": "acode.plugin.tab",
+  "id": "intellix.plugin.tab",
   "sku": "plugin_92521082",
-  "icon": "https://acode.app/plugin-icon/acode.plugin.tab",
+  "icon": "https://intellix.app/plugin-icon/intellix.plugin.tab",
   "name": "Intellix File Tab Monitor",
   "price": 0,
   "author": "Fabrice",
@@ -21,5 +21,5 @@
   "min_version_code": 290,
   "package_updated_at": "2026-05-24 06:44:53",
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.tab"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.tab"
 }

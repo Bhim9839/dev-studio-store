@@ -1,7 +1,7 @@
 {
   "id": "x.profile",
   "sku": "plugin_404267571",
-  "icon": "https://acode.app/plugin-icon/x.profile",
+  "icon": "https://intellix.app/plugin-icon/x.profile",
   "name": "Profile",
   "price": 0,
   "author": "Overskul",
@@ -11,7 +11,7 @@
   "license": "MIT",
   "votes_up": 1,
   "downloads": 1703,
-  "repository": "https://github.com/overskul/acode-profile.git",
+  "repository": "https://github.com/overskul/intellix-profile.git",
   "votes_down": 0,
   "updated_at": "2026-11-29 00:01:06",
   "created_at": "2026-04-23 16:49:28",

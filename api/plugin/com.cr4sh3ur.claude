@@ -1,7 +1,7 @@
 {
   "id": "com.cr4sh3ur.claude",
   "sku": "plugin_1044105481",
-  "icon": "https://acode.app/plugin-icon/com.cr4sh3ur.claude",
+  "icon": "https://intellix.app/plugin-icon/com.cr4sh3ur.claude",
   "name": "Claude AI",
   "price": 0,
   "author": "CR4SH3UR",
@@ -11,7 +11,7 @@
   "license": "MIT",
   "votes_up": 0,
   "downloads": 5438,
-  "repository": "https://github.com/CR4SH3UR/Acode-Claude-Plugin.git",
+  "repository": "https://github.com/CR4SH3UR/Intellix-Claude-Plugin.git",
   "votes_down": 0,
   "updated_at": "2026-11-29 01:36:34",
   "created_at": "2026-08-22 20:55:52",

@@ -1,7 +1,7 @@
 {
-  "id": "acode.plugin.package.adder",
+  "id": "intellix.plugin.package.adder",
   "sku": null,
-  "icon": "https://acode.app/plugin-icon/acode.plugin.package.adder",
+  "icon": "https://intellix.app/plugin-icon/intellix.plugin.package.adder",
   "name": "Add Package",
   "price": 0,
   "author": "Raunak Raj",
@@ -21,5 +21,5 @@
   "min_version_code": -1,
   "package_updated_at": null,
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.package.adder"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.package.adder"
 }

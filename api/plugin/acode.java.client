@@ -1,7 +1,7 @@
 {
-  "id": "acode.java.client",
+  "id": "intellix.java.client",
   "sku": "plugin_1828868873n",
-  "icon": "https://acode.app/plugin-icon/acode.java.client",
+  "icon": "https://intellix.app/plugin-icon/intellix.java.client",
   "name": "Java Language Client",
   "price": 0,
   "author": "Thraize",
@@ -21,5 +21,5 @@
   "min_version_code": 290,
   "package_updated_at": "2026-06-28 18:33:29",
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.java.client"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.java.client"
 }

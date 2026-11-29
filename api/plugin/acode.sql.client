@@ -1,7 +1,7 @@
 {
-  "id": "acode.sql.client",
+  "id": "intellix.sql.client",
   "sku": "plugin_1330238475",
-  "icon": "https://acode.app/plugin-icon/acode.sql.client",
+  "icon": "https://intellix.app/plugin-icon/intellix.sql.client",
   "name": "SQL Language Support",
   "price": 0,
   "author": "Thraize",
@@ -21,5 +21,5 @@
   "min_version_code": 290,
   "package_updated_at": null,
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.sql.client"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.sql.client"
 }

@@ -1,7 +1,7 @@
 {
-  "id": "acode.theme.aurora",
+  "id": "intellix.theme.aurora",
   "sku": "plugin_836637509",
-  "icon": "https://acode.app/plugin-icon/acode.theme.aurora",
+  "icon": "https://intellix.app/plugin-icon/intellix.theme.aurora",
   "name": "Aurora Theme",
   "price": 0,
   "author": "Sanjeet Kumar",
@@ -21,5 +21,5 @@
   "min_version_code": 972,
   "package_updated_at": null,
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.theme.aurora"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.theme.aurora"
 }

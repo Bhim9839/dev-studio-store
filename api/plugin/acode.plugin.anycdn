@@ -1,7 +1,7 @@
 {
-  "id": "acode.plugin.anycdn",
+  "id": "intellix.plugin.anycdn",
   "sku": "plugin_1604614724n",
-  "icon": "https://acode.app/plugin-icon/acode.plugin.anycdn",
+  "icon": "https://intellix.app/plugin-icon/intellix.plugin.anycdn",
   "name": "Any CDN",
   "price": 0,
   "author": "Badhon Biswas",
@@ -21,5 +21,5 @@
   "min_version_code": 290,
   "package_updated_at": null,
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.anycdn"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.anycdn"
 }

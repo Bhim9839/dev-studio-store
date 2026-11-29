@@ -1,7 +1,7 @@
 {
-  "id": "acode.plugin.pinchtozoom",
+  "id": "intellix.plugin.pinchtozoom",
   "sku": "plugin_252740589",
-  "icon": "https://acode.app/plugin-icon/acode.plugin.pinchtozoom",
+  "icon": "https://intellix.app/plugin-icon/intellix.plugin.pinchtozoom",
   "name": "Pinch 2 Zoom",
   "price": 0,
   "author": "Dev. Sourav",
@@ -21,5 +21,5 @@
   "min_version_code": 290,
   "package_updated_at": "2026-02-21 13:54:58",
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.pinchtozoom"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.pinchtozoom"
 }

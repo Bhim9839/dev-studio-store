@@ -1,7 +1,7 @@
 {
-  "id": "com.repechul.acode.keyboard.disabler.plugin",
+  "id": "com.repechul.intellix.keyboard.disabler.plugin",
   "sku": "plugin_1916666317",
-  "icon": "https://acode.app/plugin-icon/com.repechul.acode.keyboard.disabler.plugin",
+  "icon": "https://intellix.app/plugin-icon/com.repechul.intellix.keyboard.disabler.plugin",
   "name": "Keyboard Disabler",
   "price": 0,
   "author": "Repechul",
@@ -21,5 +21,5 @@
   "min_version_code": 290,
   "package_updated_at": null,
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.repechul.acode.keyboard.disabler.plugin"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.repechul.intellix.keyboard.disabler.plugin"
 }

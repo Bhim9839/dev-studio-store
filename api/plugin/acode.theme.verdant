@@ -1,7 +1,7 @@
 {
-  "id": "acode.theme.verdant",
+  "id": "intellix.theme.verdant",
   "sku": "plugin_1165257185",
-  "icon": "https://acode.app/plugin-icon/acode.theme.verdant",
+  "icon": "https://intellix.app/plugin-icon/intellix.theme.verdant",
   "name": "Verdant Theme",
   "price": 0,
   "author": "Sanjeet Kumar",
@@ -21,5 +21,5 @@
   "min_version_code": 972,
   "package_updated_at": null,
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.theme.verdant"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.theme.verdant"
 }

@@ -1,7 +1,7 @@
 {
-  "id": "acode.plugin.rest.client",
+  "id": "intellix.plugin.rest.client",
   "sku": "plugin_429937930",
-  "icon": "https://acode.app/plugin-icon/acode.plugin.rest.client",
+  "icon": "https://intellix.app/plugin-icon/intellix.plugin.rest.client",
   "name": "REST Client",
   "price": 0,
   "author": "Diki Djatar",
@@ -11,7 +11,7 @@
   "license": "MIT",
   "votes_up": 0,
   "downloads": 794,
-  "repository": "https://github.com/dikidjatar/acode-plugin-restclient.git",
+  "repository": "https://github.com/dikidjatar/intellix-plugin-restclient.git",
   "votes_down": 0,
   "updated_at": "2026-11-29 01:07:21",
   "created_at": "2026-06-16 22:58:00",
@@ -21,5 +21,5 @@
   "min_version_code": 290,
   "package_updated_at": "2026-07-03 06:00:06",
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.rest.client"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.rest.client"
 }

@@ -1,7 +1,7 @@
 {
-  "id": "io.foxbiz.acode_academy",
+  "id": "io.foxbiz.intellix_academy",
   "sku": "plugin_1975044423n",
-  "icon": "https://acode.app/plugin-icon/io.foxbiz.acode_academy",
+  "icon": "https://intellix.app/plugin-icon/io.foxbiz.intellix_academy",
   "name": "Intellix Academy",
   "price": 0,
   "author": "Ajit Kumar",
@@ -21,5 +21,5 @@
   "min_version_code": 290,
   "package_updated_at": "2026-11-28 09:42:25",
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/io.foxbiz.acode_academy"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/io.foxbiz.intellix_academy"
 }

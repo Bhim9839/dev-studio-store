@@ -1,7 +1,7 @@
 {
-  "id": "acode.plugin.repechul.godot.editortheme",
+  "id": "intellix.plugin.repechul.godot.editortheme",
   "sku": "plugin_1987442336",
-  "icon": "https://acode.app/plugin-icon/acode.plugin.repechul.godot.editortheme",
+  "icon": "https://intellix.app/plugin-icon/intellix.plugin.repechul.godot.editortheme",
   "name": "Godot - Editor Theme",
   "price": 0,
   "author": "Repechul",
@@ -11,7 +11,7 @@
   "license": "MIT",
   "votes_up": 0,
   "downloads": 783,
-  "repository": "https://github.com/Repechul/Godot---Editor-Theme-for-Acode",
+  "repository": "https://github.com/Repechul/Godot---Editor-Theme-for-Intellix",
   "votes_down": 0,
   "updated_at": "2026-11-28 23:00:02",
   "created_at": "2026-08-14 05:00:52",
@@ -21,5 +21,5 @@
   "min_version_code": 292,
   "package_updated_at": null,
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.repechul.godot.editortheme"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.repechul.godot.editortheme"
 }

@@ -1,7 +1,7 @@
 {
-  "id": "com.ayze.acode_terminal_studio",
+  "id": "com.ayze.intellix_terminal_studio",
   "sku": "plugin_1501934282",
-  "icon": "https://acode.app/plugin-icon/com.ayze.acode_terminal_studio",
+  "icon": "https://intellix.app/plugin-icon/com.ayze.intellix_terminal_studio",
   "name": "Intellix Terminal Studio",
   "price": 0,
   "author": "Enigma",
@@ -21,5 +21,5 @@
   "min_version_code": 963,
   "package_updated_at": "2026-11-28 13:15:45",
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.ayze.acode_terminal_studio"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.ayze.intellix_terminal_studio"
 }

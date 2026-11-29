@@ -1,7 +1,7 @@
 {
-  "id": "acode.godot.codemirror.simple",
+  "id": "intellix.godot.codemirror.simple",
   "sku": "plugin_1331350393n",
-  "icon": "https://acode.app/plugin-icon/acode.godot.codemirror.simple",
+  "icon": "https://intellix.app/plugin-icon/intellix.godot.codemirror.simple",
   "name": "Godot Support",
   "price": 0,
   "author": "Wulfsev",
@@ -21,5 +21,5 @@
   "min_version_code": 290,
   "package_updated_at": "2026-08-19 14:49:08",
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.godot.codemirror.simple"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.godot.codemirror.simple"
 }

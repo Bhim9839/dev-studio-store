@@ -1,7 +1,7 @@
 {
   "id": "hallofcodes.rutex.coding_agent",
   "sku": "plugin_2008204082",
-  "icon": "https://acode.app/plugin-icon/hallofcodes.rutex.coding_agent",
+  "icon": "https://intellix.app/plugin-icon/hallofcodes.rutex.coding_agent",
   "name": "RutexAI Coding Agent",
   "price": 0,
   "author": "Dave Conco",
@@ -11,7 +11,7 @@
   "license": "MIT",
   "votes_up": 1,
   "downloads": 6060,
-  "repository": "https://github.com/hallofcodes/acode-ai-agent-plugin",
+  "repository": "https://github.com/hallofcodes/intellix-ai-agent-plugin",
   "votes_down": 0,
   "updated_at": "2026-11-29 01:55:18",
   "created_at": "2026-04-20 16:18:43",

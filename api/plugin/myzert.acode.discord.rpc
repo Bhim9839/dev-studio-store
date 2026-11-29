@@ -1,17 +1,17 @@
 {
-  "id": "myzert.acode.discord.rpc",
+  "id": "myzert.intellix.discord.rpc",
   "sku": "plugin_1846535598",
-  "icon": "https://acode.app/plugin-icon/myzert.acode.discord.rpc",
+  "icon": "https://intellix.app/plugin-icon/myzert.intellix.discord.rpc",
   "name": "Discord Rich Presence for Intellix",
   "price": 0,
   "author": "MyZert",
   "user_id": 147542,
   "version": "1.2.1",
-  "keywords": "[\"discord\",\"discord-rpc\",\"rich-presence\",\"acode\",\"acode-plugin\",\"android\",\"developer-tools\",\"javascript\"]",
+  "keywords": "[\"discord\",\"discord-rpc\",\"rich-presence\",\"intellix\",\"intellix-plugin\",\"android\",\"developer-tools\",\"javascript\"]",
   "license": "MIT",
   "votes_up": 0,
   "downloads": 162,
-  "repository": "https://github.com/myzert/acode-discord-rpc",
+  "repository": "https://github.com/myzert/intellix-discord-rpc",
   "votes_down": 0,
   "updated_at": "2026-11-28 23:00:02",
   "created_at": "2026-11-16 07:44:07",
@@ -21,5 +21,5 @@
   "min_version_code": -1,
   "package_updated_at": null,
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/myzert.acode.discord.rpc"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/myzert.intellix.discord.rpc"
 }

@@ -1,7 +1,7 @@
 {
-  "id": "acode.haskell.client",
+  "id": "intellix.haskell.client",
   "sku": "plugin_231225051n",
-  "icon": "https://acode.app/plugin-icon/acode.haskell.client",
+  "icon": "https://intellix.app/plugin-icon/intellix.haskell.client",
   "name": "Haskell Language Support",
   "price": 0,
   "author": "Thraize",
@@ -21,5 +21,5 @@
   "min_version_code": 290,
   "package_updated_at": null,
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.haskell.client"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.haskell.client"
 }

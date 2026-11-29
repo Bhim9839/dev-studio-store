@@ -1,7 +1,7 @@
 {
   "id": "oapi.viewer",
   "sku": "plugin_386191851n",
-  "icon": "https://acode.app/plugin-icon/oapi.viewer",
+  "icon": "https://intellix.app/plugin-icon/oapi.viewer",
   "name": "OpenAPI Viewer & Editor",
   "price": 0,
   "author": "Er Rickow",

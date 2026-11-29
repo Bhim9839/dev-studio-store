@@ -1,7 +1,7 @@
 {
-  "id": "acode.plugin.vitest_snippets",
+  "id": "intellix.plugin.vitest_snippets",
   "sku": "plugin_391947157",
-  "icon": "https://acode.app/plugin-icon/acode.plugin.vitest_snippets",
+  "icon": "https://intellix.app/plugin-icon/intellix.plugin.vitest_snippets",
   "name": "Vitest Snippets",
   "price": 0,
   "author": "Er Rickow",
@@ -21,5 +21,5 @@
   "min_version_code": 1000,
   "package_updated_at": null,
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.vitest_snippets"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.vitest_snippets"
 }

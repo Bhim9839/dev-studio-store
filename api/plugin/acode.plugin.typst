@@ -1,7 +1,7 @@
 {
-  "id": "acode.plugin.typst",
+  "id": "intellix.plugin.typst",
   "sku": "plugin_1280821295n",
-  "icon": "https://acode.app/plugin-icon/acode.plugin.typst",
+  "icon": "https://intellix.app/plugin-icon/intellix.plugin.typst",
   "name": "Typst",
   "price": 0,
   "author": "Michael32034",
@@ -11,7 +11,7 @@
   "license": "MIT",
   "votes_up": 0,
   "downloads": 738,
-  "repository": "https://github.com/Acode-Foundation/acode-plugin.git",
+  "repository": "https://github.com/Intellix-Foundation/intellix-plugin.git",
   "votes_down": 0,
   "updated_at": "2026-11-28 15:39:57",
   "created_at": "2026-06-18 12:20:43",
@@ -21,5 +21,5 @@
   "min_version_code": 290,
   "package_updated_at": null,
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.typst"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.typst"
 }

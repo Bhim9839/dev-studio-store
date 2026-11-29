@@ -1,17 +1,17 @@
 {
-  "id": "acode.code.runner",
+  "id": "intellix.code.runner",
   "sku": "plugin_697289265",
-  "icon": "https://acode.app/plugin-icon/acode.code.runner",
+  "icon": "https://intellix.app/plugin-icon/intellix.code.runner",
   "name": "Code Runner",
   "price": 0,
   "author": "Yash Modi",
   "user_id": 4111,
   "version": "1.6.1",
-  "keywords": "[\"run\",\"runner\",\"code runner\",\"execute\",\"compiler\",\"terminal\",\"console\",\"python\",\"javascript\",\"node\",\"c\",\"c++\",\"cpp\",\"java\",\"php\",\"ruby\",\"go\",\"bash\",\"acodex\",\"terminal plugin\",\"python-runner\",\"python runner\"]",
+  "keywords": "[\"run\",\"runner\",\"code runner\",\"execute\",\"compiler\",\"terminal\",\"console\",\"python\",\"javascript\",\"node\",\"c\",\"c++\",\"cpp\",\"java\",\"php\",\"ruby\",\"go\",\"bash\",\"intellixx\",\"terminal plugin\",\"python-runner\",\"python runner\"]",
   "license": "MIT",
   "votes_up": 1,
   "downloads": 6004,
-  "repository": "https://github.com/yashmodi6/acode-code-runner.git",
+  "repository": "https://github.com/yashmodi6/intellix-code-runner.git",
   "votes_down": 0,
   "updated_at": "2026-11-29 00:58:18",
   "created_at": "2026-08-06 14:55:34",
@@ -21,5 +21,5 @@
   "min_version_code": 290,
   "package_updated_at": "2026-08-16 01:32:29",
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.code.runner"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.code.runner"
 }

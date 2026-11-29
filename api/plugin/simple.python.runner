@@ -1,7 +1,7 @@
 {
   "id": "simple.python.runner",
   "sku": "plugin_2135789242n",
-  "icon": "https://acode.app/plugin-icon/simple.python.runner",
+  "icon": "https://intellix.app/plugin-icon/simple.python.runner",
   "name": "Python Runner",
   "price": 0,
   "author": "Aiches",

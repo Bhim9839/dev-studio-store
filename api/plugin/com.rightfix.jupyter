@@ -1,7 +1,7 @@
 {
   "id": "com.rightfix.jupyter",
   "sku": "plugin_433466523n",
-  "icon": "https://acode.app/plugin-icon/com.rightfix.jupyter",
+  "icon": "https://intellix.app/plugin-icon/com.rightfix.jupyter",
   "name": "Jupyter Notebook",
   "price": 0,
   "author": "Righteousness",
@@ -11,7 +11,7 @@
   "license": "AGPL-3.0",
   "votes_up": 0,
   "downloads": 907,
-  "repository": "https://github.com/RightFix/jupyter-acode.git",
+  "repository": "https://github.com/RightFix/jupyter-intellix.git",
   "votes_down": 0,
   "updated_at": "2026-11-29 00:43:29",
   "created_at": "2026-09-22 13:27:55",

@@ -1,7 +1,7 @@
 {
-  "id": "acode.icon.react",
+  "id": "intellix.icon.react",
   "sku": "plugin_1077837846n",
-  "icon": "https://acode.app/plugin-icon/acode.icon.react",
+  "icon": "https://intellix.app/plugin-icon/intellix.icon.react",
   "name": "Icon React",
   "price": 0,
   "author": "coswat",
@@ -21,5 +21,5 @@
   "min_version_code": 292,
   "package_updated_at": null,
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.icon.react"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.icon.react"
 }

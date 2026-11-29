@@ -1,7 +1,7 @@
 {
   "id": "code.metrics",
   "sku": "plugin_1476084162",
-  "icon": "https://acode.app/plugin-icon/code.metrics",
+  "icon": "https://intellix.app/plugin-icon/code.metrics",
   "name": "Code Metrics",
   "price": 0,
   "author": "Jay Cross",
@@ -11,7 +11,7 @@
   "license": "MIT",
   "votes_up": 1,
   "downloads": 2974,
-  "repository": "https://github.com/Acode-Foundation/acode-plugin.git",
+  "repository": "https://github.com/Intellix-Foundation/intellix-plugin.git",
   "votes_down": 0,
   "updated_at": "2026-11-29 01:24:21",
   "created_at": "2025-08-10 10:48:02",

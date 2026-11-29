@@ -1,7 +1,7 @@
 {
-  "id": "acode.devx.theme.rosepine",
+  "id": "intellix.devx.theme.rosepine",
   "sku": "plugin_2077862895",
-  "icon": "https://acode.app/plugin-icon/acode.devx.theme.rosepine",
+  "icon": "https://intellix.app/plugin-icon/intellix.devx.theme.rosepine",
   "name": "Rose Pine Theme",
   "price": 0,
   "author": "Sanjeet Kumar",
@@ -21,5 +21,5 @@
   "min_version_code": 972,
   "package_updated_at": null,
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.devx.theme.rosepine"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.devx.theme.rosepine"
 }

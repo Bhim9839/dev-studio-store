@@ -1,7 +1,7 @@
 {
   "id": "dev.figsh.fscss",
   "sku": "plugin_827283688",
-  "icon": "https://acode.app/plugin-icon/dev.figsh.fscss",
+  "icon": "https://intellix.app/plugin-icon/dev.figsh.fscss",
   "name": "FSCSS Support",
   "price": 0,
   "author": "Figsh",
@@ -11,7 +11,7 @@
   "license": "MIT",
   "votes_up": 0,
   "downloads": 19,
-  "repository": "https://github.com/Figsh/fscss-acode-plugin",
+  "repository": "https://github.com/Figsh/fscss-intellix-plugin",
   "votes_down": 0,
   "updated_at": "2026-11-29 00:54:40",
   "created_at": "2026-11-26 18:06:24",

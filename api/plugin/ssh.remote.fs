@@ -1,7 +1,7 @@
 {
   "id": "ssh.remote.fs",
   "sku": "plugin_1209449231",
-  "icon": "https://acode.app/plugin-icon/ssh.remote.fs",
+  "icon": "https://intellix.app/plugin-icon/ssh.remote.fs",
   "name": "SSH Remote FS",
   "price": 0,
   "author": "inayat rasool",

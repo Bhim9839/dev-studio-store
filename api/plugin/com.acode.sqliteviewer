@@ -1,7 +1,7 @@
 {
-  "id": "com.acode.sqliteviewer",
+  "id": "com.intellix.sqliteviewer",
   "sku": "plugin_1787151051",
-  "icon": "https://acode.app/plugin-icon/com.acode.sqliteviewer",
+  "icon": "https://intellix.app/plugin-icon/com.intellix.sqliteviewer",
   "name": "SQLite Database Viewer",
   "price": 0,
   "author": "Sanjeet Kumar",
@@ -21,5 +21,5 @@
   "min_version_code": 972,
   "package_updated_at": "2026-10-15 04:25:07",
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.acode.sqliteviewer"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/com.intellix.sqliteviewer"
 }

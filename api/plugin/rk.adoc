@@ -1,7 +1,7 @@
 {
   "id": "rk.adoc",
   "sku": "plugin_1204995020",
-  "icon": "https://acode.app/plugin-icon/rk.adoc",
+  "icon": "https://intellix.app/plugin-icon/rk.adoc",
   "name": "AsciiDoc Viewer",
   "price": 0,
   "author": "Rohit",

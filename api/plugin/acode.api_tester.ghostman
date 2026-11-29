@@ -1,7 +1,7 @@
 {
-  "id": "acode.api_tester.ghostman",
+  "id": "intellix.api_tester.ghostman",
   "sku": "plugin_1071309941",
-  "icon": "https://acode.app/plugin-icon/acode.api_tester.ghostman",
+  "icon": "https://intellix.app/plugin-icon/intellix.api_tester.ghostman",
   "name": "Ghostman - Api Tester",
   "price": 0,
   "author": "Mirza Glitch ",
@@ -21,5 +21,5 @@
   "min_version_code": 331,
   "package_updated_at": null,
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.api_tester.ghostman"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.api_tester.ghostman"
 }

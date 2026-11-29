@@ -1,7 +1,7 @@
 {
-  "id": "acode.plugin.volumncursor",
+  "id": "intellix.plugin.volumncursor",
   "sku": null,
-  "icon": "https://acode.app/plugin-icon/acode.plugin.volumncursor",
+  "icon": "https://intellix.app/plugin-icon/intellix.plugin.volumncursor",
   "name": "Volume cursor",
   "price": 0,
   "author": "Ajit Kumar",
@@ -21,5 +21,5 @@
   "min_version_code": -1,
   "package_updated_at": null,
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.plugin.volumncursor"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.plugin.volumncursor"
 }

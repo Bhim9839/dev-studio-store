@@ -1,17 +1,17 @@
 {
-  "id": "acode.tailwind.languageservice",
+  "id": "intellix.tailwind.languageservice",
   "sku": "plugin_1599770905n",
-  "icon": "https://acode.app/plugin-icon/acode.tailwind.languageservice",
+  "icon": "https://intellix.app/plugin-icon/intellix.tailwind.languageservice",
   "name": "Tailwind CSS IntelliSense",
   "price": 0,
-  "author": "Acode Foundation",
+  "author": "Intellix Foundation",
   "user_id": 53708,
   "version": "0.1.0",
   "keywords": "[\"tailwindcss\",\"lsp\",\"intellisense\",\"autocomplete\",\"lint\",\"css\",\"offline\"]",
   "license": "MIT",
   "votes_up": 0,
   "downloads": 3053,
-  "repository": "https://github.com/Acode-Foundation/acode-tailwind-languageservice.git",
+  "repository": "https://github.com/Intellix-Foundation/intellix-tailwind-languageservice.git",
   "votes_down": 0,
   "updated_at": "2026-11-29 01:44:12",
   "created_at": "2026-08-09 11:50:57",
@@ -21,5 +21,5 @@
   "min_version_code": 1002,
   "package_updated_at": null,
   "owned": true,
-  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/acode.tailwind.languageservice"
+  "source": "https://raw.githubusercontent.com/Bhim9839/dev-studio-store/main/api/plugin/download/intellix.tailwind.languageservice"
 }
